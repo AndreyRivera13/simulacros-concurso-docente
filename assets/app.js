@@ -5,7 +5,13 @@
   const LETTERS = ["A", "B", "C", "D"];
   const params = new URLSearchParams(location.search);
   const state = { v: params.get("v") || localStorage.getItem("scd.v") || "A", date: params.get("d"), plan: null, index: null, day: null, answers: {}, guia: null };
-  if (!["A", "B"].includes(state.v)) state.v = "A";
+  if (!["A", "B", "C"].includes(state.v)) state.v = "A";
+
+  // Versión C (compañera de Yazmín, Ciencias Naturales): usa el MISMO contenido que la A (plan, guía y
+  // simulacros data/A/<fecha>.json), pero su sesión, respuestas y progreso se guardan aparte bajo "C".
+  const DATA_OF = { A: "A", B: "B", C: "A" };
+  const dv = () => DATA_OF[state.v] || "A";
+  const LOCAL_ONLY = new Set(["C"]); // la base en la nube solo admite A/B: C se guarda solo en este navegador
 
   const todayBogota = () => new Intl.DateTimeFormat("en-CA", { timeZone: "America/Bogota", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
   const fmtDate = (iso) => new Date(iso + "T12:00:00").toLocaleDateString("es-CO", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
@@ -16,8 +22,8 @@
     const p = new URLSearchParams(); p.set("v", state.v); if (state.date) p.set("d", state.date);
     history.replaceState(null, "", "?" + p.toString() + location.hash);
   }
-  const vplan = () => state.plan.versions[state.v];
-  const available = () => state.index[state.v] || [];
+  const vplan = () => state.plan.versions[dv()];
+  const available = () => state.index[dv()] || [];
 
   function defaultDate() {
     const t = todayBogota(), days = vplan().days.map((d) => d.date);
@@ -32,7 +38,7 @@
     const base = h.split("-")[0];
     return VIEWS.includes(base) && base !== "quiz" ? base : "quiz";
   }
-  const ejeOf = (id) => state.guia && state.guia.versiones[state.v].ejes.find((e) => e.id === id);
+  const ejeOf = (id) => state.guia && state.guia.versiones[dv()].ejes.find((e) => e.id === id);
   const baseId = (id) => String(id || "").replace(/-v\d+$/, "");
   const guideLink = (t, cls = "glink") => {
     if (!t || !t.eje) return "";
@@ -49,14 +55,14 @@
     $("#scorebar").hidden = view !== "quiz" || !state.day;
     const m = state.plan.meta, t = todayBogota(), left = daysBetween(t, m.inscription_estimate);
     $("#countdown").innerHTML = `📅 Inscripciones generales (vacantes sin reserva): <b>${left > 0 ? "faltan " + left + " días" : "en curso o pasadas"}</b> — fecha objetivo ${fmtDate(m.inscription_estimate)} <em>(estimada)</em>. <a href="#plan">Ver plan</a> · <a href="#guia">Guía de estudio (fuentes oficiales)</a>`;
-    document.title = `Simulacros ${state.v === "A" ? "Ciencias Naturales" : "Tecnología e Informática"} · Concurso Docente 2027`;
+    document.title = `Simulacros ${dv() === "A" ? "Ciencias Naturales" : "Tecnología e Informática"}${state.v === "C" ? " (Versión C)" : ""} · Concurso Docente 2027`;
   }
 
   // ---------- Resultados en la nube (Supabase; clave pública + RLS) ----------
   const SB_URL = "https://ggcgbjonlxxcmegknfxi.supabase.co/rest/v1/quiz_attempts";
   const SB_KEY = "sb_publishable_TY2maiftFyPDWj_SovDXCQ_7kUE5Lbq";
   const ATT_PREFIX = "scd.att.";
-  const PEOPLE = { A: "Yazmín", B: "Andrey" };
+  const PEOPLE = { A: "Yazmín", B: "Andrey", C: "Versión C" };
   const uuid = () => (crypto.randomUUID ? crypto.randomUUID() : "10000000-1000-4000-8000-100000000000".replace(/[018]/g, (c) => (c ^ (crypto.getRandomValues(new Uint8Array(1))[0] & (15 >> (c / 4)))).toString(16)));
   const attKey = () => `${ATT_PREFIX}${state.v}.${state.date}`;
   const readAtt = (k) => { try { return JSON.parse(localStorage.getItem(k) || "null"); } catch { return null; } };
@@ -78,6 +84,10 @@
     clearTimeout(saveTimer); saveTimer = setTimeout(syncAll, immediate ? 0 : 1200);
   }
   async function pushAttempt(k) {
+    if (LOCAL_ONLY.has(k.slice(ATT_PREFIX.length).split(".")[0])) { // versión solo local: no se envía a la nube
+      const a = readAtt(k); if (a && a.dirty) { a.dirty = false; writeAtt(k, a); }
+      return true;
+    }
     const a = readAtt(k); if (!a || !a.dirty) return true;
     const rev = a.rev, h = { apikey: SB_KEY, "Content-Type": "application/json", "x-owner-token": a.token };
     if (!a.inserted) {
@@ -101,7 +111,7 @@
     syncing = false;
     const cur = readAtt(attKey());
     if (fail) setSaveStatus("pending", "📴 Sin conexión con la nube: guardado en este navegador; se reintentará");
-    else if (cur && !cur.dirty) setSaveStatus("ok", "☁️ Guardado en la nube");
+    else if (cur && !cur.dirty) setSaveStatus("ok", LOCAL_ONLY.has(state.v) ? "💾 Guardado en este navegador" : "☁️ Guardado en la nube");
     if (fail) { clearTimeout(saveTimer); saveTimer = setTimeout(syncAll, 30000); }
     const el = document.querySelector("#results"); if (el && cur) el.dataset.attemptId = cur.id;
     return fail === 0;
@@ -129,7 +139,7 @@
       renderHeader(); return;
     }
     let day;
-    try { day = await fetchJSON(`data/${state.v}/${state.date}.json`); } catch (e) { $("#quiz").innerHTML = `<div class="empty">No se pudo cargar el simulacro (${esc(e.message)}).</div>`; return; }
+    try { day = await fetchJSON(`data/${dv()}/${state.date}.json`); } catch (e) { $("#quiz").innerHTML = `<div class="empty">No se pudo cargar el simulacro (${esc(e.message)}).</div>`; return; }
     state.day = day; loadAnswers();
     const html = day.topics.map((t, ti) => `
       <section class="topic" data-topic="${ti}">
@@ -184,7 +194,7 @@
     });
     const sb = $("#scorebar"); sb.hidden = currentView() !== "quiz";
     const att = readAtt(attKey());
-    const st = !att ? ["", ""] : att.dirty ? ["pending", "⏳ Pendiente de guardar en la nube"] : ["ok", "☁️ Guardado en la nube"];
+    const st = !att ? ["", ""] : att.dirty ? ["pending", "⏳ Pendiente de guardar en la nube"] : ["ok", LOCAL_ONLY.has(state.v) ? "💾 Guardado en este navegador" : "☁️ Guardado en la nube"];
     sb.innerHTML = `Respondidas <b id="answered-count">${answered}</b>/${tot} · Correctas <b id="correct-count">${totOk}</b> <span class="save-status" data-state="${st[0]}">${st[1]}</span>`;
     const res = $("#results");
     if (answered === tot) {
@@ -208,7 +218,7 @@
   function renderPlan() {
     const vp = vplan(), m = state.plan.meta, t = todayBogota(), avail = new Set(available());
     const study = vp.days.filter((d) => d.kind === "estudio").length;
-    let info = `<div class="planinfo"><b>Versión ${state.v}: ${esc(vp.name)}</b> (${esc(vp.person)}) · ${vp.days.length} días, del ${fmtDate(m.start)} al ${fmtDate(m.end)} ·
+    let info = `<div class="planinfo"><b>Versión ${state.v}: ${esc(vp.name)}</b> (${esc(PEOPLE[state.v])}) · ${vp.days.length} días, del ${fmtDate(m.start)} al ${fmtDate(m.end)} ·
       ${study} días de estudio con 2 temas diarios (${esc(vp.tracks.join(" + "))}) y ${vp.days.length - study} días de repaso semanal · ${m.questions_per_topic} preguntas por tema.<br>
       <small>${esc(m.inscription_note)} Fuentes: ${m.sources.map((s, i) => `<a href="${esc(s)}" target="_blank" rel="noopener">[${i + 1}]</a>`).join(" ")}</small>`;
     if (t < m.start) info += `<br><b>El plan inicia mañana (${fmtDate(m.start)}).</b>`;
@@ -224,13 +234,13 @@
 
   // ---------- Guía de estudio ----------
   function renderGuideIndex() {
-    const g = state.guia, c = g.concurso, vp = vplan(), ejes = g.versiones[state.v].ejes, t = todayBogota(), avail = new Set(available());
+    const g = state.guia, c = g.concurso, vp = vplan(), ejes = g.versiones[dv()].ejes, t = todayBogota(), avail = new Set(available());
     const doc = Object.fromEntries(g.documentos.map((d) => [d.id, d]));
     const dlink = (id) => { const d = doc[id]; return d ? `<a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.nombre)}</a> <span class="src">(${esc(d.emisor)}, ${d.anio})</span>` : esc(id); };
     const src = (ids) => `<div class="src">Fuente: ${[].concat(ids).map((i) => { const d = doc[i]; return d ? `<a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.nombre)}</a>` : esc(i); }).join(" · ")}</div>`;
-    const docs = g.documentos.filter((d) => d.versiones.includes(state.v));
+    const docs = g.documentos.filter((d) => d.versiones.includes(dv()));
     const html = `<div class="guia">
-      <div class="planinfo"><b>Guía de estudio · Versión ${state.v}: ${esc(vp.name)}</b> (${esc(vp.person)}). Para cada tema del plan hay una página de estudio con conceptos clave, explicaciones con ejemplos, normas resumidas en lenguaje sencillo, trampas frecuentes de examen y puntos clave, citando como referencia los documentos oficiales (CNSC, MEN, Función Pública). Actualizada: ${esc(g.updated)}.
+      <div class="planinfo"><b>Guía de estudio · Versión ${state.v}: ${esc(vp.name)}</b> (${esc(PEOPLE[state.v])}). Para cada tema del plan hay una página de estudio con conceptos clave, explicaciones con ejemplos, normas resumidas en lenguaje sencillo, trampas frecuentes de examen y puntos clave, citando como referencia los documentos oficiales (CNSC, MEN, Función Pública). Actualizada: ${esc(g.updated)}.
         <div class="toc">Ir a: <a href="#guia-concurso">Cómo funciona el concurso</a> <a href="#guia-temas">Índice de temas (contenido de estudio)</a> <a href="#guia-documentos">Documentos oficiales</a></div></div>
       <div class="warn" id="estado-ejes">⚠️ <b>Estado de los ejes temáticos 2026-2027:</b> ${esc(c.estado_ejes)}</div>
 
@@ -278,12 +288,12 @@
     renderGuideIndex();
   }
   async function renderTopic(slug) {
-    const box = $("#guia"), g = state.guia, ejes = g.versiones[state.v].ejes, t = todayBogota(), avail = new Set(available());
+    const box = $("#guia"), g = state.guia, ejes = g.versiones[dv()].ejes, t = todayBogota(), avail = new Set(available());
     const all = ejes.flatMap((e) => e.temas.map((x) => ({ ...x, ejeObj: e })));
     let i = all.findIndex((x) => x.id === slug);
     if (i < 0) { // el tema puede ser de la otra versión
-      const other = state.v === "A" ? "B" : "A";
-      if (g.versiones[other].ejes.some((e) => e.temas.some((x) => x.id === slug))) { state.v = other; localStorage.setItem("scd.v", other); renderHeader(); return renderTopic(slug); }
+      const otherData = dv() === "A" ? "B" : "A";
+      if (g.versiones[otherData].ejes.some((e) => e.temas.some((x) => x.id === slug))) { state.v = otherData; localStorage.setItem("scd.v", otherData); renderHeader(); return renderTopic(slug); }
       box.innerHTML = `<div class="empty">Tema no encontrado. <a href="#guia-temas">Ver índice de temas</a></div>`; return;
     }
     box.innerHTML = `<div class="empty">Cargando contenido…</div>`;
@@ -308,17 +318,17 @@
 
   // ---------- Progreso ----------
   const fmtShort = (iso) => new Date(iso + "T12:00:00").toLocaleDateString("es-CO", { day: "numeric", month: "short" });
-  function trendSVG(rows) {
+  function trendSVG(rows, versions = ["A", "B"]) {
     const W = 860, H = 240, L = 40, R = 34, T = 12, B = 34;
     const dates = [...new Set(rows.filter((r) => r.completed).map((r) => r.quiz_date))].sort();
     if (!dates.length) return "";
     const x = (d) => L + (dates.length === 1 ? (W - L - R) / 2 : (dates.indexOf(d) * (W - L - R)) / (dates.length - 1));
     const y = (p) => T + (1 - p / 100) * (H - T - B);
-    const COL = { A: "#1e7d32", B: "#2f6fdf" };
+    const COL = { A: "#1e7d32", B: "#2f6fdf", C: "#8e44ad" };
     let g = `<line x1="${L}" x2="${W - R}" y1="${y(60)}" y2="${y(60)}" stroke="#b3261e" stroke-dasharray="5 4"/><text x="${W - R}" y="${y(60) - 4}" font-size="11" text-anchor="end" fill="#b3261e">mínimo de referencia 60 %</text>`;
     [0, 25, 50, 75, 100].forEach((p) => { g += `<line x1="${L}" x2="${W - R}" y1="${y(p)}" y2="${y(p)}" stroke="#eef1f6"/><text x="${L - 6}" y="${y(p) + 4}" font-size="11" text-anchor="end" fill="#5f6b7a">${p}</text>`; });
     dates.forEach((d, i) => { if (dates.length <= 12 || i % Math.ceil(dates.length / 12) === 0) g += `<text x="${x(d)}" y="${H - 12}" font-size="11" text-anchor="middle" fill="#5f6b7a">${fmtShort(d)}</text>`; });
-    ["A", "B"].forEach((v) => {
+    versions.forEach((v) => {
       // por fecha: mejor intento COMPLETO (los parciales se ven en la tabla, no en la tendencia)
       const pts = dates.map((d) => { const c = rows.filter((r) => r.version === v && r.quiz_date === d && r.completed); return c.length ? [d, Math.max(...c.map((r) => Number(r.percentage)))] : null; }).filter(Boolean);
       if (!pts.length) return;
@@ -326,10 +336,15 @@
       g += pts.map(([d, p]) => `<circle cx="${x(d)}" cy="${y(p)}" r="4" fill="${COL[v]}"><title>${PEOPLE[v]} · ${d}: ${p}%</title></circle>`).join("");
     });
     return `<svg id="trend" viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Tendencia del porcentaje por fecha">${g}</svg>
-      <div class="legend"><span style="color:${COL.A}">● Yazmín (A)</span> <span style="color:${COL.B}">● Andrey (B)</span></div>`;
+      <div class="legend">${versions.map((v) => `<span style="color:${COL[v]}">● ${PEOPLE[v]} (${v})</span>`).join(" ")}</div>`;
   }
+  const localRows = (only) => Object.keys(localStorage).filter((k) => k.startsWith(ATT_PREFIX) && (!only || k.slice(ATT_PREFIX.length).split(".")[0] === only))
+    .map((k) => { const a = readAtt(k); return a && a.payload ? { id: a.id, updated_at: "", ...a.payload } : null; }).filter(Boolean);
+
   async function renderProgress() {
-    const box = $("#progreso"); const filt = state.progFilter || "todas";
+    const box = $("#progreso");
+    if (state.v === "C") return renderProgressLocalC(box); // progreso privado de la Versión C (solo este navegador)
+    const filt = state.progFilter || "todas";
     box.innerHTML = `<div class="empty">Cargando historial…</div>`;
     await syncAll().catch(() => {});
     let rows, err = "";
@@ -338,8 +353,9 @@
       if (!r.ok) throw new Error("HTTP " + r.status); rows = await r.json();
     } catch (e) {
       err = e.message;
-      rows = Object.keys(localStorage).filter((k) => k.startsWith(ATT_PREFIX)).map((k) => { const a = readAtt(k); return a && a.payload ? { id: a.id, updated_at: "", ...a.payload } : null; }).filter(Boolean);
+      rows = localRows();
     }
+    rows = rows.filter((r) => !LOCAL_ONLY.has(r.version));
     const shown = rows.filter((r) => filt === "todas" || r.version === filt);
     const stats = (v) => {
       const rs = rows.filter((r) => r.version === v), c = rs.filter((r) => r.completed);
@@ -364,6 +380,28 @@
       </tbody></table></div>`;
     box.querySelectorAll(".fbtn").forEach((b) => (b.onclick = () => { state.progFilter = b.dataset.filter; renderProgress(); }));
     box.dataset.loaded = err ? "local" : "cloud";
+  }
+
+  function renderProgressLocalC(box) {
+    const v = "C";
+    const rows = localRows(v).sort((a, b) => (a.quiz_date < b.quiz_date ? 1 : -1));
+    const c = rows.filter((r) => r.completed);
+    const avg = c.length ? c.reduce((s, r) => s + Number(r.percentage), 0) / c.length : null;
+    const last = c.slice().sort((a, b) => (a.quiz_date < b.quiz_date ? 1 : -1))[0];
+    box.innerHTML = `<div class="prog">
+      <div class="planinfo"><b>Progreso · ${PEOPLE[v]} (Ciencias Naturales y Ed. Ambiental)</b> · tu historial es independiente y se guarda solo en este navegador (no se comparte con otras versiones).</div>
+      <div class="pcards"><div class="pcard" data-person="${v}"><b>${PEOPLE[v]}</b> <span class="src">Versión ${v}</span>
+        <div class="big" id="avg-${v}">${avg === null ? "—" : avg.toFixed(1) + "%"}</div><div class="src">promedio de simulacros completos</div>
+        <div>${c.length} completos · ${rows.length - c.length} parciales${last ? ` · último: ${fmtShort(last.quiz_date)} (${Number(last.percentage)}%)` : ""}</div></div></div>
+      <h3>Tendencia (% por fecha, simulacros completos)</h3>${c.length ? trendSVG(rows, [v]) : `<div class="empty">Aún no hay simulacros completos guardados.</div>`}
+      <h3>Historial por fecha</h3>
+      <table id="prog-table"><thead><tr><th>Fecha</th><th>Persona</th><th>Por tema</th><th>Total</th><th>%</th><th>Estado</th></tr></thead><tbody>
+      ${rows.map((r) => `<tr data-attempt="${esc(r.id || "")}" data-version="${esc(r.version)}"><td>${esc(r.quiz_date)}</td><td>${esc(r.person)} (${esc(r.version)})</td>
+        <td><ul>${(r.topic_scores || []).map((t) => `<li>${esc(t.title)}: <b>${t.correct}/${t.total}</b>${t.answered < t.total ? ` <span class="src">(${t.answered} resp.)</span>` : ""}</li>`).join("")}</ul></td>
+        <td class="tot">${r.total_correct}/${r.total_questions}</td><td class="pct">${Number(r.percentage)}%</td>
+        <td>${r.completed ? "Completo" : `Parcial (${r.answered}/${r.total_questions})`}</td></tr>`).join("")}
+      </tbody></table></div>`;
+    box.dataset.loaded = "local";
   }
 
   // ---------- Router ----------

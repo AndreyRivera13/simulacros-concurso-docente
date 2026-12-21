@@ -1,14 +1,15 @@
 # Simulacros · Concurso Docente 2027 (CNSC)
 
-Sitio estático con **plan de estudio** y **simulacros diarios** con retroalimentación inmediata para dos aspirantes:
+Sitio estático con **plan de estudio** y **simulacros diarios** con retroalimentación inmediata para tres sesiones de estudio:
 
 | Versión | Empleo | Aspirante | Ejes diarios |
 |---|---|---|---|
 | **A** | Ciencias Naturales y Educación Ambiental | Yazmín | Disciplinar CN y Ed. Ambiental + conocimiento general del concurso |
 | **B** | Tecnología e Informática | Andrey | Disciplinar Tecnología e Informática + leyes (desde lo básico) y conocimiento general |
+| **C** | Ciencias Naturales y Educación Ambiental | Versión C (sesión independiente) | Los mismos simulacros, plan y guía de la versión A |
 
 - **Sitio:** https://andreyrivera13.github.io/simulacros-concurso-docente/
-  (`?v=A|B`, `&d=AAAA-MM-DD`, `#quiz` o `#plan`)
+  (`?v=A|B|C`, `&d=AAAA-MM-DD`, `#quiz` o `#plan`)
 - **Plan:** 15-nov-2026 → 31-ene-2027 (78 días). Cada día: 2 temas × 20 preguntas (40). Cada 7.º día es repaso semanal.
 - **Fecha objetivo:** inicio de inscripciones generales **estimado** el 1-feb-2027 (la CNSC solo indica "febrero de 2027"
   en su cronograma preliminar; las vacantes reservadas para personas con discapacidad se inscriben del 23-nov-2026 al
@@ -114,3 +115,15 @@ python3 -m venv ~/.venv-pw && ~/.venv-pw/bin/pip install playwright && ~/.venv-p
 Responde todas las preguntas del día (2 de cada 3 correctas), comprueba selección, retroalimentación inmediata con
 explicación, bloqueo de la pregunta, puntaje por tema y total, persistencia al recargar y el plan con el día de hoy
 resaltado; guarda `test-A.png` y `test-B.png`.
+
+## Versión C (sesión independiente de Ciencias Naturales)
+
+La versión **C** (`?v=C`, p. ej. `?v=C&d=2026-12-21#quiz`) es una sesión aparte para otra aspirante de
+**Ciencias Naturales y Educación Ambiental**. Usa exactamente el mismo contenido que la A: el plan de A, la guía de A y los
+simulacros `data/A/<AAAA-MM-DD>.json` (días disponibles = `data/index.json` → `A`). No hay `data/C/` ni borradores propios:
+cada día que se publica para A queda disponible automáticamente para C, así que el trabajo diario sigue siendo solo A y B.
+
+Su progreso es independiente: respuestas en `localStorage` `scd.ans.C.<fecha>` e intentos en `scd.att.C.<fecha>`.
+Como la tabla de Supabase solo admite las versiones A y B, los intentos de C **no se suben a la nube**: se guardan solo en el
+navegador de quien la usa, y su pestaña Progreso (`?v=C#progreso`) muestra únicamente ese historial local.
+
