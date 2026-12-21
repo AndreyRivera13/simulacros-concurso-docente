@@ -1,0 +1,241 @@
+## microorganismos-salud-y-enfermedad
+Q: Una docente explica que la tuberculosis es causada por Mycobacterium tuberculosis. ¿A qué grupo de microorganismos pertenece el agente causal?
++ Bacterias, organismos procariotas unicelulares.
+- Virus, partículas acelulares que requieren una célula huésped.
+- Protozoos, eucariotas unicelulares con movilidad propia.
+E: La tuberculosis la causa una bacteria (procariota). Los virus no son células y los protozoos son eucariotas, por lo que ninguno corresponde a este agente.
+
+Q: Un estudiante afirma que los antibióticos sirven para curar la gripe. ¿Cuál es la respuesta científicamente adecuada?
++ No sirven, porque la gripe la causa un virus y los antibióticos actúan sobre bacterias.
+- Sirven, porque eliminan todo tipo de microorganismos patógenos.
+- Sirven solo si la fiebre supera los 39 °C, porque entonces hay infección bacteriana.
+E: La gripe es viral y los antibióticos actúan sobre estructuras bacterianas (pared, ribosomas). Su uso innecesario favorece la resistencia bacteriana.
+
+Q: En una clase se compara la vacunación con otros métodos de protección. ¿Qué logra una vacuna en el organismo?
++ Estimula la producción de anticuerpos y células de memoria sin causar la enfermedad grave.
+- Aporta anticuerpos ya formados que actúan de inmediato y por poco tiempo.
+- Destruye los microorganismos presentes en la sangre mediante sustancias químicas.
+E: La vacuna produce inmunidad activa: el sistema inmune genera memoria. Los anticuerpos ya formados corresponden a inmunidad pasiva, y matar microbios es función de antimicrobianos.
+
+Q: Un grupo de estudiantes observa pan con moho y levadura de cerveza. ¿A qué reino pertenecen estos organismos?
++ Hongos, organismos eucariotas heterótrofos que absorben nutrientes.
+- Protistas, eucariotas que siempre realizan fotosíntesis.
+- Bacterias, procariotas con pared de peptidoglicano.
+E: Mohos y levaduras son hongos: eucariotas heterótrofos con pared de quitina. No son procariotas ni fotosintéticos.
+
+Q: Se pide explicar por qué los virus no se consideran células. ¿Cuál es el argumento más preciso?
++ Carecen de metabolismo propio y de estructura celular; necesitan una célula huésped para replicarse.
+- Tienen núcleo, pero no poseen membrana plasmática.
+- Son demasiado pequeños para tener material genético.
+E: Los virus son partículas con ácido nucleico y cápside, sin metabolismo propio. Sí tienen material genético, aunque no núcleo ni membrana celular.
+
+Q: En una vereda se presentan casos de malaria. ¿Qué organismo causa esta enfermedad y cómo se transmite?
++ Un protozoo del género Plasmodium, transmitido por la picadura de mosquitos Anopheles.
+- Una bacteria, transmitida por agua contaminada con heces.
+- Un virus, transmitido por contacto directo con secreciones respiratorias.
+E: La malaria es causada por Plasmodium (protozoo) y transmitida por Anopheles hembra. El agua contaminada y las secreciones corresponden a otras enfermedades.
+
+Q: Un docente quiere explicar la resistencia bacteriana. ¿Cuál es la explicación correcta?
++ Las bacterias con mutaciones que les dan ventaja sobreviven al antibiótico y se reproducen, aumentando su proporción.
+- Las bacterias se acostumbran voluntariamente al antibiótico cuando se usa varias veces.
+- El antibiótico modifica el ADN de todas las bacterias para hacerlas más fuertes.
+E: La resistencia es un proceso de selección natural: sobreviven las variantes resistentes. No es una adaptación voluntaria ni una mutación inducida en todas las bacterias.
+
+Q: ¿Cuál de las siguientes medidas es una acción de prevención primaria frente a enfermedades infecciosas en la escuela?
++ Mantener el esquema de vacunación y promover el lavado de manos.
+- Realizar el diagnóstico clínico a quienes ya presentan síntomas.
+- Administrar tratamiento a los estudiantes enfermos para evitar complicaciones.
+E: La prevención primaria evita que la enfermedad aparezca (vacunas, higiene). El diagnóstico y el tratamiento son prevención secundaria o terciaria.
+
+Q: Durante un brote de dengue, el municipio elimina criaderos de agua estancada. ¿Qué eslabón de la cadena epidemiológica se interrumpe?
++ El vector y su reproducción, que transmite el virus a las personas.
+- El reservorio humano, al aislar a todos los enfermos.
+- La puerta de entrada, al mejorar las defensas del huésped.
+E: El dengue lo transmite el mosquito Aedes aegypti, que se cría en agua estancada. Eliminar criaderos corta la transmisión por el vector.
+
+Q: Un estudiante pregunta por qué la leche pasteurizada dura más. ¿Qué proceso explica este efecto?
++ Un calentamiento controlado que reduce la carga de microorganismos que degradan o enferman.
+- La esterilización total que elimina absolutamente todas las formas de vida y esporas.
+- La adición de antibióticos que impiden el crecimiento bacteriano.
+E: La pasteurización reduce microorganismos patógenos y alterantes sin esterilizar por completo. No se agregan antibióticos.
+
+Q: Un estudiante infectado con varicela se recupera y nunca vuelve a enfermar de ella. ¿Qué explica este hecho?
++ Las células de memoria inmunológica reconocen el virus y responden rápido en una nueva exposición.
+- El virus es eliminado definitivamente del planeta tras la primera infección.
+- Los glóbulos rojos aprenden a destruir el virus por sí mismos.
+E: La inmunidad adquirida se basa en linfocitos de memoria. Los glóbulos rojos transportan oxígeno y no participan en esta respuesta específica.
+
+Q: Se analizan tres enfermedades: cólera, hepatitis A y giardiasis. ¿Qué característica epidemiológica comparten?
++ Se transmiten por la vía fecal-oral, asociada a agua y alimentos contaminados.
+- Se transmiten por picadura de insectos hematófagos.
+- Se transmiten exclusivamente por contacto sexual.
+E: Estas tres enfermedades se contagian por ingerir agua o alimentos contaminados con heces. Esto justifica el saneamiento básico y la higiene.
+
+Q: ¿Cuál es el papel de los microorganismos descomponedores en un ecosistema?
++ Degradan materia orgánica y devuelven nutrientes al suelo para ser reutilizados.
+- Producen su propio alimento a partir de la luz solar.
+- Se alimentan solo de organismos vivos y regulan sus poblaciones.
+E: Bacterias y hongos descomponen restos orgánicos, reciclando nutrientes. No son productores ni depredadores de organismos vivos.
+
+Q: Un profesor propone un laboratorio con yogur casero. ¿Qué proceso microbiano ocurre cuando la leche se transforma en yogur?
++ Las bacterias lácticas fermentan la lactosa y producen ácido láctico.
+- Los hongos transforman la lactosa en alcohol y dióxido de carbono.
+- Los virus transforman las proteínas de la leche en azúcares.
+E: El yogur resulta de la fermentación láctica de bacterias como Lactobacillus. La fermentación alcohólica es propia de levaduras.
+
+Q: Al interpretar una gráfica epidemiológica, ¿qué indica el término 'epidemia'?
++ Un aumento de casos de una enfermedad por encima de lo esperado en un lugar y tiempo determinados.
+- La presencia constante de una enfermedad en una región durante años.
+- La propagación de una enfermedad en varios continentes a la vez.
+E: Epidemia es un exceso de casos sobre lo esperado. La presencia constante es endemia y la extensión intercontinental es pandemia.
+
+Q: Un docente quiere demostrar la importancia del lavado de manos. ¿Qué hipótesis experimental es más adecuada?
++ Las manos lavadas con jabón tendrán menos colonias bacterianas en un cultivo que las manos sin lavar.
+- Las manos lavadas con agua fría tendrán más bacterias que las lavadas con agua tibia.
+- El jabón elimina los virus pero aumenta las bacterias.
+E: Una hipótesis contrastable compara colonias entre manos con y sin lavado con jabón. Las otras afirmaciones no se derivan del problema planteado.
+
+Q: ¿Por qué algunas bacterias del intestino humano se consideran beneficiosas?
++ Ayudan a digerir ciertos alimentos, sintetizan vitaminas y compiten con patógenos.
+- Producen la energía que necesitan las células intestinales mediante fotosíntesis.
+- Destruyen todas las células del cuerpo que envejecen.
+E: La microbiota intestinal ayuda a la digestión y a producir vitaminas como la K, y evita la colonización por patógenos. No hace fotosíntesis.
+
+Q: Una comunidad tiene brotes recurrentes de diarrea infantil. ¿Qué intervención educativa tiene mayor impacto preventivo?
++ Promover el consumo de agua potable o hervida y la higiene de alimentos y manos.
+- Recomendar antibióticos a todos los niños de forma preventiva.
+- Suspender la alimentación de los niños cuando aparecen síntomas.
+E: Las diarreas infecciosas se previenen cortando la transmisión fecal-oral. El uso preventivo de antibióticos genera resistencia y no es una medida adecuada.
+
+Q: ¿Cuál es la diferencia principal entre una enfermedad infecciosa y una enfermedad contagiosa?
++ Toda enfermedad contagiosa es infecciosa, pero no toda infecciosa se transmite directamente entre personas.
+- Son términos idénticos y no existe diferencia alguna.
+- La infecciosa solo la causan virus y la contagiosa solo bacterias.
+E: Infecciosa es la causada por un agente biológico, como el tétanos, que no pasa de persona a persona. Contagiosa es la que sí se transmite entre individuos.
+
+Q: Un estudiante lee que los virus mutan con frecuencia y por eso se actualizan algunas vacunas. ¿Qué consecuencia tiene la mutación?
++ Las proteínas de superficie pueden cambiar y la inmunidad previa puede reconocerlas con menor eficacia.
+- El virus pierde su material genético y deja de ser infeccioso.
+- El virus pasa a ser una bacteria con mayor capacidad de dañar.
+E: Las mutaciones alteran antígenos de superficie, lo que puede reducir el reconocimiento por anticuerpos previos. Por eso algunas vacunas se actualizan.
+
+## ley-115-de-1994-fines-objetivos-y-areas-obligato-v2
+Q: Según la Ley 115 de 1994, ¿cuántos grupos de áreas obligatorias y fundamentales establece el artículo 23 para la educación básica?
++ Nueve grupos de áreas, que incluyen Tecnología e informática y Matemáticas.
+- Cinco grupos, limitados a las áreas evaluadas en pruebas de Estado.
+- Doce grupos, que incluyen Filosofía y Ciencias económicas y políticas.
+E: El artículo 23 enumera nueve grupos de áreas obligatorias y fundamentales para la básica. Filosofía y Ciencias económicas y políticas se añaden en la educación media (art. 31).
+
+Q: Una rectora propone eliminar Educación Artística del plan de estudios para reforzar Matemáticas. ¿Qué responde la normatividad?
++ No es posible, porque Educación artística es un área obligatoria y fundamental según el artículo 23 de la Ley 115.
+- Es posible, porque la autonomía escolar permite suprimir cualquier área del currículo.
+- Es posible, siempre que el consejo de padres lo apruebe por mayoría.
+E: Las áreas del art. 23 son obligatorias. La autonomía escolar (art. 77) permite adaptar y organizar áreas, pero no eliminar las obligatorias.
+
+Q: ¿Qué establece el artículo 5 de la Ley 115 de 1994?
++ Los fines de la educación, entre ellos el pleno desarrollo de la personalidad.
+- La estructura de los niveles y ciclos de la educación formal.
+- Las funciones del gobierno escolar en cada institución.
+E: El artículo 5 enumera los fines de la educación conforme al artículo 67 de la Constitución. La estructura de niveles se encuentra en otros artículos y el gobierno escolar en el título de organización.
+
+Q: Un docente debe explicar los niveles de la educación formal. ¿Cuáles son según la Ley 115?
++ Preescolar, básica (primaria y secundaria) y media.
+- Primaria, secundaria y superior.
+- Preescolar, básica primaria, básica secundaria y técnica profesional.
+E: La educación formal se organiza en preescolar, básica con dos ciclos y media. La educación superior se rige por una ley distinta.
+
+Q: ¿Cuál es la duración de la educación básica según la Ley 115 de 1994?
++ Nueve grados, distribuidos en cinco de primaria y cuatro de secundaria.
+- Once grados, distribuidos en seis de primaria y cinco de secundaria.
+- Ocho grados, distribuidos en cuatro de primaria y cuatro de secundaria.
+E: La básica es obligatoria y tiene nueve grados: cinco de básica primaria (1.° a 5.°) y cuatro de básica secundaria (6.° a 9.°).
+
+Q: ¿Cuántos grados comprende la educación media según la Ley 115?
++ Dos grados: décimo y undécimo.
+- Tres grados: noveno, décimo y undécimo.
+- Un grado: undécimo, con énfasis en preparación para la universidad.
+E: La educación media comprende dos grados, el 10.° y el 11.°, y puede ser académica o técnica.
+
+Q: Una institución desea organizar proyectos de educación sexual y de protección del ambiente como actividades transversales. ¿Qué artículo de la Ley 115 las establece como enseñanza obligatoria?
++ El artículo 14, que define la enseñanza obligatoria en los niveles de preescolar, básica y media.
+- El artículo 1, que define el objeto de la ley.
+- El artículo 20, que fija los objetivos generales de la básica.
+E: El artículo 14 lista la enseñanza obligatoria, que incluye educación ambiental y educación sexual, entre otras. El artículo 1 solo indica el objeto de la ley.
+
+Q: ¿Cuál de los siguientes proyectos hace parte de la enseñanza obligatoria del artículo 14 de la Ley 115?
++ El aprovechamiento del tiempo libre y la práctica de la educación física, la recreación y el deporte.
+- La enseñanza de una segunda lengua extranjera obligatoria en todos los grados.
+- La preparación específica para pruebas de ingreso a la educación superior.
+E: El art. 14 incluye el aprovechamiento del tiempo libre, el deporte y la recreación. Ni una segunda lengua ni la preparación para pruebas están allí listadas.
+
+Q: El artículo 13 de la Ley 115 define los objetivos comunes de todos los niveles. ¿Cuál corresponde a esos objetivos?
++ Formar la personalidad y la capacidad de asumir con responsabilidad y autonomía los derechos y deberes del ciudadano.
+- Preparar exclusivamente para el ingreso al mundo laboral.
+- Garantizar la clasificación de los estudiantes según su rendimiento académico.
+E: Entre los objetivos comunes del art. 13 está formar la personalidad y la capacidad de asumir con responsabilidad y autonomía los derechos y deberes. No se limitan a lo laboral ni a clasificar.
+
+Q: Un docente de básica primaria se pregunta qué debe fomentar al enseñar. Según los objetivos específicos del artículo 21, ¿cuál es uno de ellos?
++ La formación de los valores fundamentales para la convivencia en una sociedad democrática, participativa y pluralista.
+- La especialización profesional en una disciplina técnica.
+- La memorización de normas jurídicas para su aplicación laboral.
+E: El artículo 21 incluye la formación de valores para la convivencia democrática, entre otros objetivos de la primaria. La especialización profesional no corresponde a ese ciclo.
+
+Q: ¿Qué diferencia hay entre los objetivos generales de la básica (art. 20) y los específicos de primaria y secundaria (arts. 21 y 22)?
++ Los generales aplican a todo el ciclo de básica; los específicos precisan lo que se espera en cada ciclo.
+- Los generales solo aplican a colegios públicos y los específicos a los privados.
+- No hay diferencia; los artículos repiten el mismo texto.
+E: El art. 20 establece los objetivos generales de la básica. Los arts. 21 y 22 detallan los de primaria y secundaria. Aplican a todo tipo de institución.
+
+Q: ¿Cuál de las siguientes áreas se agrega a las de básica en la educación media académica, según el artículo 31 de la Ley 115?
++ Ciencias económicas y políticas, y Filosofía.
+- Educación religiosa y Ética.
+- Educación física y Humanidades.
+E: El artículo 31 agrega Ciencias económicas y políticas, y Filosofía como áreas fundamentales de la media académica. Las otras ya están en la básica.
+
+Q: Un colegio ofrece Educación Religiosa. Una familia solicita que su hijo no la tome por convicciones propias. ¿Qué señala la Ley 115?
++ La educación religiosa se ofrece en todos los establecimientos, pero ningún estudiante puede ser obligado a recibirla.
+- Es de obligatoria asistencia para todos los estudiantes, sin excepción.
+- Solo se puede exonerar a quienes pertenezcan a una religión minoritaria reconocida.
+E: El art. 24 garantiza que la educación religiosa se ofrezca, pero el estudiante no puede ser obligado a recibirla, conforme a la libertad de cultos.
+
+Q: ¿Cuál es la finalidad de la educación preescolar según la Ley 115?
++ Promover el desarrollo integral del niño en los aspectos biológico, cognoscitivo, psicomotriz, socioafectivo y espiritual.
+- Enseñar a leer y escribir formalmente para acelerar el ingreso a primaria.
+- Clasificar a los niños según su coeficiente intelectual.
+E: El preescolar busca el desarrollo integral mediante experiencias de socialización pedagógicas y recreativas. No es una aceleración de la primaria ni una clasificación.
+
+Q: Una institución pregunta quién define el proyecto que organiza su identidad, fines y plan de estudios. ¿Qué es el Proyecto Educativo Institucional (PEI)?
++ El proyecto que cada institución elabora con participación de la comunidad educativa para lograr los fines de la educación.
+- Un documento elaborado únicamente por la secretaría de educación.
+- Un reglamento que aplica solo al personal administrativo.
+E: El artículo 73 establece que cada institución debe elaborar y poner en práctica un PEI con participación de la comunidad educativa.
+
+Q: La autonomía escolar permite a las instituciones organizar áreas y adaptar contenidos. ¿Cuál es su límite?
++ Se ejerce dentro de los lineamientos del Ministerio de Educación y las normas generales de la ley.
+- No tiene límites mientras el rector la autorice.
+- Solo puede modificar los horarios, no los contenidos.
+E: El artículo 77 da autonomía para adaptar áreas, introducir asignaturas optativas y organizar actividades, dentro de los lineamientos curriculares del MEN.
+
+Q: ¿Qué significa que la educación sea un servicio público con función social, según la Ley 115?
++ Que el Estado debe regularla y vigilarla, y que cumple una función de interés general ligada al desarrollo de la persona y la sociedad.
+- Que solo el Estado puede prestar el servicio educativo.
+- Que su acceso depende de la capacidad de pago de cada familia.
+E: La Ley 115 (art. 1) y la Constitución reconocen la educación como derecho y servicio público con función social. Los particulares pueden prestarla bajo regulación del Estado.
+
+Q: ¿Cuál de los siguientes es un fin de la educación del artículo 5 de la Ley 115?
++ El acceso al conocimiento, la ciencia, la técnica y demás bienes y valores de la cultura.
+- La uniformidad de contenidos en todos los municipios sin adaptaciones.
+- La selección de los mejores estudiantes para continuar estudios.
+E: Entre los fines del art. 5 está el acceso al conocimiento, la ciencia, la técnica y los bienes de la cultura. No contempla selección ni uniformidad forzada.
+
+Q: Una docente organiza un proyecto sobre la Constitución y la democracia en el colegio. ¿Con qué disposición de la Ley 115 se relaciona directamente?
++ Con el artículo 14, que obliga al estudio, comprensión y práctica de la Constitución y la instrucción cívica.
+- Con el artículo 23, que prohíbe incluir temas políticos en el currículo.
+- Con el artículo 5, que exime a las instituciones de enseñar derechos humanos.
+E: El artículo 14 establece como obligatorio el estudio de la Constitución y la instrucción cívica, tanto en el currículo como en proyectos transversales.
+
+Q: ¿A qué corresponde el término 'educación informal' dentro de la Ley 115?
++ Al conocimiento libre y espontáneo adquirido en medios masivos, tradiciones, costumbres y otros no estructurados.
+- A la educación que se imparte en colegios privados sin licencia.
+- A los programas de educación de adultos con grado de bachiller.
+E: La educación informal (art. 43) es la adquirida de forma libre, sin estructura de niveles. La formal sigue grados y currículos, y la no formal complementa conocimientos.

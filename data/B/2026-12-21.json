@@ -1,0 +1,423 @@
+{
+ "version": "B",
+ "date": "2026-12-21",
+ "n": 37,
+ "kind": "estudio",
+ "difficulty": "Intermedio-alto",
+ "topics": [
+  {
+   "id": "sistemas-operativos-software-y-herramientas-info-v2",
+   "title": "Sistemas operativos, software y herramientas informáticas de uso común (2.ª vuelta)",
+   "track": "Disciplinar: Tecnología e Informática",
+   "questions": [
+    {
+     "q": "Un estudiante pregunta cuál es la función principal de un sistema operativo. ¿Cuál es la respuesta correcta?",
+     "options": [
+      "Permitir la conexión a Internet con el proveedor de servicio.",
+      "Proteger exclusivamente el equipo contra virus informáticos.",
+      "Administrar los recursos del hardware y ofrecer una interfaz para que usuarios y aplicaciones los utilicen."
+     ],
+     "answer": 2,
+     "explanation": "El sistema operativo gestiona procesador, memoria, almacenamiento y dispositivos, y sirve de intermediario con las aplicaciones. La seguridad y la conexión son funciones adicionales o de otros componentes."
+    },
+    {
+     "q": "En el aula se clasifica el software. ¿Cuál de los siguientes es software de aplicación?",
+     "options": [
+      "El núcleo (kernel) del sistema operativo.",
+      "Un procesador de texto para redactar informes.",
+      "El controlador de la impresora instalado en el equipo."
+     ],
+     "answer": 1,
+     "explanation": "Los procesadores de texto son aplicaciones de usuario. Los controladores y el núcleo pertenecen al software de sistema."
+    },
+    {
+     "q": "Un estudiante guardó un trabajo y luego no lo encuentra. ¿Qué concepto debe repasar para organizar su información?",
+     "options": [
+      "La memoria RAM, donde quedan guardados los archivos de manera permanente.",
+      "El portapapeles, que almacena archivos indefinidamente.",
+      "Las carpetas o directorios, que agrupan archivos de manera jerárquica en el sistema de archivos."
+     ],
+     "answer": 2,
+     "explanation": "Las carpetas organizan los archivos en una estructura jerárquica. La RAM es volátil y el portapapeles guarda datos solo temporalmente."
+    },
+    {
+     "q": "Una hoja de cálculo registra las notas de 30 estudiantes en las celdas B2:B31. ¿Qué fórmula calcula el promedio?",
+     "options": [
+      "=SUMA(B2:B31)",
+      "=PROMEDIO(B2:B31)",
+      "=CONTAR(B2:B31)"
+     ],
+     "answer": 1,
+     "explanation": "PROMEDIO calcula la media aritmética. SUMA entrega el total y CONTAR el número de celdas con números."
+    },
+    {
+     "q": "En una hoja de cálculo, ¿qué significa que una referencia sea absoluta, por ejemplo $A$1?",
+     "options": [
+      "Que la celda contiene siempre un número entero.",
+      "Que la referencia no cambia al copiar la fórmula a otras celdas.",
+      "Que la celda no se puede editar."
+     ],
+     "answer": 1,
+     "explanation": "El símbolo $ fija columna y fila, de modo que la referencia se mantiene al copiar o arrastrar la fórmula."
+    },
+    {
+     "q": "Un docente quiere que sus estudiantes encuentren los registros de una tabla que cumplan una condición específica. ¿Qué herramienta de la hoja de cálculo es más adecuada?",
+     "options": [
+      "El corrector ortográfico.",
+      "Los filtros de datos.",
+      "La combinación de correspondencia."
+     ],
+     "answer": 1,
+     "explanation": "Los filtros muestran solo los registros que cumplen un criterio. Las otras herramientas pertenecen a otras funciones del paquete ofimático."
+    },
+    {
+     "q": "¿Qué diferencia existe entre software libre y software gratuito?",
+     "options": [
+      "Son términos equivalentes y siempre se refieren al mismo licenciamiento.",
+      "El libre permite usar, estudiar, modificar y redistribuir el código; el gratuito puede no dar esas libertades.",
+      "El libre solo se usa en servidores y el gratuito en computadores personales."
+     ],
+     "answer": 1,
+     "explanation": "El software libre se define por libertades sobre el código, no por el precio. Un programa gratuito puede ser propietario."
+    },
+    {
+     "q": "En un procesador de texto, ¿qué función permite generar automáticamente un índice de contenido en un documento largo?",
+     "options": [
+      "Cambiar la fuente de cada título de forma manual.",
+      "Aplicar estilos de título y luego insertar una tabla de contenido.",
+      "Insertar saltos de página después de cada capítulo."
+     ],
+     "answer": 1,
+     "explanation": "Los estilos de título permiten que el programa construya y actualice la tabla de contenido. El formato manual no genera esa estructura."
+    },
+    {
+     "q": "Un computador funciona lento al abrir muchas aplicaciones al tiempo. ¿Cuál de los siguientes recursos gestiona el sistema operativo y está más relacionado con esta situación?",
+     "options": [
+      "La memoria RAM, que almacena temporalmente los programas en ejecución.",
+      "El monitor, que determina la velocidad de procesamiento.",
+      "El teclado, que controla la ejecución de los procesos."
+     ],
+     "answer": 0,
+     "explanation": "La RAM mantiene los programas en uso; si se agota, el sistema usa disco y se vuelve lento. Monitor y teclado son periféricos."
+    },
+    {
+     "q": "¿Cuál es la extensión de archivo que corresponde normalmente a un documento de hoja de cálculo de Microsoft Excel?",
+     "options": [
+      ".docx",
+      ".pptx",
+      ".xlsx"
+     ],
+     "answer": 2,
+     "explanation": "XLSX es el formato de libros de Excel, DOCX corresponde a documentos de Word y PPTX a presentaciones de PowerPoint."
+    },
+    {
+     "q": "Un estudiante desea mover un archivo a otra carpeta conservando su contenido y eliminando el original de la ubicación inicial. ¿Qué operación debe realizar?",
+     "options": [
+      "Cortar y pegar, o mover.",
+      "Cambiar la extensión del archivo.",
+      "Copiar y pegar."
+     ],
+     "answer": 0,
+     "explanation": "Cortar y pegar traslada el archivo. Copiar deja el original en su lugar y cambiar la extensión puede dañar la compatibilidad."
+    },
+    {
+     "q": "¿Qué tipo de software es un antivirus?",
+     "options": [
+      "Software de aplicación ofimática para producir documentos.",
+      "Un lenguaje de programación para crear sistemas operativos.",
+      "Software de utilidad o protección, que detecta y elimina programas maliciosos."
+     ],
+     "answer": 2,
+     "explanation": "El antivirus es una herramienta de seguridad que complementa al sistema operativo. No es ofimática ni lenguaje."
+    },
+    {
+     "q": "Un colegio decide actualizar el sistema operativo de sus equipos. ¿Qué beneficio principal se espera de mantenerlo actualizado?",
+     "options": [
+      "Corregir fallos y vulnerabilidades de seguridad, y mejorar la compatibilidad.",
+      "Aumentar la capacidad física del disco duro.",
+      "Evitar cualquier necesidad de copias de seguridad."
+     ],
+     "answer": 0,
+     "explanation": "Las actualizaciones aplican parches y mejoras. No aumentan el hardware ni reemplazan las copias de respaldo."
+    },
+    {
+     "q": "En el contexto de la Guía 30, ¿cómo se relaciona el uso de herramientas informáticas con la competencia tecnológica?",
+     "options": [
+      "Se espera que el estudiante use la tecnología para buscar, procesar y comunicar información de forma apropiada y responsable.",
+      "Se limita a memorizar los nombres de los programas más comunes.",
+      "Es una competencia que solo desarrollan los estudiantes de media técnica."
+     ],
+     "answer": 0,
+     "explanation": "La Guía 30 incluye la apropiación y el uso de la tecnología para resolver problemas, lo que abarca la información y su comunicación, en todos los niveles."
+    },
+    {
+     "q": "Un estudiante necesita ordenar alfabéticamente una lista de nombres en una hoja de cálculo. ¿Qué función debe usar?",
+     "options": [
+      "Combinar y centrar las celdas.",
+      "Ordenar de la A a la Z sobre la columna de nombres.",
+      "Inmovilizar paneles."
+     ],
+     "answer": 1,
+     "explanation": "Ordenar reorganiza los datos según un criterio. Combinar y centrar da formato, e inmovilizar paneles solo mantiene visibles filas o columnas."
+    },
+    {
+     "q": "Un docente solicita que los estudiantes entreguen informes que cualquiera pueda abrir sin importar el programa que utilicen. ¿Qué formato es más recomendable?",
+     "options": [
+      "PDF, porque conserva la presentación del documento en distintos dispositivos.",
+      "Una captura de pantalla de cada página.",
+      "El formato propio de un procesador de texto poco difundido."
+     ],
+     "answer": 0,
+     "explanation": "El PDF es un formato estándar y multiplataforma. Los formatos poco comunes limitan la apertura y las capturas dificultan la edición y la lectura."
+    },
+    {
+     "q": "¿Qué es un sistema de archivos?",
+     "options": [
+      "El conjunto de cables que conecta el disco duro con la placa.",
+      "Un programa de compresión de archivos para enviar por correo.",
+      "El método con que el sistema operativo organiza y registra los datos en un dispositivo de almacenamiento."
+     ],
+     "answer": 2,
+     "explanation": "Sistemas como NTFS, FAT32 o ext4 definen cómo se guardan y localizan los archivos. No son compresores ni cableado."
+    },
+    {
+     "q": "¿Cuál es una ventaja de usar un navegador y servicios en la nube para trabajar un documento colaborativo?",
+     "options": [
+      "Varios usuarios pueden editar el mismo archivo y ver los cambios, sin intercambiar versiones por correo.",
+      "Garantizan que el documento no pueda perderse bajo ninguna circunstancia.",
+      "Eliminan por completo la necesidad de tener conexión a Internet."
+     ],
+     "answer": 0,
+     "explanation": "La edición colaborativa permite trabajo simultáneo. La nube depende de la conexión y no garantiza la ausencia de pérdida si no se gestionan accesos y copias."
+    },
+    {
+     "q": "Un estudiante intenta abrir un programa diseñado para otro sistema operativo y no funciona. ¿Qué concepto explica el problema?",
+     "options": [
+      "La compatibilidad entre aplicación y sistema operativo.",
+      "La ausencia de memoria caché en el procesador.",
+      "La resolución de la pantalla del equipo."
+     ],
+     "answer": 0,
+     "explanation": "Cada programa se compila para ciertos sistemas operativos; sin compatibilidad no se ejecuta o requiere emuladores. No es un problema de pantalla ni de caché."
+    },
+    {
+     "q": "Un docente explica el concepto de 'periférico'. ¿Cuál de los siguientes dispositivos es un periférico de salida?",
+     "options": [
+      "El escáner, que captura documentos físicos para el computador.",
+      "El micrófono, que registra sonidos del entorno.",
+      "La impresora, que presenta en papel la información procesada."
+     ],
+     "answer": 2,
+     "explanation": "Los periféricos de salida entregan resultados al usuario, como la impresora. Escáner y micrófono son de entrada."
+    }
+   ]
+  },
+  {
+   "id": "derecho-a-la-educacion-y-estructura-del-sector-e-v2",
+   "title": "Derecho a la educación y estructura del sector educativo (2.ª vuelta)",
+   "track": "Leyes y conocimiento general del concurso",
+   "questions": [
+    {
+     "q": "Según el artículo 67 de la Constitución Política, ¿cómo se define la educación?",
+     "options": [
+      "Como un derecho de la persona y un servicio público que tiene una función social.",
+      "Como un privilegio que se reconoce a quienes superan una evaluación de ingreso.",
+      "Como un servicio exclusivo del Estado financiado únicamente por las familias."
+     ],
+     "answer": 0,
+     "explanation": "El art. 67 declara la educación derecho de la persona y servicio público con función social, con la que se busca el acceso al conocimiento y a los demás bienes de la cultura."
+    },
+    {
+     "q": "¿Entre qué edades es obligatoria la educación según el artículo 67 de la Constitución?",
+     "options": [
+      "Entre los cuatro y los doce años, solo de primaria.",
+      "Entre los cinco y los quince años, con un mínimo de un año de preescolar y nueve de educación básica.",
+      "Entre los seis y los dieciocho años, con un mínimo de once grados."
+     ],
+     "answer": 1,
+     "explanation": "El art. 67 señala la obligatoriedad entre los 5 y los 15 años, que comprende como mínimo un año de preescolar y nueve de educación básica."
+    },
+    {
+     "q": "¿Quiénes son corresponsables de la educación, según el artículo 67?",
+     "options": [
+      "Únicamente el Ministerio de Educación y los docentes.",
+      "El Estado, la sociedad y la familia.",
+      "Solo las instituciones educativas privadas."
+     ],
+     "answer": 1,
+     "explanation": "El art. 67 establece que el Estado, la sociedad y la familia son responsables de la educación."
+    },
+    {
+     "q": "Una familia pregunta si en una institución estatal pueden cobrarle matrícula. ¿Qué establece la Constitución?",
+     "options": [
+      "La educación es gratuita en instituciones del Estado, sin perjuicio del cobro de derechos académicos a quienes puedan sufragarlos.",
+      "La educación estatal siempre se cobra según el estrato.",
+      "La gratuidad aplica solo a preescolar."
+     ],
+     "answer": 0,
+     "explanation": "El art. 67 establece la gratuidad en instituciones del Estado, sin perjuicio de cobros de derechos académicos a quienes puedan pagarlos."
+    },
+    {
+     "q": "¿Qué dispone el artículo 44 de la Constitución sobre los derechos de los niños?",
+     "options": [
+      "Que los derechos de los niños son de aplicación progresiva y solo para quienes asisten a la escuela.",
+      "Que los derechos de los niños tienen el mismo rango que los de los adultos y deben ponderarse siempre.",
+      "Que la educación y la cultura son derechos fundamentales de los niños y que sus derechos prevalecen sobre los de los demás."
+     ],
+     "answer": 2,
+     "explanation": "El art. 44 incluye entre los derechos fundamentales de los niños la educación y la cultura, y establece su prevalencia."
+    },
+    {
+     "q": "Un directivo del colegio quiere negar el cupo a un niño por una discapacidad. ¿Qué debe recordar a la luz de la Constitución?",
+     "options": [
+      "Que el acceso depende de la decisión autónoma del rector.",
+      "Que el Estado tiene obligaciones especiales en la educación de personas con limitaciones físicas o mentales, según el artículo 68.",
+      "Que la educación inclusiva solo se aplica en la educación superior."
+     ],
+     "answer": 1,
+     "explanation": "El art. 68 señala la educación de personas con limitaciones y capacidades excepcionales como obligación especial del Estado."
+    },
+    {
+     "q": "De acuerdo con el artículo 68, ¿quién tiene derecho a escoger el tipo de educación para los menores?",
+     "options": [
+      "El Ministerio de Educación.",
+      "La secretaría de educación departamental.",
+      "Los padres de familia."
+     ],
+     "answer": 2,
+     "explanation": "El art. 68 reconoce que los padres tienen derecho de escoger el tipo de educación para sus hijos menores."
+    },
+    {
+     "q": "Según el artículo 68, ¿qué se exige a las personas que enseñan?",
+     "options": [
+      "Reconocida idoneidad ética y pedagógica.",
+      "Experiencia mínima de diez años en el sector privado.",
+      "Pertenecer a una organización sindical del magisterio."
+     ],
+     "answer": 0,
+     "explanation": "El art. 68 señala que la enseñanza estará a cargo de personas de reconocida idoneidad ética y pedagógica."
+    },
+    {
+     "q": "Una comunidad indígena solicita una educación que respete su identidad cultural. ¿Qué respaldo constitucional tiene?",
+     "options": [
+      "Ninguno, porque el currículo debe ser idéntico para todo el país.",
+      "El artículo 44, que solo se refiere a los derechos de los adultos mayores.",
+      "El artículo 68, que reconoce el derecho de los grupos étnicos a una formación que respete y desarrolle su identidad cultural."
+     ],
+     "answer": 2,
+     "explanation": "El art. 68 garantiza a los integrantes de los grupos étnicos una formación que respete y desarrolle su identidad cultural."
+    },
+    {
+     "q": "¿Cuál es la función del Ministerio de Educación Nacional en la estructura del sector?",
+     "options": [
+      "Formular la política educativa nacional, regular y orientar el servicio, y definir lineamientos de calidad.",
+      "Administrar de manera directa cada una de las instituciones públicas.",
+      "Contratar y nombrar directamente a todos los docentes del país."
+     ],
+     "answer": 0,
+     "explanation": "El MEN es el ente rector del sector: formula políticas y lineamientos. La nominación y la administración corresponden a las entidades territoriales."
+    },
+    {
+     "q": "¿Qué es una entidad territorial certificada en educación (ETC)?",
+     "options": [
+      "Un organismo privado que otorga licencias a los colegios.",
+      "Un departamento, distrito o municipio que cumple los requisitos para administrar directamente el servicio educativo en su territorio.",
+      "Una institución educativa que ha obtenido certificación de alta calidad."
+     ],
+     "answer": 1,
+     "explanation": "Según la Ley 715 de 2001, las ETC son departamentos, distritos y municipios certificados que administran el servicio educativo. No son instituciones ni organismos privados."
+    },
+    {
+     "q": "Un municipio con menos de 100.000 habitantes no está certificado. ¿Quién administra su servicio educativo?",
+     "options": [
+      "La alcaldía sin supervisión alguna.",
+      "El Ministerio de Educación directamente.",
+      "La secretaría de educación del departamento, que presta apoyo y gestión."
+     ],
+     "answer": 2,
+     "explanation": "La Ley 715 de 2001 establece que los municipios no certificados dependen del departamento para la administración educativa."
+    },
+    {
+     "q": "¿Cuál es una función de las secretarías de educación de las entidades territoriales certificadas?",
+     "options": [
+      "Definir los estándares básicos de competencias de todo el país.",
+      "Administrar la planta docente y directiva, y ejercer inspección y vigilancia en su jurisdicción.",
+      "Expedir el Estatuto de Profesionalización Docente."
+     ],
+     "answer": 1,
+     "explanation": "Las secretarías administran el personal y la prestación del servicio y vigilan su calidad. Los estándares los define el MEN y el estatuto lo expide el Estado nacional."
+    },
+    {
+     "q": "¿Qué es el Decreto 1075 de 2015?",
+     "options": [
+      "El decreto único reglamentario del sector educación, que compila las normas reglamentarias vigentes.",
+      "Una ley que crea el Sistema General de Participaciones.",
+      "El estatuto que regula la carrera de los docentes."
+     ],
+     "answer": 0,
+     "explanation": "El Decreto 1075 compila los decretos reglamentarios del sector educación. El SGP y el estatuto docente se encuentran en otras normas."
+    },
+    {
+     "q": "Un rector es citado a una visita de inspección y vigilancia. ¿Cuál es el propósito de esta función del Estado?",
+     "options": [
+      "Verificar el cumplimiento de la normatividad y velar por la calidad y el cumplimiento de los fines de la educación.",
+      "Evaluar el desempeño individual de cada estudiante.",
+      "Reemplazar al consejo directivo en la toma de decisiones del colegio."
+     ],
+     "answer": 0,
+     "explanation": "El art. 67 de la Constitución asigna al Estado la regulación, inspección y vigilancia para velar por la calidad y los fines de la educación."
+    },
+    {
+     "q": "¿Qué significa que el Estado deba garantizar el 'acceso y permanencia' en el sistema educativo?",
+     "options": [
+      "Debe asegurar que los niños ingresen al sistema y cuenten con condiciones para continuar sus estudios.",
+      "Debe garantizar que todos los estudiantes aprueben cada año.",
+      "Debe obligar a los estudiantes a permanecer en la misma institución durante toda la básica."
+     ],
+     "answer": 0,
+     "explanation": "El art. 67 ordena al Estado garantizar cobertura y condiciones de acceso y permanencia. No significa promoción automática ni inmovilidad."
+    },
+    {
+     "q": "¿Cuál es la fuente principal de financiación de la educación pública en Colombia?",
+     "options": [
+      "Las donaciones de empresas privadas únicamente.",
+      "Los pagos mensuales de las familias de cada estudiante.",
+      "Los recursos del Sistema General de Participaciones transferidos a las entidades territoriales."
+     ],
+     "answer": 2,
+     "explanation": "La Constitución (arts. 356 y 357) y la Ley 715 de 2001 establecen el SGP para financiar la educación y otros servicios."
+    },
+    {
+     "q": "El artículo 68 de la Constitución también señala una garantía sobre educación religiosa. ¿Cuál es?",
+     "options": [
+      "La educación religiosa es obligatoria en todos los colegios públicos.",
+      "Nadie podrá ser obligado a recibir educación religiosa en los establecimientos del Estado.",
+      "Solo se puede ofrecer educación religiosa en colegios privados."
+     ],
+     "answer": 1,
+     "explanation": "El art. 68 protege la libertad de conciencia: en establecimientos del Estado nadie puede ser obligado a recibir educación religiosa."
+    },
+    {
+     "q": "Una institución privada ofrece educación formal. ¿Cuál es el fundamento constitucional que lo permite?",
+     "options": [
+      "El artículo 44, que prohíbe cualquier forma de educación privada.",
+      "El artículo 68, que reconoce que los particulares pueden fundar establecimientos educativos bajo las condiciones de la ley.",
+      "Ninguno, porque la educación formal es exclusiva del Estado."
+     ],
+     "answer": 1,
+     "explanation": "El art. 68 establece que los particulares pueden fundar establecimientos educativos, y el Estado los regula y vigila."
+    },
+    {
+     "q": "Un estudiante de un colegio público debe elegir entre varios programas del sector. ¿Cuál es la diferencia entre educación formal y no formal?",
+     "options": [
+      "No existe ninguna diferencia, ambas otorgan los mismos títulos.",
+      "La formal se imparte solo en colegios privados y la no formal en los públicos.",
+      "La formal se organiza por niveles y grados con títulos reconocidos; la no formal complementa conocimientos sin conducir a esos grados."
+     ],
+     "answer": 2,
+     "explanation": "La Ley 115 define la educación formal con niveles, grados y títulos, y la no formal como complemento sin sujeción a esos grados."
+    }
+   ]
+  }
+ ]
+}
