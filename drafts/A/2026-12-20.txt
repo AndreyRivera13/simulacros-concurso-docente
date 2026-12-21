@@ -1,0 +1,241 @@
+## ondas-y-sonido
+Q: Una onda en una cuerda tiene una longitud de onda de 0,8 m y una frecuencia de 5 Hz. ¿Cuál es su velocidad de propagación?
++ 4 m/s.
+- 6,25 m/s.
+- 0,16 m/s.
+E: Se aplica v = λ·f = 0,8 m × 5 Hz = 4 m/s. Dividir la frecuencia entre la longitud de onda (5/0,8 = 6,25) invierte la fórmula.
+
+Q: En una clase se observa que una onda sonora de 170 Hz viaja en el aire a 340 m/s. ¿Cuál es su longitud de onda?
++ 2 m.
+- 0,5 m.
+- 57.800 m.
+E: De v = λ·f se despeja λ = v/f = 340/170 = 2 m. El valor 0,5 m sale de dividir f entre v, y 57.800 m de multiplicar v por f.
+
+Q: Una onda completa 50 oscilaciones en 10 segundos. ¿Cuáles son su frecuencia y su periodo?
++ Frecuencia de 5 Hz y periodo de 0,2 s.
+- Frecuencia de 0,2 Hz y periodo de 5 s.
+- Frecuencia de 5 Hz y periodo de 5 s.
+E: La frecuencia es el número de oscilaciones por segundo: 50/10 = 5 Hz. El periodo es el inverso de la frecuencia: T = 1/f = 1/5 = 0,2 s.
+
+Q: Dos ondas sonoras que viajan por el aire tienen la misma frecuencia, pero una tiene mayor amplitud que la otra. ¿En qué se diferencian al escucharlas?
++ La de mayor amplitud se percibe con mayor intensidad (más fuerte), pero con el mismo tono.
+- La de mayor amplitud se percibe más aguda, porque vibra más rápido.
+- La de mayor amplitud viaja más rápido por el aire.
+E: La amplitud se relaciona con la energía transportada y, por tanto, con la intensidad (volumen); el tono depende de la frecuencia, que aquí es igual en ambas.
+
+Q: Un violín y una flauta tocan la misma nota con la misma intensidad, pero se pueden distinguir fácilmente. ¿Qué cualidad del sonido permite diferenciarlos?
++ El timbre, que depende de la forma de la onda y de los armónicos de cada instrumento.
+- El tono, porque cada instrumento produce una frecuencia distinta.
+- La longitud de onda, porque cada instrumento emite ondas de distinto tamaño.
+E: Con la misma nota, la frecuencia, el tono y la longitud de onda coinciden; lo que cambia es el timbre, determinado por la forma de la onda.
+
+Q: Un astronauta golpea una campana dentro de una cámara de vacío. Un observador ve el movimiento, pero no oye nada. ¿Por qué?
++ Porque el sonido es una onda mecánica y necesita un medio material para propagarse.
+- Porque el vacío absorbe el sonido y lo convierte en luz.
+- Porque en el vacío el sonido se vuelve ultrasonido, que el oído no percibe.
+E: Las ondas mecánicas, como el sonido, se transmiten por la vibración de las partículas de un medio; en el vacío no hay partículas que vibren.
+
+Q: Una embarcación usa un sonar que emite un pulso y recibe el eco reflejado en el fondo 0,4 s después. Si el sonido viaja en el agua a 1.500 m/s, ¿a qué profundidad está el fondo?
++ 300 m.
+- 600 m.
+- 3.750 m.
+E: En 0,4 s el sonido recorre ida y vuelta: 1.500 × 0,4 = 600 m; la profundidad es la mitad, 300 m. Olvidar dividir entre dos da 600 m.
+
+Q: Durante una tormenta, un estudiante ve un relámpago y escucha el trueno 6 s después. Si el sonido viaja a 340 m/s, ¿aproximadamente a qué distancia cayó el rayo?
++ A unos 2 km.
+- A unos 57 m.
+- A unos 4 km.
+E: d = v·t = 340 m/s × 6 s ≈ 2.040 m, es decir, unos 2 km. Duplicar el resultado sería un error porque aquí no hay eco: la luz llega casi instantáneamente y solo se cuenta el viaje del sonido.
+
+Q: Una ambulancia con la sirena encendida se acerca a una persona detenida en la acera y luego se aleja. ¿Cómo percibe la persona el sonido de la sirena?
++ Más agudo mientras la ambulancia se acerca y más grave cuando se aleja.
+- Más fuerte mientras se acerca y más agudo cuando se aleja.
+- Igual de agudo todo el tiempo, porque la sirena no cambia su frecuencia.
+E: Es el efecto Doppler: al acercarse la fuente, las ondas llegan más juntas y la frecuencia percibida aumenta; al alejarse, llegan más separadas y la frecuencia percibida disminuye. La frecuencia emitida no cambia.
+
+Q: Un diapasón que vibra se coloca sobre la caja de resonancia de una guitarra y el sonido se hace más intenso. ¿Qué fenómeno explica este aumento?
++ La resonancia: la caja vibra con la misma frecuencia del diapasón y amplifica el sonido.
+- La difracción: el sonido rodea la caja y se concentra en su interior.
+- La refracción: el sonido cambia de dirección al entrar en la madera.
+E: La resonancia ocurre cuando un cuerpo es excitado a una de sus frecuencias naturales y vibra con gran amplitud; así las cajas de los instrumentos amplifican el sonido.
+
+Q: Un muro separa a dos estudiantes que conversan y aun así pueden oírse porque el sonido rodea el borde del muro. ¿Qué fenómeno ondulatorio ocurre?
++ Difracción.
+- Reflexión.
+- Interferencia destructiva.
+E: La difracción es la capacidad de las ondas de desviarse y rodear obstáculos o atravesar aberturas; la reflexión sería el rebote del sonido en el muro.
+
+Q: Un estudiante genera pulsos en un resorte moviendo su extremo de lado a lado, de modo que cada espira se desplaza perpendicularmente a la dirección en que avanza el pulso. ¿Qué tipo de onda produce?
++ Una onda transversal.
+- Una onda longitudinal.
+- Una onda electromagnética.
+E: Si la vibración del medio es perpendicular a la dirección de propagación, la onda es transversal; si es paralela (compresiones y expansiones), es longitudinal.
+
+Q: Un estudiante afirma que las ondas que se forman en la superficie de un estanque transportan el agua desde el centro hasta la orilla. ¿Cuál es la corrección adecuada?
++ Las ondas transportan energía, pero no materia: el agua solo oscila alrededor de su posición de equilibrio.
+- Las ondas sí transportan agua, pero solo si su frecuencia es alta.
+- Las ondas transportan materia y energía al mismo tiempo y en igual cantidad.
+E: En una onda las partículas del medio oscilan y vuelven a su posición, mientras la energía se propaga de un punto a otro; por eso un corcho en el agua sube y baja sin desplazarse hacia la orilla.
+
+Q: El sonido se produce en el aire y luego pasa al agua. ¿Qué ocurre con su frecuencia y con su velocidad?
++ La frecuencia se mantiene igual y la velocidad aumenta, por lo que también aumenta la longitud de onda.
+- La frecuencia aumenta al pasar al agua y la velocidad se mantiene igual en ambos medios.
+- La frecuencia y la velocidad disminuyen en la misma proporción, por lo que la longitud de onda no cambia.
+E: La frecuencia depende solo de la fuente. La velocidad depende del medio y es mayor en el agua que en el aire; como v = λ·f y f no cambia, λ aumenta.
+
+Q: Un murciélago emite sonidos de 50.000 Hz para orientarse y cazar. ¿Cómo se clasifican estos sonidos?
++ Como ultrasonidos, porque superan el límite superior audible para el ser humano (unos 20.000 Hz).
+- Como infrasonidos, porque son sonidos producidos por animales.
+- Como sonidos audibles, porque el ser humano percibe cualquier frecuencia.
+E: El oído humano percibe aproximadamente entre 20 Hz y 20.000 Hz; por encima de ese rango se habla de ultrasonido y por debajo de 20 Hz, de infrasonido.
+
+Q: En un laboratorio, el sonido viaja a unos 340 m/s en el aire, a unos 1.500 m/s en el agua y a unos 5.000 m/s en el acero. ¿Qué conclusión se obtiene de estos datos?
++ La velocidad del sonido depende del medio: suele ser mayor en sólidos que en líquidos y mayor en líquidos que en gases.
+- La velocidad del sonido es una constante universal que no depende del medio.
+- El sonido viaja más rápido en los gases, porque sus partículas se mueven con más libertad.
+E: En medios más rígidos y con partículas más cercanas, la vibración se transmite con mayor rapidez; por eso el sonido es más veloz en sólidos que en líquidos y gases.
+
+Q: Dos estudiantes comparan dos ondas sonoras en el aire: una de 200 Hz y otra de 800 Hz. ¿Cuál es la relación entre sus longitudes de onda?
++ La onda de 200 Hz tiene una longitud de onda cuatro veces mayor que la de 800 Hz.
+- La onda de 200 Hz tiene una longitud de onda cuatro veces menor que la de 800 Hz.
+- Ambas tienen la misma longitud de onda, porque viajan en el mismo medio.
+E: En el mismo medio la velocidad es igual, y λ = v/f, así que la longitud de onda es inversamente proporcional a la frecuencia: 800/200 = 4.
+
+Q: En una cuerda fija por sus extremos se forma una onda estacionaria. ¿Qué la caracteriza?
++ Tiene nodos, puntos que no vibran, y vientres, puntos de máxima amplitud, por la superposición de ondas que viajan en sentidos opuestos.
+- Todas sus partículas vibran con la misma amplitud y la onda se desplaza a lo largo de la cuerda sin puntos fijos.
+- Es una onda que no transporta energía y que solo puede formarse cuando la cuerda está en el vacío.
+E: Una onda estacionaria resulta de la interferencia de dos ondas iguales que se propagan en sentidos contrarios; los nodos permanecen en reposo y los vientres oscilan con amplitud máxima.
+
+Q: Una estación de radio emite a 100 MHz y sus ondas viajan a 3 × 10^8 m/s. ¿Cuál es la longitud de onda de la señal?
++ 3 m.
+- 0,33 m.
+- 300 m.
+E: 100 MHz = 1 × 10^8 Hz; λ = v/f = 3 × 10^8 / 1 × 10^8 = 3 m. Las ondas de radio son electromagnéticas y cumplen la misma relación v = λ·f.
+
+Q: Las ondas electromagnéticas se ordenan según su frecuencia creciente así: radio, microondas, infrarrojo, luz visible, ultravioleta, rayos X y rayos gamma. ¿Qué ocurre con la longitud de onda a lo largo de este orden?
++ Disminuye, porque en el vacío todas viajan a la misma velocidad y λ = c/f.
+- Aumenta, porque la longitud de onda crece con la frecuencia.
+- Se mantiene constante, porque la longitud de onda no depende de la frecuencia.
+E: En el vacío todas las ondas electromagnéticas se propagan a c; por tanto, a mayor frecuencia, menor longitud de onda.
+
+## el-concurso-docente-etapas-pruebas-y-puntajes-v2
+Q: Una aspirante a docente de aula obtiene los siguientes puntajes: 80 en aptitudes y competencias básicas, 60 en la psicotécnica, 50 en la valoración de antecedentes y 70 en la entrevista. ¿Cuál es su puntaje total ponderado?
++ 69,0.
+- 65,0.
+- 61,5.
+E: Para docentes los pesos son 55 %, 5 %, 30 % y 10 %: 80×0,55 = 44; 60×0,05 = 3; 50×0,30 = 15; 70×0,10 = 7. Total: 44 + 3 + 15 + 7 = 69.
+
+Q: Al publicarse los resultados, un aspirante a docente ve que obtuvo 58 en la prueba de aptitudes y competencias básicas; sin embargo, confía en que sus puntajes de 100 en la psicotécnica, en antecedentes y en la entrevista le permitirán seguir. ¿Qué ocurre con su participación?
++ No puede continuar en el proceso, porque no alcanzó el mínimo de 60/100 en la única prueba eliminatoria.
+- Continúa, porque el promedio ponderado de todas sus pruebas supera 60.
+- Continúa, porque solo se exige el mínimo en la valoración de antecedentes.
+E: Según el artículo 13 del Acuerdo de convocatoria 2026, quien no obtiene el mínimo en la prueba de aptitudes y competencias básicas no continúa, sin importar sus otros resultados.
+
+Q: Una docente que ya está inscrita en el escalafón participa en un nuevo concurso para otro empleo de carrera docente y es nombrada en periodo de prueba. ¿Qué pasa con el empleo del que es titular mientras cumple ese periodo?
++ Se declara en vacancia temporal y solo puede proveerse mediante encargo o nombramiento provisional, mientras ella decide si continúa en el nuevo empleo o regresa.
+- Se declara en vacancia definitiva y se ofrece de inmediato en el siguiente concurso, porque ella ya no puede regresar a él.
+- Lo pierde de manera automática y definitiva desde el día de su posesión en el nuevo empleo de carrera.
+E: El artículo 36 del Acuerdo 244 de 2026 dispone que el empleo de origen queda en vacancia temporal mientras dura el periodo de prueba; la educadora conserva sus condiciones laborales y puede regresar en los casos previstos.
+
+Q: La entidad territorial evalúa el periodo de prueba de un docente recién nombrado. Según el Acuerdo de convocatoria, ¿qué condición mínima de servicio exige el artículo 31 del Decreto Ley 1278 de 2002 para esa evaluación?
++ Un periodo de servicio no menor a cuatro (4) meses en el respectivo año académico.
+- Un periodo de servicio no menor a un (1) año completo.
+- Un periodo de servicio no menor a dos (2) meses en el año académico.
+E: El artículo 35 del Acuerdo 244 de 2026 remite al artículo 31 del Decreto Ley 1278 de 2002, que exige un periodo de servicio no menor a cuatro meses en el respectivo año académico.
+
+Q: ¿Cómo define el Acuerdo de convocatoria la "firmeza individual" de una lista de elegibles?
++ Cuando la lista tiene efectos jurídicos particulares respecto de los elegibles sobre los que la CNSC no recibió solicitud de exclusión o, habiéndola recibido, ya la resolvió.
+- Cuando la lista tiene plenos efectos jurídicos respecto de todas las posiciones que la integran, sin importar las exclusiones.
+- Cuando cada aspirante acepta por escrito su nombramiento en periodo de prueba ante la entidad territorial.
+E: La firmeza completa abarca todas las posiciones de la lista; la individual se refiere a posiciones concretas sin solicitudes de exclusión pendientes, y permite nombrar a esos elegibles si están en posición meritoria.
+
+Q: Dos aspirantes empatan en el puntaje total de la lista de elegibles. Ninguno es víctima ni persona con discapacidad, nadie tiene derechos de carrera y ambos votaron en las elecciones anteriores. ¿Cuál es el siguiente criterio que se revisa, según el Acuerdo 244 de 2026?
++ El mayor puntaje en la prueba de aptitudes y competencias básicas.
+- El mayor puntaje en la prueba psicotécnica.
+- El sorteo con citación previa de los interesados.
+E: Tras los criterios de víctima, discapacidad, derechos de carrera, voto y judicatura (este último solo si ambos son abogados), el Acuerdo 244 de 2026 ordena preferir a quien obtuvo mayor puntaje en aptitudes y competencias básicas; la psicotécnica viene después y el sorteo es el último recurso.
+
+Q: ¿En qué orden se realiza la audiencia pública de escogencia de vacante definitiva en establecimiento educativo?
++ En estricto orden descendente de mérito, para que cada elegible escoja la vacante del empleo al que se presentó.
+- En orden alfabético de los apellidos de los elegibles que asisten a la audiencia.
+- En orden de llegada a la sede de la audiencia el día de su realización.
+E: El artículo 31 del Acuerdo 244 de 2026 establece que la audiencia se hace en estricto orden descendente de mérito y que cada elegible escoge una vacante del empleo para el cual concursó.
+
+Q: Sobre una lista de elegibles hay una solicitud de exclusión en trámite cuando se va a celebrar la audiencia de escogencia de vacante. ¿Quiénes pueden ser convocados a la audiencia?
++ Únicamente los elegibles ubicados en posición meritoria anterior a la primera solicitud de exclusión pendiente de decisión.
+- Todos los integrantes de la lista, incluidos quienes están por debajo de la posición cuestionada, sin importar la solicitud en trámite.
+- Únicamente el elegible que presentó la solicitud de exclusión y quien ocupa la posición cuestionada.
+E: Así lo dispone el artículo 31 del Acuerdo 244 de 2026, para no afectar posiciones que podrían cambiar si prospera la exclusión.
+
+Q: Un elegible quiere saber si una plaza que le interesa sigue disponible después de la audiencia de otro proceso. ¿Cuáles son los medios oficiales de publicación y comunicación de las actuaciones del concurso?
++ El SIMO y el sitio web de la CNSC (www.cnsc.gov.co).
+- Las redes sociales de cada institución educativa.
+- Los avisos publicados en la cartelera de la secretaría de educación.
+E: El artículo 38 del Acuerdo 244 de 2026 señala a SIMO y al sitio web de la CNSC como medios oficiales de publicación y comunicación, sin perjuicio de las notificaciones que deban surtirse.
+
+Q: Una aspirante no fue admitida en la verificación de requisitos mínimos. Al revisar su caso, se encuentra que cargó en SIMO un certificado de experiencia sin las fechas de inicio y terminación. ¿Qué lección se desprende para preparar la inscripción?
++ Cargar oportunamente documentos que cumplan los requisitos de contenido exigidos, porque la verificación se hace solo con lo aportado en SIMO.
+- Esperar a la etapa de entrevista para entregar los documentos que le faltaron en la inscripción.
+- Enviar los documentos faltantes por correo a la institución educativa donde quiere trabajar.
+E: La verificación de requisitos mínimos se realiza con los documentos cargados en SIMO dentro de los plazos; por eso los certificados deben cumplir lo exigido y cargarse antes del cierre de inscripciones.
+
+Q: ¿Qué diferencia hay entre la verificación de requisitos mínimos y la valoración de antecedentes?
++ La verificación solo determina si el aspirante es admitido o no admitido, mientras que la valoración de antecedentes asigna puntaje por la formación y la experiencia acreditadas.
+- Ambas etapas asignan puntaje al aspirante, pero la verificación de requisitos pesa más en el total.
+- La verificación se hace antes de las pruebas escritas y la valoración de antecedentes después del nombramiento.
+E: La verificación de requisitos mínimos no da puntaje: define la admisión. La valoración de antecedentes es clasificatoria y aporta hasta el 30 % del puntaje total para docentes.
+
+Q: Un aspirante a rector obtiene 65/100 en la prueba de aptitudes y competencias básicas. ¿Puede continuar en el proceso?
++ No, porque para directivos docentes el mínimo aprobatorio es 70/100.
+- Sí, porque para todos los cargos el mínimo es 60/100.
+- Sí, porque la prueba de aptitudes es clasificatoria para directivos.
+E: El artículo 13 del Acuerdo 2026 fija 60/100 para docentes y 70/100 para directivos docentes; con 65, el aspirante a directivo no alcanza el mínimo de la prueba eliminatoria.
+
+Q: ¿En qué se diferencian los pesos de las pruebas de un directivo docente respecto de los de un docente de aula?
++ Para directivos, la psicotécnica pesa 10 % y los antecedentes 25 %; para docentes, la psicotécnica pesa 5 % y los antecedentes 30 %.
+- Para directivos, la entrevista pesa 20 % y los antecedentes 20 %; para docentes, ambas pesan 10 %.
+- No hay diferencia: todas las pruebas pesan igual para ambos cargos.
+E: En la tabla del artículo 13 del Acuerdo 2026, aptitudes pesa 55 % y entrevista 10 % para ambos; cambian la psicotécnica (10 % directivos, 5 % docentes) y antecedentes (25 % directivos, 30 % docentes).
+
+Q: Un aspirante quiere obtener copia del cuadernillo para estudiar después de presentar la prueba, pero se le informa que no es posible fuera de los casos previstos. ¿Por qué?
++ Porque las pruebas tienen carácter reservado y solo se conocen en desarrollo de las reclamaciones, en las condiciones que indique la CNSC.
+- Porque los cuadernillos se destruyen el mismo día de la aplicación y ya no existe ninguna copia.
+- Porque el acceso a los cuadernillos está reservado únicamente a quienes aspiran a cargos de directivos docentes.
+E: El parágrafo primero del artículo 13 del Acuerdo 2026, con base en la Ley 909 de 2004, establece el carácter reservado de las pruebas.
+
+Q: Una docente presenta un título de maestría adicional al requisito mínimo. En la valoración de antecedentes 2026, ¿en qué categoría se valora ese título?
++ En educación formal adicional, dentro del componente de educación.
+- En formación continua, como un curso corto.
+- En experiencia docente, como tiempo de servicio.
+E: Los posgrados adicionales son educación formal; la formación continua corresponde a cursos, diplomados u otros estudios no formales, y la experiencia se mide por tiempo de servicio.
+
+Q: Un aspirante se pregunta cuándo se posesiona quien es nombrado tras superar el concurso. ¿Qué etapa sigue inmediatamente después de la audiencia pública de escogencia de vacante?
++ El nombramiento en periodo de prueba y la posesión, a cargo del nominador.
+- La verificación de requisitos mínimos de los aspirantes admitidos.
+- La inscripción de los elegibles al concurso en la plataforma SIMO.
+E: Según el artículo 3 del Acuerdo 2026, la última etapa es el nombramiento en periodo de prueba y la posesión; la verificación de requisitos e inscripciones ocurren antes.
+
+Q: ¿Qué documento fija las reglas específicas del proceso de selección para una entidad territorial, como el número del proceso y las etapas, y se considera la "ley del concurso"?
++ El Acuerdo de convocatoria expedido por la CNSC para esa entidad territorial.
+- El manual de convivencia de las instituciones educativas oficiales.
+- El plan de desarrollo del municipio.
+E: La CNSC expide un Acuerdo de convocatoria por entidad territorial (por ejemplo, el Acuerdo 244 de 2026 para San José de Cúcuta, Proceso de Selección 2963); sus reglas obligan a la administración y a los aspirantes.
+
+Q: ¿Qué papel cumple el Anexo técnico de los procesos de selección 2026?
++ Detalla de manera común para todos los procesos aspectos como la inscripción, las pruebas, los antecedentes, la entrevista y las listas.
+- Reemplaza las normas constitucionales y legales en todo lo relacionado con el concurso docente.
+- Define el plan de estudios y los contenidos que debe enseñar cada institución educativa oficial.
+E: El Anexo técnico es un documento común a los procesos de selección 2026 que complementa los acuerdos y precisa procedimientos y criterios de cada etapa.
+
+Q: Una aspirante quiere saber qué competencias comportamentales se esperan de un docente, pues serán valoradas en la entrevista. ¿En qué documento oficial se describen?
++ En la Resolución 003842 de 2022 del MEN, Manual de Funciones, Requisitos y Competencias.
+- En el Decreto 1290 de 2009, sobre evaluación de estudiantes.
+- En la Ley 1620 de 2013, sobre convivencia escolar.
+E: La Resolución 003842 de 2022 define funciones, requisitos y competencias de docentes y directivos docentes, incluidas las comportamentales que valora la entrevista.
+
+Q: Un aspirante inscrito quiere presentar una reclamación contra los resultados de una prueba. ¿Por cuál medio debe hacerlo, según las reglas del concurso?
++ A través de SIMO, dentro del término establecido para esa etapa.
+- Mediante una carta enviada a la institución educativa de su preferencia.
+- De forma verbal ante el rector de cualquier colegio oficial.
+E: SIMO es el medio oficial para las actuaciones del aspirante, incluidas las reclamaciones, que solo proceden dentro de los plazos fijados para cada etapa.

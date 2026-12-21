@@ -1,0 +1,423 @@
+{
+ "version": "B",
+ "date": "2026-12-20",
+ "n": 36,
+ "kind": "estudio",
+ "difficulty": "Intermedio-alto",
+ "topics": [
+  {
+   "id": "componentes-del-area-guia-30-2008-y-orientacione-v2",
+   "title": "Componentes del área: Guía 30 (2008) y Orientaciones Curriculares de T&I (2022) (2.ª vuelta)",
+   "track": "Disciplinar: Tecnología e Informática",
+   "questions": [
+    {
+     "q": "¿Cuál es la principal diferencia entre los componentes de la Guía 30 (2008) y los de las Orientaciones Curriculares de Tecnología e Informática (2022)?",
+     "options": [
+      "Las Orientaciones de 2022 conservan cuatro componentes, pero incorporan explícitamente la informática en cada uno de ellos.",
+      "Las Orientaciones de 2022 eliminan los componentes y los reemplazan por una lista de programas de computador.",
+      "La Guía 30 tenía ocho componentes y las Orientaciones de 2022 los redujeron a dos."
+     ],
+     "answer": 0,
+     "explanation": "La Guía 30 organiza el área en cuatro componentes centrados en la tecnología; las Orientaciones de 2022 mantienen esa estructura e incluyen la informática, por ejemplo en \"Tecnología, informática y sociedad\"."
+    },
+    {
+     "q": "¿Cuál de los siguientes es uno de los cuatro componentes estructurales de las Orientaciones Curriculares de Tecnología e Informática (2022)?",
+     "options": [
+      "Ofimática y manejo de hojas de cálculo.",
+      "Robótica educativa y programación de videojuegos.",
+      "Naturaleza y evolución de la tecnología y la informática."
+     ],
+     "answer": 2,
+     "explanation": "Los cuatro componentes de 2022 son: naturaleza y evolución de la tecnología y la informática; uso y apropiación de la T&I; solución de problemas con T&I; y tecnología, informática y sociedad."
+    },
+    {
+     "q": "Un docente de 9.º pide a sus estudiantes comparar cómo funcionaba el telégrafo con la forma en que hoy se envían mensajes por internet, y explicar qué conceptos tecnológicos se mantienen. ¿Qué componente trabaja principalmente?",
+     "options": [
+      "Naturaleza y evolución de la tecnología y la informática.",
+      "Uso y apropiación de la tecnología y la informática.",
+      "Solución de problemas con tecnología e informática."
+     ],
+     "answer": 0,
+     "explanation": "Estudiar la evolución histórica de los sistemas de comunicación y sus conceptos fundamentales corresponde al componente de naturaleza y evolución."
+    },
+    {
+     "q": "En una clase de 4.º, los estudiantes aprenden a usar una tableta de forma segura, a guardar archivos y a elegir la aplicación adecuada para dibujar. ¿Qué componente se desarrolla principalmente?",
+     "options": [
+      "Tecnología, informática y sociedad.",
+      "Uso y apropiación de la tecnología y la informática.",
+      "Naturaleza y evolución de la tecnología y la informática."
+     ],
+     "answer": 1,
+     "explanation": "El uso adecuado, pertinente y seguro de artefactos, productos y herramientas corresponde al componente de uso y apropiación."
+    },
+    {
+     "q": "Los estudiantes de 10.º detectan que en su barrio se acumulan residuos, investigan las causas, diseñan un sistema de separación con sensores y evalúan su funcionamiento. ¿Qué componente se trabaja principalmente?",
+     "options": [
+      "Naturaleza y evolución de la tecnología y la informática.",
+      "Uso y apropiación de la tecnología y la informática.",
+      "Solución de problemas con tecnología e informática."
+     ],
+     "answer": 2,
+     "explanation": "Identificar un problema y proponer, diseñar, construir y evaluar una solución tecnológica es el núcleo del componente de solución de problemas."
+    },
+    {
+     "q": "Un grupo de 11.º analiza cómo el uso de algoritmos de recomendación en redes sociales puede afectar la privacidad y la formación de opinión de los jóvenes. ¿Qué componente se trabaja principalmente?",
+     "options": [
+      "Tecnología, informática y sociedad.",
+      "Uso y apropiación de la tecnología y la informática.",
+      "Solución de problemas con tecnología e informática."
+     ],
+     "answer": 0,
+     "explanation": "Valorar críticamente los impactos sociales, éticos y ambientales de la tecnología y la informática corresponde al componente de tecnología, informática y sociedad."
+    },
+    {
+     "q": "Según las Orientaciones Curriculares de Tecnología e Informática (2022), ¿qué puede hacer una institución con las competencias y evidencias de aprendizaje propuestas?",
+     "options": [
+      "Modificarlas únicamente si el Ministerio de Educación Nacional aprueba previamente cada cambio propuesto.",
+      "Reemplazar los componentes del área por los de otra área obligatoria, como matemáticas o lenguaje.",
+      "Hacer propuestas propias, siempre que conserve los componentes estructurales y las articule con su sistema de evaluación (SIEE)."
+     ],
+     "answer": 2,
+     "explanation": "Las orientaciones son referentes flexibles: la institución tiene autonomía curricular dentro de los componentes y debe articular la evaluación con su SIEE."
+    },
+    {
+     "q": "¿Qué formas de pensamiento destacan las Orientaciones Curriculares de Tecnología e Informática (2022)?",
+     "options": [
+      "El pensamiento tecnológico, de diseño, computacional, sistémico y crítico.",
+      "El pensamiento algebraico, geométrico y estadístico únicamente.",
+      "El pensamiento memorístico y repetitivo."
+     ],
+     "answer": 0,
+     "explanation": "Las orientaciones de 2022 promueven esas formas de pensamiento como parte del desarrollo de competencias en tecnología e informática."
+    },
+    {
+     "q": "Una docente organiza un espacio donde los estudiantes diseñan, fabrican y comparten objetos con herramientas sencillas, aprenden de los errores y trabajan en comunidad. ¿Qué estrategia didáctica emergente, mencionada en las Orientaciones de 2022, aplica?",
+     "options": [
+      "La clase magistral expositiva.",
+      "El Movimiento Maker.",
+      "La evaluación estandarizada externa."
+     ],
+     "answer": 1,
+     "explanation": "El Movimiento Maker promueve el aprendizaje mediante la construcción y fabricación, la experimentación y el trabajo colaborativo."
+    },
+    {
+     "q": "Una institución integra ciencias, tecnología, ingeniería y matemáticas con enfoque social y ambiental en un proyecto sobre el agua de su vereda. ¿Qué estrategia, reconocida en las Orientaciones de 2022, se evidencia?",
+     "options": [
+      "El aprendizaje memorístico de definiciones técnicas.",
+      "STEM+.",
+      "La enseñanza separada de las áreas por asignaturas sin relación entre sí."
+     ],
+     "answer": 1,
+     "explanation": "STEM+ articula ciencia, tecnología, ingeniería y matemáticas con otras dimensiones, como la social y la ambiental, para resolver problemas del contexto."
+    },
+    {
+     "q": "Un docente trabaja en una sede sin computadores y propone a los estudiantes escribir con tarjetas las instrucciones para que un compañero recorra un laberinto dibujado en el piso. ¿Qué desarrolla esta actividad?",
+     "options": [
+      "El uso y apropiación de software especializado.",
+      "El pensamiento computacional mediante actividades desconectadas, sin necesidad de computadores.",
+      "Solo la motricidad, sin relación con el área de Tecnología e Informática."
+     ],
+     "answer": 1,
+     "explanation": "El pensamiento computacional puede desarrollarse sin computadores mediante algoritmos, secuencias y depuración; las orientaciones reconocen estas actividades desconectadas."
+    },
+    {
+     "q": "¿Qué norma incluye Tecnología e Informática entre las áreas obligatorias y fundamentales de la educación básica?",
+     "options": [
+      "La Ley 1620 de 2013, sobre convivencia escolar.",
+      "La Ley 115 de 1994, Ley General de Educación.",
+      "El Decreto 1290 de 2009, sobre evaluación de los aprendizajes."
+     ],
+     "answer": 1,
+     "explanation": "El artículo 23 de la Ley 115 de 1994 enumera Tecnología e Informática entre las áreas obligatorias y fundamentales; el Decreto 1290 trata la evaluación de estudiantes y la Ley 1620, la convivencia escolar."
+    },
+    {
+     "q": "Una docente de 2.º quiere planear con base en la Guía 30. ¿Con qué grupo de grados debe consultar las competencias y desempeños?",
+     "options": [
+      "Con el grupo de 1.º a 3.º.",
+      "Con el grupo de 6.º a 7.º.",
+      "Con el grupo de 4.º a 5.º."
+     ],
+     "answer": 0,
+     "explanation": "La Guía 30 organiza las competencias en cinco grupos de grados: 1.º a 3.º, 4.º a 5.º, 6.º a 7.º, 8.º a 9.º y 10.º a 11.º."
+    },
+    {
+     "q": "¿Cuál es el propósito central de la Guía 30 al hablar de \"alfabetización tecnológica\"?",
+     "options": [
+      "Que todos los estudiantes sepan programar en un lenguaje específico.",
+      "Que los estudiantes memoricen la historia de los inventos más importantes.",
+      "Que las personas comprendan, usen, evalúen y transformen la tecnología de manera crítica y responsable."
+     ],
+     "answer": 2,
+     "explanation": "La alfabetización tecnológica busca una relación reflexiva y crítica con la tecnología, más allá del manejo instrumental de herramientas."
+    },
+    {
+     "q": "En la Guía 30, conceptos como sistema, componente, estructura, función, recurso, optimización y proceso se abordan principalmente en el componente de:",
+     "options": [
+      "Solución de problemas con tecnología.",
+      "Tecnología y sociedad.",
+      "Naturaleza y evolución de la tecnología."
+     ],
+     "answer": 2,
+     "explanation": "El componente de naturaleza y evolución incluye las características y objetivos de la tecnología y sus conceptos fundamentales."
+    },
+    {
+     "q": "Un docente evalúa un proyecto y pide a cada grupo entregar el prototipo, el diario de diseño y una sustentación oral. ¿Por qué estas producciones son útiles para valorar el aprendizaje?",
+     "options": [
+      "Porque reemplazan la necesidad de definir aprendizajes esperados.",
+      "Porque son evidencias de aprendizaje: muestras observables de lo que los estudiantes saben y saben hacer.",
+      "Porque permiten asignar una nota definitiva sin necesidad de revisar el proceso seguido."
+     ],
+     "answer": 1,
+     "explanation": "Las evidencias muestran el desarrollo de la competencia y permiten retroalimentar; no sustituyen la definición de los aprendizajes esperados."
+    },
+    {
+     "q": "Al analizar un producto tecnológico, un docente pide a sus estudiantes identificar qué necesidad satisface, cómo funciona, qué materiales usa y qué impactos genera. ¿Qué estrategia didáctica propia del área aplica?",
+     "options": [
+      "El análisis de productos tecnológicos.",
+      "La solución de ejercicios de cálculo.",
+      "La lectura de un texto literario."
+     ],
+     "answer": 0,
+     "explanation": "El análisis de productos tecnológicos es una de las estrategias didácticas propuestas para el área, pues permite comprender la relación entre necesidad, diseño, funcionamiento e impacto."
+    },
+    {
+     "q": "Un docente quiere que sus estudiantes mejoren una solución ya construida: revisan fallas, proponen cambios y vuelven a probarla. ¿Qué estrategia didáctica se evidencia?",
+     "options": [
+      "Diseño y rediseño.",
+      "Copia de un modelo terminado.",
+      "Evaluación sumativa final sin retroalimentación."
+     ],
+     "answer": 0,
+     "explanation": "El diseño y rediseño promueve la mejora iterativa de una solución a partir de pruebas y análisis de fallas."
+    },
+    {
+     "q": "Un docente analiza los efectos de la automatización en el empleo de su región y promueve que los estudiantes propongan acciones ciudadanas responsables. ¿Qué enfoque didáctico, mencionado en las Orientaciones de 2022, utiliza?",
+     "options": [
+      "El enfoque de evaluación diagnóstica.",
+      "El enfoque CTS (ciencia, tecnología y sociedad).",
+      "El enfoque de repetición de procedimientos técnicos."
+     ],
+     "answer": 1,
+     "explanation": "El enfoque CTS estudia las relaciones entre ciencia, tecnología y sociedad, y favorece una valoración crítica y una participación responsable."
+    },
+    {
+     "q": "Un coordinador afirma que en Tecnología e Informática basta con enseñar a usar el procesador de texto. ¿Cuál es la respuesta más coherente con los referentes del área?",
+     "options": [
+      "Tiene razón, porque el área se limita al manejo de herramientas de ofimática y de procesadores de texto.",
+      "Tiene razón, porque los demás contenidos del área solo corresponden a otras asignaturas, como matemáticas.",
+      "El área es más amplia: incluye artefactos, procesos y sistemas, la solución de problemas y la reflexión sobre la relación entre tecnología, informática y sociedad."
+     ],
+     "answer": 2,
+     "explanation": "Los referentes del área (Guía 30 y Orientaciones 2022) plantean una formación integral en tecnología e informática, que va más allá del uso de herramientas de oficina."
+    }
+   ]
+  },
+  {
+   "id": "leyes-desde-cero-constitucion-estado-social-de-d-v2",
+   "title": "Leyes desde cero: Constitución, Estado social de derecho y jerarquía normativa (2.ª vuelta)",
+   "track": "Leyes y conocimiento general del concurso",
+   "questions": [
+    {
+     "q": "Una secretaría de educación expide una resolución que niega a un estudiante el cupo por su condición de discapacidad, en contra de lo que ordenan la ley y la Constitución. ¿Qué principio permite concluir que esa resolución no puede aplicarse?",
+     "options": [
+      "La supremacía de la Constitución y la jerarquía normativa: una norma inferior no puede contradecir a una superior.",
+      "La autonomía administrativa de las secretarías, que les permite apartarse de la ley y de la Constitución.",
+      "La costumbre administrativa, que en estos casos prevalece sobre la ley y sobre la Constitución."
+     ],
+     "answer": 0,
+     "explanation": "El artículo 4 de la Constitución establece que esta es norma de normas; los actos administrativos deben respetar la Constitución y las leyes."
+    },
+    {
+     "q": "Un docente lee en un documento la expresión \"artículo 2.4.1.1.16 del Decreto 1075 de 2015\". ¿Qué indica la numeración separada por puntos?",
+     "options": [
+      "El número de veces que ese artículo ha sido modificado desde la expedición del decreto.",
+      "El número y el año de la ley que dio origen al decreto y que este reglamenta.",
+      "La ubicación de la norma dentro del decreto único: libro, parte, título, capítulo y artículo."
+     ],
+     "answer": 2,
+     "explanation": "Los decretos únicos usan numeración por puntos para ubicar cada artículo en su estructura (libro, parte, título, capítulo, sección); aquí corresponde al artículo 16 de ese capítulo."
+    },
+    {
+     "q": "¿Qué diferencia hay entre un decreto ley y un decreto reglamentario?",
+     "options": [
+      "El decreto ley se expide con facultades extraordinarias del Congreso y tiene fuerza de ley; el reglamentario desarrolla una ley sin modificarla.",
+      "No hay diferencia entre ellos: ambos son decretos reglamentarios con la misma jerarquía normativa.",
+      "El decreto ley lo expide directamente el Congreso y el reglamentario lo expide la Corte Constitucional."
+     ],
+     "answer": 0,
+     "explanation": "El Congreso puede revestir al Presidente de facultades extraordinarias (art. 150, num. 10, de la Constitución) para expedir decretos con fuerza de ley, como el Decreto Ley 1278 de 2002; la potestad reglamentaria (art. 189, num. 11) solo permite desarrollar la ley."
+    },
+    {
+     "q": "Una alcaldía expide un decreto municipal que contradice una ley de la República sobre educación. ¿Qué ocurre?",
+     "options": [
+      "Prevalece la ley, porque en la jerarquía normativa está por encima de los decretos de las autoridades territoriales.",
+      "Ambos se aplican de manera simultánea y cada institución educativa escoge cuál de los dos seguir.",
+      "Prevalece el decreto municipal, porque es más específico para el territorio y además es más reciente."
+     ],
+     "answer": 0,
+     "explanation": "La jerarquía normativa ordena que las normas inferiores respeten a las superiores; una ley nacional prima sobre un decreto municipal que la contradiga."
+    },
+    {
+     "q": "Un docente encuentra que una resolución de su secretaría de educación regula el ingreso a la carrera de forma distinta a como lo hace el Decreto Ley 1278 de 2002. ¿Cuál norma debe aplicar y por qué?",
+     "options": [
+      "El Decreto Ley 1278 de 2002, porque tiene fuerza de ley y está por encima de una resolución.",
+      "La resolución de la secretaría, porque es más reciente y específica.",
+      "Ninguna, porque el docente puede escoger la que prefiera."
+     ],
+     "answer": 0,
+     "explanation": "El Decreto Ley 1278 de 2002 fue expedido con facultades extraordinarias y tiene rango de ley; una resolución es un acto administrativo que no puede contradecirlo."
+    },
+    {
+     "q": "El Congreso aprueba una ley que regula un aspecto del servicio educativo, y luego el Gobierno expide un decreto para precisar cómo aplicarla. ¿Cómo se llama la facultad que ejerce el Gobierno en este caso?",
+     "options": [
+      "Función legislativa delegada permanente.",
+      "Potestad reglamentaria.",
+      "Control de constitucionalidad."
+     ],
+     "answer": 1,
+     "explanation": "El artículo 189, numeral 11, de la Constitución faculta al Presidente para expedir decretos, resoluciones y órdenes necesarios para la cumplida ejecución de las leyes: es la potestad reglamentaria."
+    },
+    {
+     "q": "Una madre presenta un derecho de petición a una institución educativa pidiendo copia del informe académico de su hijo. ¿Qué garantiza este derecho?",
+     "options": [
+      "Que la autoridad reciba la solicitud y responda de fondo dentro de los términos legales.",
+      "Que la solicitud se resuelva únicamente mediante una demanda judicial.",
+      "Que la institución entregue la respuesta solo si el rector lo considera conveniente."
+     ],
+     "answer": 0,
+     "explanation": "El artículo 23 de la Constitución reconoce el derecho a presentar peticiones respetuosas a las autoridades y a obtener pronta resolución; la Ley 1755 de 2015 regula sus términos."
+    },
+    {
+     "q": "Un docente considera que una entidad vulneró su derecho fundamental al debido proceso en una actuación administrativa y no tiene otro medio eficaz para protegerlo. ¿Qué mecanismo constitucional puede usar?",
+     "options": [
+      "El derecho de petición, como única vía posible.",
+      "La acción de tutela.",
+      "La acción de nulidad electoral."
+     ],
+     "answer": 1,
+     "explanation": "El artículo 86 de la Constitución permite a toda persona reclamar ante los jueces, mediante un procedimiento preferente y sumario, la protección inmediata de sus derechos fundamentales."
+    },
+    {
+     "q": "¿Qué significa que Colombia sea una república \"unitaria, descentralizada, con autonomía de sus entidades territoriales\"?",
+     "options": [
+      "Que hay un solo Estado con un ordenamiento común, pero departamentos, distritos y municipios gestionan sus propios intereses dentro de la ley.",
+      "Que todas las decisiones se toman únicamente en el nivel nacional y las entidades territoriales no tienen autonomía.",
+      "Que cada departamento es un estado independiente, con su propia constitución y sus propias leyes."
+     ],
+     "answer": 0,
+     "explanation": "El artículo 1 de la Constitución define a Colombia como república unitaria, descentralizada y con autonomía de sus entidades territoriales; por eso existen secretarías de educación territoriales dentro del marco nacional."
+    },
+    {
+     "q": "¿Cuál es la función principal de la rama legislativa?",
+     "options": [
+      "Hacer, reformar y derogar las leyes, además de ejercer control político.",
+      "Resolver conflictos y juzgar a quienes infringen la ley.",
+      "Ejecutar las leyes y administrar el Estado."
+     ],
+     "answer": 0,
+     "explanation": "La rama legislativa, ejercida por el Congreso, expide las leyes (art. 150 de la Constitución); ejecutar corresponde a la rama ejecutiva y juzgar a la judicial."
+    },
+    {
+     "q": "¿Qué entidad tiene la función de juzgar, en general, la legalidad de los decretos del Gobierno nacional que no correspondan a la Corte Constitucional?",
+     "options": [
+      "La Procuraduría General de la Nación.",
+      "El Congreso de la República.",
+      "El Consejo de Estado."
+     ],
+     "answer": 2,
+     "explanation": "El Consejo de Estado es el tribunal supremo de lo contencioso administrativo y conoce de la nulidad de actos administrativos; la Corte Constitucional controla la constitucionalidad de leyes y de decretos con fuerza de ley."
+    },
+    {
+     "q": "En una capacitación, el orientador explica que una ley no puede aplicarse si es incompatible con la Constitución. ¿Qué característica de la Constitución fundamenta esa explicación?",
+     "options": [
+      "Que todas las normas del ordenamiento tienen el mismo valor jurídico que la Constitución.",
+      "Que solo los jueces y los abogados pueden interpretar y aplicar la Constitución.",
+      "Que es la norma suprema y que, en caso de incompatibilidad entre ella y otra norma, se aplica la Constitución."
+     ],
+     "answer": 2,
+     "explanation": "Así lo establece el artículo 4 de la Constitución Política; de allí se deriva la jerarquía normativa."
+    },
+    {
+     "q": "Una institución educativa establece en su manual de convivencia una regla interna. ¿Qué lugar ocupa esa regla frente a la ley y la Constitución?",
+     "options": [
+      "Está al mismo nivel que la ley, porque la institución tiene autonomía para definir sus propias reglas.",
+      "Está por debajo de ellas: debe respetar la Constitución, las leyes y los decretos que regulan la educación.",
+      "Está por encima de la ley dentro del colegio, porque regula la vida interna de la institución."
+     ],
+     "answer": 1,
+     "explanation": "La autonomía escolar se ejerce dentro del marco legal; los reglamentos internos no pueden contradecir normas superiores, como la Ley 1098 de 2006 o la Ley 1620 de 2013."
+    },
+    {
+     "q": "¿Qué significa el componente \"social\" del Estado social de derecho en relación con la educación?",
+     "options": [
+      "Que el Estado solo debe abstenerse de intervenir en asuntos como la educación y la salud.",
+      "Que el Estado debe garantizar condiciones reales para que las personas puedan ejercer derechos como la educación.",
+      "Que la educación es un asunto exclusivamente privado, en el que el Estado no tiene responsabilidad."
+     ],
+     "answer": 1,
+     "explanation": "El Estado social de derecho no solo se somete a la ley, sino que tiene el deber de promover y garantizar los derechos; el artículo 67 define la educación como un derecho y un servicio público con función social."
+    },
+    {
+     "q": "Un aspirante encuentra citados dos documentos: \"Ley 715 de 2001\" y \"Resolución 003842 de 2022\". ¿Qué puede concluir sobre quién los expidió?",
+     "options": [
+      "Ambas las expidió el Congreso de la República mediante el trámite legislativo ordinario.",
+      "La ley la expidió el Ministerio de Educación Nacional y la resolución, el Congreso de la República.",
+      "La ley la expidió el Congreso; la resolución, una entidad administrativa como el Ministerio de Educación Nacional."
+     ],
+     "answer": 2,
+     "explanation": "Las leyes las expide el Congreso; las resoluciones son actos administrativos de ministerios u otras entidades, como la Resolución 003842 de 2022 del MEN."
+    },
+    {
+     "q": "¿Qué órgano es competente para reformar la Constitución Política?",
+     "options": [
+      "La Corte Constitucional, mediante una sentencia de control de constitucionalidad.",
+      "El Congreso, mediante acto legislativo, aunque también puede hacerse por asamblea constituyente o por el pueblo mediante referendo.",
+      "El Presidente de la República, mediante un decreto expedido con su gabinete de ministros."
+     ],
+     "answer": 1,
+     "explanation": "El artículo 374 de la Constitución señala que puede ser reformada por el Congreso, por una asamblea constituyente o por el pueblo mediante referendo; el Presidente y la Corte no la reforman."
+    },
+    {
+     "q": "¿Qué caracteriza a los órganos autónomos e independientes, como la CNSC, frente a las tres ramas del poder público?",
+     "options": [
+      "Hacen parte de la rama ejecutiva y dependen jerárquicamente del Presidente de la República.",
+      "No pertenecen a ninguna de las ramas y cumplen funciones específicas del Estado con independencia.",
+      "Son entidades privadas que el Gobierno contrata para administrar los concursos públicos."
+     ],
+     "answer": 1,
+     "explanation": "El artículo 113 de la Constitución, además de las ramas legislativa, ejecutiva y judicial, reconoce otros órganos autónomos e independientes; el artículo 130 asigna a la CNSC la administración y vigilancia de las carreras."
+    },
+    {
+     "q": "Una norma dice: \"Derógase la ley anterior en lo que sea contrario a la presente\". ¿Qué significa \"derogar\"?",
+     "options": [
+      "Suspender temporalmente una norma por orden judicial.",
+      "Dejar sin vigencia una norma, total o parcialmente.",
+      "Aprobar una norma por primera vez."
+     ],
+     "answer": 1,
+     "explanation": "Derogar es quitar vigencia a una norma; puede ser expresa, cuando se dice claramente, o tácita, cuando una norma nueva es incompatible con la anterior."
+    },
+    {
+     "q": "¿Por qué es importante conocer la jerarquía normativa al resolver un caso en el ejercicio docente?",
+     "options": [
+      "Porque solo los abogados y los jueces están obligados a respetar las normas de mayor jerarquía.",
+      "Porque permite que cada docente escoja la norma que más le convenga aplicar en cada caso.",
+      "Porque permite saber qué norma prevalece cuando dos disposiciones se contradicen y actuar conforme a derecho."
+     ],
+     "answer": 2,
+     "explanation": "La jerarquía normativa da criterios para resolver conflictos entre normas: prevalece la de mayor rango, y todos los servidores públicos están sometidos al ordenamiento."
+    },
+    {
+     "q": "Una institución debe aplicar cuatro normas: la Constitución, la Ley 115 de 1994, el Decreto 1075 de 2015 y una resolución del MEN. Si hay contradicción entre ellas, ¿cuál es el orden en que prevalecen, de la más importante a la menos importante?",
+     "options": [
+      "Resolución del MEN, Decreto 1075 de 2015, Ley 115 de 1994 y Constitución.",
+      "Constitución, Decreto 1075 de 2015, Ley 115 de 1994 y resolución del MEN.",
+      "Constitución, Ley 115 de 1994, Decreto 1075 de 2015 y resolución del MEN."
+     ],
+     "answer": 2,
+     "explanation": "En la pirámide normativa la Constitución ocupa la cúspide, seguida por las leyes; el Decreto 1075 de 2015 es un decreto reglamentario que desarrolla las leyes, y las resoluciones concretan aspectos administrativos sin contradecir lo anterior."
+    }
+   ]
+  }
+ ]
+}
