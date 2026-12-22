@@ -1,0 +1,241 @@
+## gases-ideales
+Q: Un gas ocupa 6 L a 1 atm. Si, a temperatura constante, la presión aumenta a 3 atm, ¿qué volumen ocupará el gas?
++ 2 L, porque presión y volumen son inversamente proporcionales.
+- 18 L, porque presión y volumen son directamente proporcionales.
+- 3 L, porque el volumen se reduce a la mitad de la presión aplicada.
+E: Según la ley de Boyle (T constante), P1·V1 = P2·V2, así que V2 = 6 L·1 atm / 3 atm = 2 L. La relación es inversa, no directa, y 3 L no surge de ningún cálculo válido.
+
+Q: En clase se usa una jeringa tapada en su extremo. Al empujar el émbolo, el volumen del aire encerrado disminuye y se siente más resistencia. ¿Cómo se explica desde la teoría cinética?
++ Al reducir el volumen, las partículas chocan con mayor frecuencia contra las paredes, lo que aumenta la presión.
+- Al reducir el volumen, las partículas se vuelven más grandes y por eso empujan con más fuerza.
+- Al reducir el volumen, las partículas pierden energía cinética y se quedan quietas en las paredes.
+E: La presión se debe a los choques de las partículas contra las paredes; con menos espacio, los choques por unidad de área son más frecuentes. Las partículas no cambian de tamaño ni pierden energía por comprimirlas a temperatura constante.
+
+Q: Un globo contiene 2 L de aire a 27 °C. Si se calienta hasta 327 °C manteniendo la presión constante, ¿cuál es su nuevo volumen?
++ 4 L, porque el volumen es proporcional a la temperatura absoluta.
+- 24,2 L, porque el volumen es proporcional a la temperatura en grados Celsius.
+- 1 L, porque al calentarse el aire se comprime y ocupa menos espacio.
+E: Por la ley de Charles, 27 °C = 300 K y 327 °C = 600 K, así que V2 = 2 L·600 K / 300 K = 4 L. Usar grados Celsius en la proporción da un resultado erróneo, y el calentamiento a presión constante expande el gas, no lo comprime.
+
+Q: Un aerosol rígido sellado tiene una presión interna de 3 atm a 27 °C. Si se deja al sol y alcanza 77 °C, ¿cuál es la nueva presión interna?
++ 4,5 atm, porque a volumen constante la presión es proporcional a la temperatura absoluta.
+- 8,6 atm, porque a volumen constante la presión es proporcional a la temperatura en grados Celsius.
+- 2,6 atm, porque al calentarse el gas dentro del envase se expande y disminuye su presión.
+E: Por la ley de Gay-Lussac, 27 °C = 300 K y 77 °C = 450 K, así que P2 = 3 atm·450/300 = 4,5 atm. El recipiente es rígido, así que el volumen no cambia y la presión sube al aumentar la temperatura en kelvin.
+
+Q: Un estudiante afirma que, si un gas pasa de 10 °C a 20 °C a presión constante, su volumen se duplica. ¿Por qué es incorrecta esa afirmación?
++ Porque la ley de Charles usa la temperatura absoluta: de 283 K a 293 K el aumento es de solo cerca del 3,5 %.
+- Porque la ley de Charles exige que la temperatura se mantenga constante mientras cambia el volumen.
+- Porque el volumen de un gas disminuye cuando aumenta la temperatura a presión constante.
+E: 10 °C = 283 K y 20 °C = 293 K, así que el volumen aumenta en la razón 293/283, no se duplica. La ley de Charles exige presión constante (no temperatura constante) y establece una relación directa entre volumen y temperatura.
+
+Q: ¿Qué condiciones deben cumplirse para que 1 mol de un gas ideal ocupe aproximadamente 22,4 L?
++ Una temperatura de 0 °C y una presión de 1 atm, llamadas condiciones normales.
+- Una temperatura de 25 °C y una presión de 2 atm, llamadas condiciones ambientales.
+- Cualquier temperatura y presión, porque el volumen molar es siempre constante.
+E: El volumen molar de 22,4 L/mol corresponde a 273 K y 1 atm. El volumen de un gas depende de la presión y la temperatura, por lo que no es constante en cualquier condición.
+
+Q: Un recipiente de 8,2 L contiene 0,5 mol de un gas ideal a 27 °C. Usando R = 0,082 atm·L/(mol·K), ¿cuál es la presión del gas?
++ 1,5 atm, obtenida al despejar P = nRT/V con la temperatura en kelvin.
+- 0,75 atm, obtenida de P = nRT/V usando la temperatura en grados Celsius.
+- 3,0 atm, obtenida al despejar la presión como P = nV/RT con la temperatura en kelvin.
+E: Con T = 300 K, P = (0,5 mol)(0,082)(300 K) / 8,2 L = 1,5 atm. Usar 27 °C en lugar de kelvin o invertir la fórmula conduce a los otros valores.
+
+Q: Un recipiente cerrado contiene una mezcla de nitrógeno, oxígeno y argón. Si las presiones parciales son 0,78 atm, 0,21 atm y 0,01 atm, ¿cuál es la presión total?
++ 1,00 atm, porque la presión total es la suma de las presiones parciales.
+- 0,78 atm, porque solo cuenta la presión del gas más abundante de la mezcla.
+- 0,33 atm, porque la presión total es el promedio de las presiones parciales.
+E: Según la ley de Dalton, la presión total de una mezcla es la suma de las presiones parciales: 0,78 + 0,21 + 0,01 = 1,00 atm. No se toma solo el componente mayoritario ni se promedian las presiones.
+
+Q: Un paquete de papas fritas sellado a nivel del mar se ve inflado cuando se lleva a un pueblo de montaña, aunque no se ha abierto. ¿Cuál es la mejor explicación?
++ En la montaña la presión atmosférica es menor, por lo que el aire interior expande el empaque.
+- En la montaña el frío hace que el aire del interior se condense y forme más gas.
+- En la montaña la presión atmosférica es mayor y comprime el aire hacia afuera del empaque.
+E: La presión atmosférica disminuye con la altitud; al bajar la presión externa, el gas interior se expande hasta equilibrarse con ella. El frío reduciría el volumen, y en la montaña la presión atmosférica es menor, no mayor.
+
+Q: Una docente pone un globo inflado sobre la boca de un matraz con aire y lo calienta suavemente; el globo se infla más. ¿Qué ley de los gases ilustra mejor este experimento?
++ La ley de Charles, porque al calentar el aire a presión casi constante aumenta su volumen.
+- La ley de Boyle, porque al calentar el aire aumenta la presión y disminuye su volumen.
+- La ley de Gay-Lussac, porque al calentar el aire a volumen constante aumenta su presión.
+E: El globo es flexible, así que la presión se mantiene aproximadamente constante y el calentamiento aumenta el volumen del aire, como describe Charles. Boyle se refiere a cambios a temperatura constante, y Gay-Lussac a recipientes de volumen constante.
+
+Q: ¿Cuál de los siguientes supuestos forma parte de la teoría cinético-molecular de los gases ideales?
++ Las partículas están en movimiento continuo y sus choques entre sí y con las paredes son elásticos.
+- Las partículas se atraen fuertemente entre sí, por lo que permanecen ordenadas.
+- Las partículas se mueven más rápido cuando disminuye la temperatura absoluta.
+E: El modelo ideal supone partículas en movimiento al azar con choques elásticos y fuerzas intermoleculares despreciables. Las atracciones fuertes corresponden a sólidos y líquidos, y la rapidez media aumenta con la temperatura absoluta.
+
+Q: Dos muestras de gas, una de helio y otra de oxígeno, están a la misma temperatura. ¿Qué se puede afirmar sobre la energía cinética media de sus partículas?
++ Es la misma en ambas muestras, porque depende solo de la temperatura absoluta.
+- Es mayor en el oxígeno, porque sus moléculas tienen mayor masa.
+- Es mayor en el helio, porque sus átomos son más pequeños y chocan más.
+E: En la teoría cinética, la energía cinética media de las partículas de un gas es proporcional a la temperatura absoluta y no depende de la identidad del gas. A igual energía, las partículas más livianas se mueven en promedio más rápido, pero su energía media es la misma.
+
+Q: Un buzo libera una burbuja de 2 mL a 3 atm de presión en el fondo. Si la burbuja sube hasta la superficie, donde la presión es 1 atm, y la temperatura no cambia, ¿qué volumen tendrá?
++ 6 mL, porque al disminuir la presión el volumen aumenta en la misma proporción.
+- 0,67 mL, porque al disminuir la presión el volumen también disminuye.
+- 2 mL, porque el volumen de un gas no cambia si la temperatura es constante.
+E: Por la ley de Boyle, V2 = 2 mL·3 atm / 1 atm = 6 mL. Al subir, la presión externa disminuye y la burbuja se expande; el volumen sí cambia si cambia la presión, aunque la temperatura sea constante.
+
+Q: Según la ley de Avogadro, ¿qué tienen en común volúmenes iguales de dos gases distintos medidos a la misma presión y temperatura?
++ Contienen el mismo número de partículas (moles), aunque sus masas sean diferentes.
+- Contienen la misma masa, aunque el número de partículas sea diferente.
+- Contienen la misma densidad, porque todos los gases pesan igual.
+E: La ley de Avogadro establece que volúmenes iguales de gases a igual P y T contienen igual número de moles. Como las masas molares difieren, las masas y densidades no son iguales.
+
+Q: Un gas ocupa 4 L a 1 atm y 300 K. Si la presión pasa a 2 atm y la temperatura a 600 K, ¿qué volumen ocupa?
++ 4 L, porque duplicar la presión reduce el volumen a la mitad y duplicar la temperatura lo duplica.
+- 16 L, porque duplicar la presión y la temperatura multiplica el volumen por cuatro.
+- 1 L, porque duplicar la presión y la temperatura reduce el volumen a la cuarta parte.
+E: Con la ley combinada, V2 = P1·V1·T2 / (T1·P2) = 1·4·600 / (300·2) = 4 L. Los dos cambios se compensan: la presión y el volumen son inversos, y la temperatura y el volumen son directos.
+
+Q: Al cocinar, se observa que una olla a presión alcanza temperaturas mayores que una olla abierta. ¿Cómo se relaciona esto con el comportamiento de los gases?
++ Al ser un recipiente cerrado y rígido, el vapor aumenta su presión al calentarse y el agua hierve a mayor temperatura.
+- Al ser un recipiente cerrado, el vapor disminuye su presión al calentarse y el agua hierve antes.
+- Al ser un recipiente rígido, la temperatura del vapor no depende de la presión dentro de la olla.
+E: A volumen constante, la presión del vapor aumenta con la temperatura, y una mayor presión eleva el punto de ebullición del agua, lo que acelera la cocción. La presión no disminuye al calentar un recipiente cerrado.
+
+Q: Una gráfica muestra el volumen de un gas frente a su presión a temperatura constante. ¿Qué forma tiene la curva y qué ley representa?
++ Una curva descendente en la que el producto P·V es constante, propia de la ley de Boyle.
+- Una recta ascendente que pasa por el origen, propia de la ley de Charles a presión constante.
+- Una recta horizontal, porque el volumen del gas no cambia cuando varía la presión.
+E: En la ley de Boyle, P y V son inversamente proporcionales, así que la gráfica V frente a P es una hipérbola con P·V constante. La recta ascendente por el origen describe V frente a T (en kelvin) a presión constante, y el volumen sí depende de la presión.
+
+Q: En un experimento escolar, un grupo mide el volumen de una cantidad fija de gas a distintas temperaturas y presión constante. ¿Qué variable debe controlar especialmente para que los resultados sean válidos?
++ La presión del gas, que debe mantenerse constante durante todas las mediciones.
+- La temperatura del gas, que debe mantenerse constante durante todas las mediciones.
+- La masa del gas, que debe aumentarse en cada medición de temperatura.
+E: Para estudiar la ley de Charles se varía la temperatura y se mide el volumen, manteniendo constantes la presión y la cantidad de gas. Mantener la temperatura constante impediría observar la relación estudiada.
+
+Q: ¿Por qué no se debe arrojar al fuego un envase de aerosol vacío?
++ Porque el gas residual aumenta su presión al calentarse en un volumen fijo y el envase puede explotar.
+- Porque el gas residual disminuye su presión al calentarse y el envase se aplasta hacia adentro.
+- Porque el calor convierte el gas residual en líquido y este disuelve el envase metálico.
+E: En un envase rígido el volumen es constante, así que al subir la temperatura aumenta la presión (Gay-Lussac) hasta poder romperlo. El calentamiento no disminuye la presión ni convierte un gas en líquido.
+
+Q: Un estudiante compara un gas real con el modelo de gas ideal. ¿En qué condiciones se comporta un gas real de manera más parecida a un gas ideal?
++ A presiones bajas y temperaturas altas, cuando las interacciones entre partículas son menos significativas.
+- A presiones altas y temperaturas bajas, cuando las partículas están muy juntas y se atraen más.
+- A cualquier presión y temperatura, porque todos los gases reales cumplen siempre PV = nRT.
+E: A baja presión las partículas están lejos y a alta temperatura tienen mucha energía, por lo que el volumen propio y las atracciones intermoleculares pesan menos. A alta presión y baja temperatura esas desviaciones se vuelven importantes.
+
+## decreto-1290-de-2009-evaluacion-y-promocion-v2
+Q: Un colegio usa una escala numérica de 1,0 a 5,0 y recibe a un estudiante trasladado de otra institución que valora con letras. ¿Qué exige el Decreto 1290 para facilitar la movilidad de los estudiantes?
++ Que cada escala institucional exprese su equivalencia con la escala de valoración nacional.
+- Que todas las instituciones adopten obligatoriamente la misma escala numérica nacional.
+- Que el estudiante repita el grado si la escala de origen no coincide con la de destino.
+E: El artículo 5 permite que cada establecimiento defina su escala, pero exige que exprese su equivalencia con la escala nacional para facilitar la movilidad. No se impone una escala numérica única ni se obliga a repetir grado por diferencias de escala.
+
+Q: Una institución decide que un estudiante de 5.º no será promovido al grado siguiente. ¿Qué obligación tiene el establecimiento frente a ese estudiante?
++ Garantizarle en todos los casos el cupo para que continúe con su proceso formativo.
+- Cancelar su matrícula y remitirlo a otra institución de la entidad territorial.
+- Exigir que sus padres soliciten un cupo nuevo mediante prueba de admisión.
+E: El artículo 6 establece que, cuando se determine que un estudiante no puede ser promovido, el establecimiento debe garantizarle en todos los casos el cupo para continuar su proceso formativo. No puede cancelar su matrícula ni condicionar el cupo a una prueba.
+
+Q: El consejo directivo de un colegio quiere modificar su SIEE porque cambió la periodicidad de los informes. ¿Qué procedimiento debe seguir?
++ El mismo procedimiento mínimo previsto para crear el SIEE, incluida su socialización y aprobación.
+- Una decisión exclusiva del rector, sin necesidad de socializar el cambio con la comunidad.
+- Una autorización previa del ICFES, que debe validar los cambios en los sistemas de evaluación.
+E: El parágrafo del artículo 8 indica que, cuando se considere necesaria la modificación del SIEE, debe seguirse el procedimiento enunciado para su creación. No basta la decisión unilateral del rector ni se requiere autorización del ICFES.
+
+Q: Al final del año, un padre presenta una reclamación sobre la promoción de su hijo, luego de agotar el diálogo con el docente. Según el Decreto 1290, ¿qué instancia del establecimiento decide sobre reclamaciones de evaluación o promoción?
++ El consejo directivo, que sirve de instancia para decidir sobre estas reclamaciones.
+- El personero estudiantil, que decide en representación de los estudiantes.
+- La comisión de evaluación y promoción, que es obligatoria en todas las instituciones.
+E: El artículo 11, numeral 7, asigna al consejo directivo la función de servir de instancia para decidir sobre reclamaciones de estudiantes o padres sobre evaluación o promoción. El personero no tiene esa función, y las comisiones de evaluación son opcionales según el mismo artículo.
+
+Q: Un rector propone crear una comisión de evaluación y promoción para hacer seguimiento a los estudiantes con dificultades. ¿Qué establece el Decreto 1290 al respecto?
++ El establecimiento puede crear comisiones u otras instancias de seguimiento si lo considera pertinente.
+- El establecimiento debe crear obligatoriamente una comisión de evaluación y promoción por cada grado.
+- El establecimiento tiene prohibido crear comisiones, pues el seguimiento corresponde solo a cada docente.
+E: El artículo 11, numeral 5, permite crear comisiones u otras instancias para el seguimiento de los procesos de evaluación y promoción, si el establecimiento lo considera pertinente. No es una obligación ni está prohibido.
+
+Q: Una madre solicita al colegio una constancia de desempeño de los grados cursados por su hija, quien se trasladará a otro municipio. ¿Qué debe hacer el establecimiento?
++ Emitir la constancia, en la que se consignan los resultados de los informes periódicos.
+- Negarla, porque los informes solo se entregan al finalizar cada periodo académico.
+- Remitir a la madre al ICFES, única entidad autorizada para certificar desempeños.
+E: El artículo 17 obliga al establecimiento a emitir, a solicitud del padre de familia, constancias de desempeño de cada grado cursado con los resultados de los informes periódicos. No puede negarla ni remitirla al ICFES.
+
+Q: Un estudiante trasladado llega a un nuevo colegio con una constancia que indica que fue promovido a 8.º. Tras una evaluación diagnóstica, el colegio considera que necesita apoyo para nivelarse. ¿Cómo debe actuar?
++ Matricularlo en 8.º e implementar los procesos de apoyo que necesite para nivelarse.
+- Matricularlo en 7.º, porque la evaluación diagnóstica mostró vacíos en su aprendizaje.
+- Exigir que presente una prueba de la secretaría de educación antes de matricularlo.
+E: Según el artículo 17, si la constancia reporta que el estudiante fue promovido, se matricula en el grado al que fue promovido; si necesita apoyo, el establecimiento receptor debe implementarlo. La evaluación diagnóstica no sirve para hacerlo retroceder de grado.
+
+Q: Durante una reunión, los padres preguntan con qué frecuencia recibirán los informes de evaluación de sus hijos. ¿Dónde debe estar definida esa periodicidad?
++ En el SIEE, que debe establecer la periodicidad de entrega de informes a los padres de familia.
+- En una circular anual del ICFES, que fija las fechas de entrega de informes en todo el país.
+- En el criterio de cada docente, que decide cuándo informar según los resultados del grupo.
+E: El artículo 4, numeral 8, incluye en el SIEE la periodicidad de entrega de informes a los padres de familia. No la fija el ICFES ni queda al criterio individual de cada docente.
+
+Q: Un coordinador revisa el SIEE y encuentra que no contempla espacios para que los estudiantes valoren su propio proceso de aprendizaje. ¿Qué elemento exigido por el Decreto 1290 falta?
++ Los procesos de autoevaluación de los estudiantes.
+- Las pruebas censales internacionales de los estudiantes.
+- La evaluación del desempeño laboral de los docentes.
+E: El artículo 4, numeral 5, incluye en el SIEE los procesos de autoevaluación de los estudiantes. Las pruebas internacionales son otro ámbito de evaluación y la evaluación docente no hace parte del SIEE.
+
+Q: En una institución, dos docentes no aplican los criterios de evaluación definidos en el SIEE y usan criterios propios sin informarlos. ¿Qué debe contemplar el SIEE frente a esta situación?
++ Acciones para garantizar que directivos y docentes cumplan los procesos evaluativos estipulados en el SIEE.
+- Sanciones económicas automáticas para los docentes que se aparten de los criterios institucionales.
+- La autorización para que cada docente modifique el SIEE en su asignatura sin aprobación.
+E: El artículo 4, numeral 7, exige que el SIEE incluya acciones para garantizar que directivos docentes y docentes cumplan los procesos evaluativos estipulados. No establece sanciones económicas ni permite modificar el SIEE individualmente.
+
+Q: Un padre de familia quiere participar en la definición de los criterios de evaluación y promoción de su hijo. ¿Cómo lo prevé el Decreto 1290?
++ Participando a través de las instancias del gobierno escolar en la definición de dichos criterios.
+- Presentando una propuesta individual al ICFES para que modifique el SIEE del colegio.
+- Solicitando al docente que cambie los criterios de evaluación solo para su hijo.
+E: El artículo 15, numeral 1, establece como deber de los padres participar, a través de las instancias del gobierno escolar, en la definición de criterios y procedimientos de evaluación y promoción. El ICFES no modifica los SIEE y los criterios no se ajustan para un solo estudiante.
+
+Q: Un estudiante pregunta cuáles son sus deberes frente a la evaluación según el Decreto 1290. ¿Cuál es una respuesta correcta?
++ Cumplir con las recomendaciones y compromisos adquiridos para la superación de sus debilidades.
+- Definir la escala de valoración institucional y su equivalencia con la nacional.
+- Aprobar el sistema institucional de evaluación antes de iniciar el año escolar.
+E: El artículo 13 señala como deberes del estudiante cumplir los compromisos académicos y de convivencia, y las recomendaciones y compromisos para superar sus debilidades. Definir la escala y aprobar el SIEE corresponden al establecimiento y al consejo directivo.
+
+Q: Al terminar un periodo, algunos estudiantes obtuvieron desempeño bajo en Ciencias Naturales. ¿Qué debe hacer la institución para mantener la interlocución con ellos y sus familias?
++ Presentar los informes periódicos, el plan de actividades de apoyo y acordar compromisos con todos los involucrados.
+- Entregar solo la nota final del periodo y esperar a que las familias soliciten explicaciones.
+- Informar únicamente a las familias de los estudiantes con desempeño superior para estimular al grupo.
+E: El artículo 11, numeral 4, pide promover la interlocución con padres y estudiantes para presentar los informes, el plan de apoyo para superar debilidades y acordar compromisos. Entregar solo la nota o informar solo a algunos desconoce ese deber.
+
+Q: El consejo académico analiza los resultados de evaluación de fin de periodo para identificar prácticas escolares que afectan el desempeño de los estudiantes. ¿Con qué propósito se relaciona esta acción?
++ Introducir las modificaciones necesarias para mejorar, como responsabilidad del establecimiento educativo.
+- Clasificar a los estudiantes por rendimiento para asignarles salones separados de manera permanente.
+- Sustituir el SIEE por los resultados de las pruebas externas nacionales e internacionales.
+E: El artículo 11, numeral 8, establece analizar periódicamente los informes de evaluación para identificar prácticas que afecten el desempeño e introducir modificaciones para mejorar. El análisis busca mejorar las prácticas, no segregar ni reemplazar el SIEE.
+
+Q: La secretaría de educación de una entidad territorial certificada recibe una reclamación sobre la movilidad de un estudiante entre dos colegios de su jurisdicción. ¿A quién corresponde resolverla?
++ A la secretaría de educación de la entidad territorial certificada.
+- Al consejo académico del colegio de origen del estudiante.
+- Al Ministerio de Educación Nacional, en única instancia.
+E: El artículo 10, numeral 4, asigna a la entidad territorial certificada resolver las reclamaciones sobre la movilidad de estudiantes entre establecimientos de su jurisdicción. El consejo académico y el Ministerio no tienen esa función específica.
+
+Q: Un colegio decide no presentar a las pruebas Saber a algunos estudiantes de bajo rendimiento para no afectar su promedio institucional. ¿Qué establece el Decreto 1290?
++ Debe presentar a las pruebas censales del ICFES a todos los estudiantes matriculados en los grados evaluados.
+- Puede excluir a los estudiantes con desempeño bajo si sus padres lo autorizan por escrito.
+- Presenta solo a los estudiantes que el consejo directivo seleccione según su rendimiento académico.
+E: El artículo 11, numeral 9, obliga a presentar a las pruebas censales del ICFES la totalidad de los estudiantes matriculados en los grados evaluados. No se permite excluir estudiantes por su rendimiento.
+
+Q: Un docente quiere apoyar tanto a quienes tienen dificultades como a quienes muestran desempeños sobresalientes. ¿Qué propósito de la evaluación institucional del Decreto 1290 respalda esta intención?
++ Suministrar información para implementar estrategias de apoyo a estudiantes con debilidades y con desempeños superiores.
+- Determinar qué estudiantes deben ser retirados del establecimiento por su bajo rendimiento académico.
+- Establecer un ranking público de estudiantes por rendimiento para estimular la competencia entre ellos.
+E: El artículo 3, numeral 3, incluye implementar estrategias para apoyar a estudiantes con debilidades y desempeños superiores. La evaluación no tiene como propósito retirar estudiantes ni publicar rankings.
+
+Q: La comunidad educativa pregunta cómo puede participar en la construcción del SIEE. ¿Qué debe incluir el SIEE al respecto?
++ Los mecanismos de participación de la comunidad educativa en la construcción del SIEE.
+- La obligación de que solo los docentes del área de Matemáticas participen en su construcción.
+- La delegación exclusiva de su construcción a la secretaría de educación territorial.
+E: El artículo 4, numeral 11, incluye en el SIEE los mecanismos de participación de la comunidad educativa en su construcción. No se restringe a un área ni se delega a la secretaría, que orienta y acompaña.
+
+Q: Una estudiante con discapacidad recibe apoyos definidos en su PIAR y su docente ajusta los instrumentos de evaluación para valorar su aprendizaje. ¿Cómo se relaciona esto con el Decreto 1290?
++ Se ajusta a la evaluación integral y a los ritmos de aprendizaje, en coherencia con el Decreto 1421 de 2017.
+- Contradice el Decreto 1290, que exige aplicar exactamente los mismos instrumentos a todos.
+- Solo es válido si la estudiante es evaluada con una escala nacional distinta de cuatro niveles.
+E: El artículo 12 reconoce el derecho a ser evaluado integralmente y el artículo 3 pide identificar ritmos y estilos de aprendizaje; el Decreto 1421 de 2017 orienta los ajustes razonables y el PIAR. El Decreto 1290 no exige instrumentos idénticos ni una escala nacional diferente.
+
+Q: Un estudiante tiene derecho a conocer sus resultados de evaluación. ¿Qué más le garantiza el Decreto 1290 respecto de esos resultados?
++ Recibir oportunamente las respuestas a las inquietudes y solicitudes que presente sobre ellos.
+- Modificar la valoración asignada si no está de acuerdo con el resultado obtenido.
+- Mantener en reserva sus resultados frente a sus padres de familia si así lo solicita.
+E: El artículo 12, numeral 3, reconoce el derecho a conocer los resultados y a recibir oportunamente respuestas a inquietudes y solicitudes sobre ellos. No incluye cambiar la valoración por desacuerdo ni ocultarla a los padres, quienes tienen derecho a recibir los informes.

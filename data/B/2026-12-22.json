@@ -1,0 +1,423 @@
+{
+ "version": "B",
+ "date": "2026-12-22",
+ "n": 38,
+ "kind": "estudio",
+ "difficulty": "Intermedio-alto",
+ "topics": [
+  {
+   "id": "proceso-de-diseno-tecnologico-y-solucion-de-prob-v2",
+   "title": "Proceso de diseño tecnológico y solución de problemas (2.ª vuelta)",
+   "track": "Disciplinar: Tecnología e Informática",
+   "questions": [
+    {
+     "q": "En una sede rural, los estudiantes de 6.º notan que en época de lluvia no tienen dónde secar sus botas. Antes de proponer soluciones, la docente les pide conversar con quienes sufren la situación. ¿Qué fase del pensamiento de diseño corresponde a esta acción?",
+     "options": [
+      "Prototipar, porque se construye una primera versión de la solución para ensayarla.",
+      "Empatizar, porque se busca comprender las necesidades y la experiencia de los usuarios.",
+      "Idear, porque se están generando varias soluciones posibles al problema detectado."
+     ],
+     "answer": 1,
+     "explanation": "Empatizar consiste en ponerse en el lugar de las personas para entender su necesidad. Idear ocurre cuando ya se generan alternativas y prototipar cuando se materializa una solución."
+    },
+    {
+     "q": "Un grupo de 8.º quiere diseñar un portacomidas para el restaurante escolar. ¿Cuál de las siguientes afirmaciones describe mejor un requerimiento de la solución?",
+     "options": [
+      "Los estudiantes trabajarán en equipos de cuatro integrantes cada uno.",
+      "El grupo dispone de tres semanas y de materiales reciclados del colegio.",
+      "Debe mantener los alimentos calientes durante al menos una hora."
+     ],
+     "answer": 2,
+     "explanation": "Un requerimiento expresa lo que la solución debe hacer o cumplir, como conservar el calor. El tiempo, los materiales disponibles y la organización del grupo son restricciones o condiciones del proceso."
+    },
+    {
+     "q": "Al plantear el diseño de un comedero para aves en el patio, el docente indica: \"el costo no puede superar los 20 000 pesos y no se puede usar energía eléctrica\". ¿Qué está comunicando?",
+     "options": [
+      "Las restricciones que limitan las alternativas posibles de solución.",
+      "Los objetivos de aprendizaje del componente de naturaleza de la tecnología.",
+      "Los criterios de evaluación final del desempeño de los estudiantes."
+     ],
+     "answer": 0,
+     "explanation": "Las restricciones son límites como costo, tiempo, materiales o energía que condicionan el diseño. No son criterios de calificación ni objetivos de aprendizaje."
+    },
+    {
+     "q": "Un grupo propone tres alternativas para transportar agua desde un tanque hasta la huerta escolar. Para elegir una, construye una tabla que compara cada alternativa según costo, facilidad de construcción e impacto ambiental. ¿Qué herramienta está usando?",
+     "options": [
+      "Una matriz de decisión, que permite seleccionar la alternativa con criterios explícitos.",
+      "Un diagrama de flujo, que representa la secuencia de pasos de un algoritmo.",
+      "Una bitácora de diseño, que registra cronológicamente todo el proceso del grupo."
+     ],
+     "answer": 0,
+     "explanation": "La matriz de decisión compara alternativas frente a criterios definidos para elegir la más adecuada. El diagrama de flujo describe secuencias y la bitácora documenta el proceso."
+    },
+    {
+     "q": "En la fase de ideación, un grupo de 7.º descarta de inmediato la primera idea de un compañero porque \"suena rara\". ¿Qué orientación es más adecuada para favorecer la generación de alternativas?",
+     "options": [
+      "Indicar que solo se acepten ideas que ya hayan sido probadas en productos comerciales existentes.",
+      "Separar la generación de ideas de su evaluación, para producir muchas opciones antes de juzgarlas.",
+      "Pedir que cada grupo adopte desde el inicio una sola idea para ahorrar tiempo de trabajo."
+     ],
+     "answer": 1,
+     "explanation": "En la ideación conviene generar muchas ideas sin juzgarlas de entrada; la selección con criterios viene después. Limitarse a una idea o solo a soluciones existentes reduce la creatividad."
+    },
+    {
+     "q": "Un grupo de 9.º termina de construir el prototipo de una lámpara solar y lo entrega sin haberlo ensayado. ¿Qué retroalimentación es más pertinente desde el proceso de diseño?",
+     "options": [
+      "Deben cambiar la lámpara por otra alternativa sin revisar cómo funcionó la primera.",
+      "Falta probar el prototipo y evaluar si cumple los requerimientos definidos al inicio.",
+      "El proceso está completo, porque la construcción del prototipo es la etapa final."
+     ],
+     "answer": 1,
+     "explanation": "El proceso de diseño incluye probar y evaluar la solución frente a los requerimientos, y rediseñar si es necesario. Construir no es el final, y descartar sin evaluar impide aprender del prototipo."
+    },
+    {
+     "q": "Al probar su prototipo de puente, un grupo encuentra que se dobla con menos peso del requerido. ¿Cuál es la acción más coherente con el carácter iterativo del proceso de diseño?",
+     "options": [
+      "Analizar la causa de la falla, ajustar el diseño y volver a construir y probar una versión mejorada.",
+      "Reiniciar el proyecto desde cero cambiando el problema por uno más sencillo de resolver.",
+      "Entregar el puente tal como está, porque el objetivo del proyecto era construir un prototipo."
+     ],
+     "answer": 0,
+     "explanation": "La iteración consiste en usar los resultados de la prueba para mejorar la solución. Entregar sin corregir o abandonar el problema ignora la evaluación y el rediseño."
+    },
+    {
+     "q": "¿Cuál es la principal diferencia entre un prototipo y el producto final?",
+     "options": [
+      "El prototipo es una versión preliminar que permite probar y mejorar la solución antes de producirla.",
+      "El prototipo es un dibujo a escala en papel que no puede manipularse ni someterse a pruebas.",
+      "El prototipo es el producto comercial que se fabrica en serie para venderlo al público."
+     ],
+     "answer": 0,
+     "explanation": "El prototipo materializa la solución para ensayarla y detectar fallas; puede ser funcional o de baja fidelidad. No es solo un dibujo ni equivale al producto final fabricado en serie."
+    },
+    {
+     "q": "Estudiantes de 5.º usan cartón, plastilina y palitos para representar rápidamente la forma de un organizador de útiles que quieren construir. ¿Qué tipo de prototipo están elaborando?",
+     "options": [
+      "Un producto final, listo para ser usado a diario por todos los estudiantes del curso.",
+      "Un plano técnico, porque representa las medidas y vistas exactas del organizador.",
+      "Un prototipo de baja fidelidad, útil para explorar ideas de forma rápida y económica."
+     ],
+     "answer": 2,
+     "explanation": "Los prototipos de baja fidelidad se hacen con materiales simples para explorar y comunicar ideas. No son el producto final ni un plano con medidas exactas."
+    },
+    {
+     "q": "Un docente pide a sus estudiantes desarmar un exprimidor de naranjas, identificar sus partes, explicar cómo funciona y proponer mejoras. ¿Qué estrategia didáctica, mencionada en las Orientaciones Curriculares de 2022, se evidencia?",
+     "options": [
+      "La memorización de términos técnicos, centrada en recordar los nombres de las piezas.",
+      "La instrucción directa, en la que el docente explica y los estudiantes copian los pasos.",
+      "El análisis de productos tecnológicos, que permite comprender estructura, función y posibles mejoras."
+     ],
+     "answer": 2,
+     "explanation": "El análisis de productos tecnológicos estudia artefactos existentes para comprenderlos y mejorarlos. No se trata de copiar pasos ni de memorizar nombres."
+    },
+    {
+     "q": "Una docente de 10.º propone mejorar una silla escolar existente: los estudiantes analizan sus fallas, plantean cambios, los implementan y prueban el resultado. ¿Qué estrategia didáctica se trabaja?",
+     "options": [
+      "Diseño y rediseño, porque se parte de un producto existente para mejorarlo de forma iterativa.",
+      "Evaluación sumativa, porque se califica el producto final sin revisar el proceso.",
+      "Empatía aislada, porque solo se observa y describe cómo se sientan los estudiantes en la silla."
+     ],
+     "answer": 0,
+     "explanation": "El diseño y rediseño busca mejorar productos existentes mediante análisis, cambios y pruebas. Observar usuarios es parte de empatizar, y la evaluación sumativa se refiere a la calificación."
+    },
+    {
+     "q": "En un proyecto, los estudiantes llevan un registro escrito de las decisiones, bocetos, pruebas y cambios realizados durante el diseño. ¿Cuál es el principal valor de este registro?",
+     "options": [
+      "Reemplaza la necesidad de probar el prototipo, porque documenta lo que se planeó hacer.",
+      "Permite evidenciar el proceso, reflexionar sobre las decisiones y sustentar las mejoras realizadas.",
+      "Sirve únicamente para que el docente asigne una nota final al producto terminado por el grupo."
+     ],
+     "answer": 1,
+     "explanation": "La bitácora o diario de diseño documenta el proceso y favorece la reflexión y la comunicación. No sustituye las pruebas ni se limita a la calificación final."
+    },
+    {
+     "q": "Un grupo diseña un sistema de riego para la huerta. Antes de construir, elabora planos, una lista de materiales, un presupuesto y un cronograma. ¿En qué momento del proceso de diseño se ubica esta actividad?",
+     "options": [
+      "En la evaluación final, porque se comparan los resultados con los requerimientos.",
+      "En la identificación del problema, porque se describe la necesidad de la huerta.",
+      "En la planeación de la solución, previa a la construcción del prototipo."
+     ],
+     "answer": 2,
+     "explanation": "Planear implica definir cómo se construirá la solución: planos, materiales, costos y tiempos. Ocurre después de elegir la alternativa y antes de construirla."
+    },
+    {
+     "q": "Un docente presenta a sus estudiantes de 7.º el siguiente reto: \"Hagan algo con botellas plásticas\". ¿Cuál es la principal debilidad de este planteamiento desde la solución de problemas?",
+     "options": [
+      "Es demasiado difícil, porque las botellas plásticas no sirven como material para construir prototipos.",
+      "No define una necesidad o problema del contexto ni los requerimientos que debe cumplir la solución.",
+      "Impide usar materiales reciclados, lo cual contradice el cuidado y la protección del medio ambiente."
+     ],
+     "answer": 1,
+     "explanation": "Un problema bien planteado parte de una necesidad concreta y de criterios que orienten la solución. Las botellas sí pueden usarse como material y el reciclaje no está impedido."
+    },
+    {
+     "q": "Al evaluar una solución tecnológica, un grupo de 9.º solo revisa si funciona, sin considerar otros aspectos. ¿Qué orientación es más completa?",
+     "options": [
+      "Evaluar únicamente la apariencia estética y el acabado del producto terminado.",
+      "Evaluar solo el tiempo y el esfuerzo que el grupo dedicó a construir el prototipo.",
+      "Evaluar también el costo, la seguridad, el impacto ambiental y la aceptación de los usuarios."
+     ],
+     "answer": 2,
+     "explanation": "La evaluación de una solución considera varios criterios: funcionamiento, costo, seguridad, impacto ambiental y social, y satisfacción del usuario. La estética o el tiempo de construcción son criterios parciales."
+    },
+    {
+     "q": "En la fase de prueba, los usuarios de un dispensador de jabón diseñado por estudiantes de 8.º dicen que es difícil de accionar. ¿Qué debe hacer el grupo según el pensamiento de diseño?",
+     "options": [
+      "Explicar a los usuarios que el diseño es correcto y que son ellos quienes deben aprender a usarlo.",
+      "Usar la retroalimentación de los usuarios para redefinir o mejorar la solución y probarla de nuevo.",
+      "Dar por terminado el proyecto y entregarlo, porque el dispensador ya fue construido por el grupo."
+     ],
+     "answer": 1,
+     "explanation": "Probar con usuarios permite detectar mejoras; el pensamiento de diseño es iterativo y centrado en las personas. Ignorar la retroalimentación o cerrar el proceso contradice ese enfoque."
+    },
+    {
+     "q": "¿Cuál es el orden más coherente de las fases del pensamiento de diseño?",
+     "options": [
+      "Idear, prototipar, empatizar, evaluar y definir.",
+      "Empatizar, definir, idear, prototipar y evaluar o probar.",
+      "Prototipar, empatizar, evaluar, definir e idear."
+     ],
+     "answer": 1,
+     "explanation": "El pensamiento de diseño parte de comprender al usuario (empatizar), precisa el problema (definir), genera ideas (idear), construye (prototipar) y prueba (evaluar), aunque puede volver a fases anteriores."
+    },
+    {
+     "q": "Un grupo de 6.º quiere resolver el problema de los útiles que se pierden en el salón. Escribe: \"Necesitamos algo que guarde los útiles\". ¿Cómo podría formularse mejor el problema para orientar el diseño?",
+     "options": [
+      "¿Qué producto comercial podemos comprar para guardar de forma segura los útiles del salón?",
+      "¿Quién es el principal responsable de que los útiles de los estudiantes se pierdan en el salón?",
+      "¿Cómo podemos organizar los útiles de los estudiantes de 6.º para que no se pierdan durante la jornada?"
+     ],
+     "answer": 2,
+     "explanation": "Una buena formulación del problema delimita la necesidad, los usuarios y el contexto, y deja abierta la búsqueda de soluciones. Comprar un producto o buscar culpables no orienta el diseño."
+    },
+    {
+     "q": "Después de mejorar su prototipo, un grupo de 11.º prepara una presentación y un informe para mostrar la solución a la comunidad. ¿Qué aspecto del proceso de diseño se evidencia?",
+     "options": [
+      "La comunicación de la solución y del proceso seguido, que cierra y socializa el trabajo.",
+      "La generación de alternativas, porque se presentan varias ideas sin seleccionar.",
+      "La identificación del problema, porque se describe la necesidad inicial del grupo."
+     ],
+     "answer": 0,
+     "explanation": "Comunicar la solución, mediante informes, presentaciones o exposiciones, es parte del proceso de diseño. No corresponde a identificar el problema ni a idear."
+    },
+    {
+     "q": "Una docente observa que sus estudiantes quieren que su primer diseño funcione perfectamente y se frustran cuando falla la prueba. ¿Qué mensaje pedagógico es más adecuado?",
+     "options": [
+      "El error en la prueba es información útil para mejorar el diseño, porque el proceso es iterativo.",
+      "La falla demuestra que el grupo no tiene capacidad para resolver problemas tecnológicos.",
+      "Conviene evitar las pruebas del prototipo para que los estudiantes no experimenten frustración."
+     ],
+     "answer": 0,
+     "explanation": "En el proceso de diseño, las fallas detectadas en las pruebas orientan el rediseño y el aprendizaje. No indican incapacidad ni justifican omitir la evaluación."
+    }
+   ]
+  },
+  {
+   "id": "ley-115-de-1994-fines-niveles-areas-obligatorias-v2",
+   "title": "Ley 115 de 1994: fines, niveles, áreas obligatorias y PEI (2.ª vuelta)",
+   "track": "Leyes y conocimiento general del concurso",
+   "questions": [
+    {
+     "q": "Un docente de Tecnología e Informática propone un proyecto en el que los estudiantes diseñan soluciones a problemas de su comunidad, desarrollando su capacidad de crear, investigar y adoptar tecnología. ¿Con qué fin de la educación del artículo 5 de la Ley 115 se relaciona más directamente este proyecto?",
+     "options": [
+      "La promoción de la capacidad para crear, investigar y adoptar la tecnología requerida para el desarrollo del país.",
+      "La formación en el respeto a la autoridad legítima, a la ley y a los símbolos patrios del país.",
+      "La formación para la promoción y preservación de la salud, la higiene y la prevención integral."
+     ],
+     "answer": 0,
+     "explanation": "El numeral 13 del artículo 5 se refiere expresamente a la capacidad de crear, investigar y adoptar tecnología. Los otros fines corresponden al respeto a la autoridad y a la salud e higiene."
+    },
+    {
+     "q": "Una institución organiza una campaña de reciclaje y reforestación para fortalecer en los estudiantes el uso racional de los recursos naturales. ¿Qué fin del artículo 5 de la Ley 115 se trabaja principalmente?",
+     "options": [
+      "La creación y fomento de una conciencia de la soberanía nacional y de la integración latinoamericana.",
+      "La formación en la práctica del trabajo mediante conocimientos técnicos y habilidades laborales.",
+      "La adquisición de una conciencia para la conservación, protección y mejoramiento del medio ambiente."
+     ],
+     "answer": 2,
+     "explanation": "El numeral 10 del artículo 5 trata la conciencia ambiental y el uso racional de los recursos naturales. Los otros fines se refieren a la soberanía y a la práctica del trabajo."
+    },
+    {
+     "q": "Un padre pregunta desde qué grado inicia la educación básica secundaria. ¿Cuál es la respuesta correcta según el artículo 11 de la Ley 115?",
+     "options": [
+      "Desde el grado quinto, y comprende cinco grados, hasta el noveno.",
+      "Desde el grado sexto, y comprende cuatro grados, hasta el noveno.",
+      "Desde el grado séptimo, y comprende tres grados, hasta el noveno."
+     ],
+     "answer": 1,
+     "explanation": "La básica tiene nueve grados: cinco de primaria (1.º a 5.º) y cuatro de secundaria (6.º a 9.º). Por tanto, la secundaria inicia en sexto."
+    },
+    {
+     "q": "Un estudiante termina el grado noveno. ¿Qué nivel educativo cursa a continuación y qué grados comprende, según los artículos 11 y 27 de la Ley 115?",
+     "options": [
+      "La educación media, que comprende los grados noveno, décimo y undécimo.",
+      "La educación básica secundaria, que comprende los grados décimo y undécimo.",
+      "La educación media, que comprende los grados décimo y undécimo."
+     ],
+     "answer": 2,
+     "explanation": "La media constituye la culminación de los niveles anteriores y comprende dos grados, décimo y undécimo. El noveno pertenece a la básica secundaria."
+    },
+    {
+     "q": "Una institución ofrece una media que prepara a los estudiantes para el desempeño laboral en el sector de la informática y para continuar en la educación superior. ¿Qué carácter tiene esta media según el artículo 32 de la Ley 115?",
+     "options": [
+      "Educación para el trabajo y el desarrollo humano, porque no pertenece a la educación formal.",
+      "Media técnica, porque prepara para el desempeño laboral en un sector de la producción o de los servicios.",
+      "Media académica, porque profundiza en un campo de las ciencias, las artes o las humanidades."
+     ],
+     "answer": 1,
+     "explanation": "El artículo 32 define la media técnica por la preparación laboral en especialidades como la informática, además de la continuación en la educación superior. La media académica profundiza en campos del conocimiento y sigue siendo educación formal."
+    },
+    {
+     "q": "Al terminar la educación media, ¿qué título obtiene el estudiante y qué le habilita, según el artículo 28 de la Ley 115?",
+     "options": [
+      "El título de tecnólogo, que lo habilita para programas técnicos ofrecidos por el SENA.",
+      "El título de técnico profesional, que lo habilita para trabajar en el sector productivo.",
+      "El título de bachiller, que lo habilita para ingresar a la educación superior."
+     ],
+     "answer": 2,
+     "explanation": "El artículo 28 establece que al término de la media, académica o técnica, se obtiene el título de bachiller, que habilita para ingresar a la educación superior."
+    },
+    {
+     "q": "Un consejo directivo propone eliminar el área de Tecnología e Informática en la básica para aumentar las horas de matemáticas. ¿Qué establece el artículo 23 de la Ley 115 frente a esta propuesta?",
+     "options": [
+      "Tecnología e informática es un área optativa que cada institución puede ofrecer o no en la educación básica.",
+      "Tecnología e informática es un área obligatoria y fundamental que debe ofrecerse según el currículo y el PEI.",
+      "Tecnología e informática solo es obligatoria en la educación media técnica con especialidad en informática."
+     ],
+     "answer": 1,
+     "explanation": "El numeral 9 del artículo 23 incluye tecnología e informática entre las áreas obligatorias y fundamentales de la básica. No es optativa ni se limita a la media técnica."
+    },
+    {
+     "q": "¿Qué diferencia hay entre las \"áreas obligatorias y fundamentales\" del artículo 23 y la \"enseñanza obligatoria\" del artículo 14 de la Ley 115?",
+     "options": [
+      "Son exactamente lo mismo, porque ambos artículos enumeran las mismas asignaturas del plan de estudios de la básica.",
+      "Las áreas del artículo 23 son opcionales, mientras que los temas del artículo 14 son siempre asignaturas independientes.",
+      "Las áreas del artículo 23 integran el plan de estudios; los temas del artículo 14, salvo excepciones, no exigen asignatura específica."
+     ],
+     "answer": 2,
+     "explanation": "El artículo 23 enumera las áreas obligatorias y fundamentales; el parágrafo del artículo 14 indica que, salvo la Constitución y el tiempo libre, esos temas no exigen asignatura específica y se incorporan al plan de estudios."
+    },
+    {
+     "q": "Un colegio quiere crear la asignatura \"Educación sexual\" como materia independiente, y otro prefiere trabajarla de manera transversal en varias áreas. ¿Qué permite el artículo 14 de la Ley 115?",
+     "options": [
+      "Solo la primera, porque el artículo 14 obliga a crear una asignatura específica para cada uno de esos temas.",
+      "Ambas opciones son posibles, porque la educación sexual no exige asignatura específica, aunque puede organizarse así.",
+      "Solo la segunda, porque el artículo 14 prohíbe que la educación sexual se organice como una asignatura independiente."
+     ],
+     "answer": 1,
+     "explanation": "El parágrafo del artículo 14 señala que esos temas no exigen asignatura específica y deben incorporarse al currículo; esto no impide organizarlos como asignatura si la institución lo decide."
+    },
+    {
+     "q": "Una institución revisa su PEI. ¿Cuál de las siguientes características exige el parágrafo del artículo 73 de la Ley 115 para este proyecto?",
+     "options": [
+      "Debe responder a las necesidades de los educandos, la comunidad, la región y el país, y ser concreto, factible y evaluable.",
+      "Debe ser igual al de las demás instituciones del municipio para garantizar la uniformidad del servicio educativo.",
+      "Debe ser elaborado exclusivamente por el rector de la institución, sin la participación de los demás miembros de la comunidad educativa."
+     ],
+     "answer": 0,
+     "explanation": "El parágrafo del artículo 73 exige que el PEI responda al contexto y sea concreto, factible y evaluable. El mismo artículo indica que se elabora y pone en práctica con la comunidad educativa, por lo que no es uniforme ni exclusivo del rector."
+    },
+    {
+     "q": "¿Cuál de los siguientes aspectos menciona el artículo 73 de la Ley 115 como contenido del Proyecto Educativo Institucional?",
+     "options": [
+      "El listado de proveedores de uniformes y de textos escolares autorizados por la secretaría de educación.",
+      "Los principios y fines del establecimiento, la estrategia pedagógica y el reglamento para docentes y estudiantes.",
+      "El puntaje obtenido por los estudiantes de la institución en las pruebas externas aplicadas durante el año anterior."
+     ],
+     "answer": 1,
+     "explanation": "El artículo 73 menciona, entre otros, los principios y fines, los recursos docentes y didácticos, la estrategia pedagógica, el reglamento y el sistema de gestión. Los proveedores y los resultados externos no hacen parte de esa descripción."
+    },
+    {
+     "q": "Un colegio adapta el área de Tecnología e Informática a las necesidades de su región agrícola, incluyendo contenidos sobre maquinaria y riego tecnificado. ¿En qué norma se apoya esta decisión?",
+     "options": [
+      "En el artículo 87 de la Ley 115, que regula el reglamento o manual de convivencia de los establecimientos.",
+      "En la autonomía escolar del artículo 77 de la Ley 115, dentro de los límites de la ley, del PEI y de los lineamientos del MEN.",
+      "En el artículo 142 de la Ley 115, que regula la conformación del gobierno escolar de las instituciones estatales."
+     ],
+     "answer": 1,
+     "explanation": "El artículo 77 permite organizar las áreas fundamentales, introducir optativas, adaptar áreas a las necesidades regionales y adoptar métodos de enseñanza. El gobierno escolar y el manual de convivencia se regulan en otros artículos."
+    },
+    {
+     "q": "Una institución afirma que, por su autonomía escolar, puede suprimir áreas obligatorias y fundamentales de la básica. ¿Cuál es el análisis correcto según los artículos 23 y 77 de la Ley 115?",
+     "options": [
+      "La autonomía solo aplica a instituciones privadas, por lo que una institución estatal no puede adaptar áreas.",
+      "La autonomía es absoluta, por lo que la institución puede eliminar cualquiera de las áreas del artículo 23.",
+      "La autonomía se ejerce dentro de los límites de la ley, por lo que no permite dejar de ofrecer las áreas obligatorias."
+     ],
+     "answer": 2,
+     "explanation": "El artículo 77 reconoce autonomía dentro de los límites de la ley y del PEI, y el artículo 23 exige ofrecer las áreas obligatorias y fundamentales. La autonomía aplica a las instituciones de educación formal."
+    },
+    {
+     "q": "Según el parágrafo del artículo 77 de la Ley 115, ¿quién es responsable de asesorar el diseño y desarrollo del currículo de las instituciones educativas estatales?",
+     "options": [
+      "Las secretarías de educación departamentales o distritales, o los organismos que hagan sus veces.",
+      "El consejo de padres de familia de cada una de las instituciones educativas de la región.",
+      "El Servicio Nacional de Aprendizaje (SENA), en todas las instituciones educativas del país."
+     ],
+     "answer": 0,
+     "explanation": "El parágrafo del artículo 77 asigna esa asesoría a las secretarías de educación departamentales o distritales. El consejo de padres y el SENA no tienen esa función."
+    },
+    {
+     "q": "¿Cuál es la diferencia entre el currículo, definido en el artículo 76, y el plan de estudios de la Ley 115?",
+     "options": [
+      "El currículo es un concepto amplio que incluye, entre otros elementos, los planes de estudio.",
+      "Son términos idénticos que la ley usa de manera indistinta para referirse al mismo documento.",
+      "El currículo es solo el horario semanal de clases, y el plan de estudios equivale al PEI completo."
+     ],
+     "answer": 0,
+     "explanation": "El artículo 76 define el currículo de manera amplia e incluye los planes de estudio entre sus elementos. El plan de estudios es un componente del currículo, no un sinónimo."
+    },
+    {
+     "q": "En una institución educativa estatal se conforma el gobierno escolar. ¿Qué órganos lo integran según el artículo 142 de la Ley 115?",
+     "options": [
+      "El rector, el consejo directivo y el consejo académico.",
+      "El consejo de padres, el consejo de estudiantes y el personero estudiantil.",
+      "El comité escolar de convivencia, el rector y la secretaría de educación."
+     ],
+     "answer": 0,
+     "explanation": "El artículo 142 establece que el gobierno escolar de los establecimientos estatales está conformado por el rector, el consejo directivo y el consejo académico. Las demás instancias participan en la vida institucional, pero no son los órganos del gobierno escolar."
+    },
+    {
+     "q": "¿Quiénes integran el consejo directivo de un establecimiento educativo estatal, según el artículo 143 de la Ley 115?",
+     "options": [
+      "El rector, dos docentes, dos padres de familia, un estudiante del último grado, un exalumno y un representante del sector productivo.",
+      "El rector, un docente por cada área o grado, los coordinadores y el orientador escolar de la institución educativa.",
+      "El rector, el personero, tres padres de familia, dos estudiantes y un representante de la secretaría de educación."
+     ],
+     "answer": 0,
+     "explanation": "El artículo 143 define esa composición del consejo directivo. La integración por áreas corresponde al consejo académico, y el personero no es integrante obligatorio del consejo directivo según ese artículo."
+    },
+    {
+     "q": "El consejo académico de una institución se reúne para revisar el currículo. ¿Quién lo convoca y preside, y cómo está integrado, según la Ley 115?",
+     "options": [
+      "Lo convoca y preside el coordinador académico, y lo integran los representantes de los padres de familia y de los estudiantes.",
+      "Lo convoca y preside el rector, y lo integran los directivos docentes y un docente por cada área o grado que ofrezca la institución.",
+      "Lo convoca y preside el representante de los docentes, y lo integran el rector y los estudiantes del último grado."
+     ],
+     "answer": 1,
+     "explanation": "El artículo 145 señala que el consejo académico es convocado y presidido por el rector y está integrado por los directivos docentes y un docente por cada área o grado."
+    },
+    {
+     "q": "El consejo directivo debe adoptar el manual de convivencia de la institución. Según el artículo 87 de la Ley 115, ¿qué define este reglamento?",
+     "options": [
+      "Las etapas, las pruebas y los puntajes del concurso de méritos para proveer los cargos docentes.",
+      "Los requisitos para el ingreso, ascenso y evaluación de los docentes del sector estatal.",
+      "Los derechos y obligaciones de los estudiantes, que los padres y educandos aceptan al firmar la matrícula."
+     ],
+     "answer": 2,
+     "explanation": "El artículo 87 establece que el manual de convivencia define los derechos y obligaciones de los estudiantes y que se acepta al firmar la matrícula. El ingreso docente y el concurso se regulan en otras normas."
+    },
+    {
+     "q": "En una institución estatal, se elige al representante de los estudiantes ante el consejo directivo. Según el artículo 93 de la Ley 115, ¿entre quiénes se escoge?",
+     "options": [
+      "Entre los estudiantes de los tres últimos grados que ofrezca la institución.",
+      "Entre los estudiantes de los grados sexto y séptimo de la básica secundaria.",
+      "Entre todos los estudiantes desde el grado primero hasta el undécimo."
+     ],
+     "answer": 0,
+     "explanation": "El artículo 93 dispone que el representante de los estudiantes en el consejo directivo se escoge entre los estudiantes de los tres últimos grados. No participan todos los grados ni solo sexto y séptimo."
+    }
+   ]
+  }
+ ]
+}
