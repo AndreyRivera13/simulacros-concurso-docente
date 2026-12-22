@@ -1030,12 +1030,12 @@
        "eje": "cn-fisicos"
       },
       {
-       "id": "estatuto-docente-decreto-ley-1278-de-2002-v2",
-       "title": "Estatuto docente: Decreto Ley 1278 de 2002 (2.ª vuelta)",
+       "id": "teorias-del-aprendizaje-y-ensenanza-v2",
+       "title": "Teorías del aprendizaje y enseñanza (2.ª vuelta)",
        "track": "Conocimiento general del concurso",
        "review": false,
-       "focus": "ingreso, periodo de prueba, escalafón (grados y niveles), evaluaciones, ascenso, retiro",
-       "eje": "norma"
+       "focus": "refuerzo prioritario (Grupo Geard: principios pedagógicos fundamentales, el proceso de aprendizaje, modelos y teorías del aprendizaje): principios pedagógicos (educabilidad, enseñabilidad, formación integral, aprendizaje activo y contextualizado), fases del proceso de aprendizaje, Piaget, Vygotsky (ZDP), Ausubel (aprendizaje significativo), Bruner, constructivismo; competencias pedagógicas para formar y enseñar",
+       "eje": "pedagogia"
       }
      ]
     },
@@ -1046,20 +1046,20 @@
      "difficulty": "Intermedio-alto",
      "topics": [
       {
-       "id": "residuos-solidos-economia-circular-y-energias-re",
-       "title": "Residuos sólidos, economía circular y energías renovables",
+       "id": "competencias-cientificas-y-evaluacion-en-ciencia",
+       "title": "Competencias científicas y evaluación en Ciencias Naturales",
        "track": "Disciplinar: Ciencias Naturales y Ed. Ambiental",
        "review": false,
-       "focus": "las 3R/5R, separación en la fuente, compostaje, energías limpias",
-       "eje": "cn-ambiental"
+       "focus": "uso comprensivo del conocimiento científico, explicación de fenómenos, indagación (Estándares/DBA); evaluación formativa en ciencias",
+       "eje": "cn-didactica"
       },
       {
-       "id": "convivencia-escolar-ley-1620-de-2013-y-decreto-1-v2",
-       "title": "Convivencia escolar: Ley 1620 de 2013 y Decreto 1965 de 2013 (2.ª vuelta)",
+       "id": "evaluacion-formativa-rubricas-y-retroalimentacio-v2",
+       "title": "Evaluación formativa, rúbricas y retroalimentación (2.ª vuelta)",
        "track": "Conocimiento general del concurso",
        "review": false,
-       "focus": "sistema nacional, comité escolar de convivencia, ruta de atención integral, situaciones tipo I, II y III",
-       "eje": "norma"
+       "focus": "refuerzo prioritario (Grupo Geard: evaluación educativa I y II): funciones de la evaluación (diagnóstica, formativa, sumativa), evaluación para el aprendizaje, autoevaluación, coevaluación, heteroevaluación, criterios e instrumentos, rúbricas, retroalimentación efectiva (Decreto 1290 de 2009)",
+       "eje": "pedagogia"
       }
      ]
     },
@@ -1078,12 +1078,12 @@
        "eje": "cn-quimicos"
       },
       {
-       "id": "razonamiento-cuantitativo-porcentajes-proporcion-v2",
-       "title": "Razonamiento cuantitativo: porcentajes, proporciones y estadística (2.ª vuelta)",
+       "id": "decreto-1290-de-2009-evaluacion-y-promocion-v3",
+       "title": "Decreto 1290 de 2009: evaluación y promoción (3.ª vuelta)",
        "track": "Conocimiento general del concurso",
        "review": false,
-       "focus": "porcentajes, regla de tres, promedio, mediana, moda, interpretación de tablas",
-       "eje": "rc"
+       "focus": "refuerzo prioritario (Grupo Geard: evaluación educativa I y II): SIEE, propósitos de la evaluación, escala nacional y equivalencias, comisión de evaluación y promoción, promoción anticipada, criterios de promoción y reprobación, informes a padres",
+       "eje": "pedagogia"
       }
      ]
     },
@@ -1103,11 +1103,11 @@
         "Microorganismos, salud y enfermedad",
         "Gases ideales",
         "Óptica: reflexión, refracción y lentes",
-        "Residuos sólidos, economía circular y energías renovables",
+        "Competencias científicas y evaluación en Ciencias Naturales",
         "Química orgánica y biomoléculas"
        ],
        "eje": "repaso",
-       "focus": "casos nuevos e integradores sobre: Ondas y sonido; Microorganismos, salud y enfermedad; Gases ideales; Óptica: reflexión, refracción y lentes; Residuos sólidos, economía circular y energías renovables; Química orgánica y biomoléculas"
+       "focus": "casos nuevos e integradores sobre: Ondas y sonido; Microorganismos, salud y enfermedad; Gases ideales; Óptica: reflexión, refracción y lentes; Competencias científicas y evaluación en Ciencias Naturales; Química orgánica y biomoléculas"
       },
       {
        "id": "repaso-s6-2",
@@ -1118,12 +1118,12 @@
         "El concurso docente: etapas, pruebas y puntajes (2.ª vuelta)",
         "Ley 115 de 1994: fines, objetivos y áreas obligatorias (2.ª vuelta)",
         "Decreto 1290 de 2009: evaluación y promoción (2.ª vuelta)",
-        "Estatuto docente: Decreto Ley 1278 de 2002 (2.ª vuelta)",
-        "Convivencia escolar: Ley 1620 de 2013 y Decreto 1965 de 2013 (2.ª vuelta)",
-        "Razonamiento cuantitativo: porcentajes, proporciones y estadística (2.ª vuelta)"
+        "Teorías del aprendizaje y enseñanza (2.ª vuelta)",
+        "Evaluación formativa, rúbricas y retroalimentación (2.ª vuelta)",
+        "Decreto 1290 de 2009: evaluación y promoción (3.ª vuelta)"
        ],
        "eje": "repaso",
-       "focus": "casos nuevos e integradores sobre: El concurso docente: etapas, pruebas y puntajes (2.ª vuelta); Ley 115 de 1994: fines, objetivos y áreas obligatorias (2.ª vuelta); Decreto 1290 de 2009: evaluación y promoción (2.ª vuelta); Estatuto docente: Decreto Ley 1278 de 2002 (2.ª vuelta); Convivencia escolar: Ley 1620 de 2013 y Decreto 1965 de 2013 (2.ª vuelta); Razonamiento cuantitativo: porcentajes, proporciones y estadística (2.ª vuelta)"
+       "focus": "casos nuevos e integradores sobre: El concurso docente: etapas, pruebas y puntajes (2.ª vuelta); Ley 115 de 1994: fines, objetivos y áreas obligatorias (2.ª vuelta); Decreto 1290 de 2009: evaluación y promoción (2.ª vuelta); Teorías del aprendizaje y enseñanza (2.ª vuelta); Evaluación formativa, rúbricas y retroalimentación (2.ª vuelta); Decreto 1290 de 2009: evaluación y promoción (3.ª vuelta)"
       }
      ]
     },
@@ -1134,20 +1134,20 @@
      "difficulty": "Intermedio-alto",
      "topics": [
       {
-       "id": "electricidad-y-circuitos",
-       "title": "Electricidad y circuitos",
+       "id": "didactica-de-las-ciencias-indagacion-trabajo-pra-v2",
+       "title": "Didáctica de las ciencias: indagación, trabajo práctico y bioseguridad (2.ª vuelta)",
        "track": "Disciplinar: Ciencias Naturales y Ed. Ambiental",
        "review": false,
-       "focus": "carga, corriente, voltaje, resistencia, ley de Ohm, serie y paralelo, potencia eléctrica",
-       "eje": "cn-fisicos"
+       "focus": "ciclo de indagación, preguntas investigables, variables, laboratorio seguro, ideas previas, cambio conceptual (Estándares: me aproximo al conocimiento como científico)",
+       "eje": "cn-didactica"
       },
       {
-       "id": "lectura-critica-tesis-argumentos-e-inferencias-v2",
-       "title": "Lectura crítica: tesis, argumentos e inferencias (2.ª vuelta)",
+       "id": "uso-pedagogico-de-las-tic-v2",
+       "title": "Uso pedagógico de las TIC (2.ª vuelta)",
        "track": "Conocimiento general del concurso",
        "review": false,
-       "focus": "idea principal, tesis, argumentos, supuestos, inferencias, intención del autor",
-       "eje": "lc"
+       "focus": "refuerzo (Grupo Geard: aprendizaje en entornos conectados y ubicuos): aprendizaje mediado por TIC, entornos virtuales y ubicuos, Competencias TIC para el desarrollo profesional docente (MEN 2013), recursos educativos, uso eficiente de recursos pedagógicos (Res. 003842)",
+       "eje": "pedagogia"
       }
      ]
     },
@@ -1166,12 +1166,12 @@
        "eje": "cn-fisicos"
       },
       {
-       "id": "competencias-blandas-liderazgo-y-trabajo-en-equi-v2",
-       "title": "Competencias blandas: liderazgo y trabajo en equipo (2.ª vuelta)",
+       "id": "planeacion-de-clase-y-secuencias-didacticas-v2",
+       "title": "Planeación de clase y secuencias didácticas (2.ª vuelta)",
        "track": "Conocimiento general del concurso",
        "review": false,
-       "focus": "componente 3 de la prueba (Anexo CNSC 2026 num. 2.1); liderazgo y trabajo en equipo como competencias comportamentales del docente (Res. 003842 de 2022); casos situacionales en la institución",
-       "eje": "blandas"
+       "focus": "refuerzo (Grupo Geard: diseño curricular, didáctica y metodología): diseño curricular y planeación, objetivos, desempeños, estrategias didácticas y metodológicas, momentos de la clase, secuencias didácticas, coherencia curricular con Estándares y DBA",
+       "eje": "pedagogia"
       }
      ]
     },
@@ -1190,11 +1190,11 @@
        "eje": "cn-ambiental"
       },
       {
-       "id": "constitucion-politica-y-derecho-a-la-educacion-v2",
-       "title": "Constitución Política y derecho a la educación (2.ª vuelta)",
+       "id": "ley-115-de-1994-fines-objetivos-y-areas-obligato-v3",
+       "title": "Ley 115 de 1994: fines, objetivos y áreas obligatorias (3.ª vuelta)",
        "track": "Conocimiento general del concurso",
        "review": false,
-       "focus": "artículos 1, 4, 44, 67, 68, 125, 130",
+       "focus": "artículos 5, 13, 14, 20-23, niveles y ciclos, áreas obligatorias",
        "eje": "norma"
       }
      ]
@@ -1214,12 +1214,12 @@
        "eje": "cn-fisicos"
       },
       {
-       "id": "razonamiento-cuantitativo-probabilidad-e-interpr-v2",
-       "title": "Razonamiento cuantitativo: probabilidad e interpretación de gráficas (2.ª vuelta)",
+       "id": "estatuto-docente-decreto-ley-1278-de-2002-v2",
+       "title": "Estatuto docente: Decreto Ley 1278 de 2002 (2.ª vuelta)",
        "track": "Conocimiento general del concurso",
        "review": false,
-       "focus": "probabilidad simple, conteo, gráficas de barras, líneas y circulares",
-       "eje": "rc"
+       "focus": "ingreso, periodo de prueba, escalafón (grados y niveles), evaluaciones, ascenso, retiro",
+       "eje": "norma"
       }
      ]
     },
@@ -1230,20 +1230,20 @@
      "difficulty": "Intermedio-alto",
      "topics": [
       {
-       "id": "competencias-cientificas-y-evaluacion-en-ciencia",
-       "title": "Competencias científicas y evaluación en Ciencias Naturales",
+       "id": "residuos-solidos-economia-circular-y-energias-re",
+       "title": "Residuos sólidos, economía circular y energías renovables",
        "track": "Disciplinar: Ciencias Naturales y Ed. Ambiental",
        "review": false,
-       "focus": "uso comprensivo del conocimiento científico, explicación de fenómenos, indagación (Estándares/DBA); evaluación formativa en ciencias",
-       "eje": "cn-didactica"
+       "focus": "las 3R/5R, separación en la fuente, compostaje, energías limpias",
+       "eje": "cn-ambiental"
       },
       {
-       "id": "competencias-funcionales-del-docente-resolucion--v2",
-       "title": "Competencias funcionales del docente: Resolución 003842 de 2022 (2.ª vuelta)",
+       "id": "lectura-critica-tesis-argumentos-e-inferencias-v2",
+       "title": "Lectura crítica: tesis, argumentos e inferencias (2.ª vuelta)",
        "track": "Conocimiento general del concurso",
        "review": false,
-       "focus": "gestión académica (dominio curricular, planeación, pedagógicas y didácticas, evaluación), gestión administrativa (recursos, procesos institucionales), gestión comunitaria (comunicación, interacción con el entorno); funciones generales del docente de aula",
-       "eje": "pedagogia"
+       "focus": "idea principal, tesis, argumentos, supuestos, inferencias, intención del autor",
+       "eje": "lc"
       }
      ]
     },
@@ -1262,12 +1262,12 @@
        "eje": "cn-vivo"
       },
       {
-       "id": "planeacion-de-clase-y-secuencias-didacticas-v2",
-       "title": "Planeación de clase y secuencias didácticas (2.ª vuelta)",
+       "id": "razonamiento-cuantitativo-porcentajes-proporcion-v2",
+       "title": "Razonamiento cuantitativo: porcentajes, proporciones y estadística (2.ª vuelta)",
        "track": "Conocimiento general del concurso",
        "review": false,
-       "focus": "objetivos, desempeños, momentos de la clase, coherencia curricular con Estándares y DBA",
-       "eje": "pedagogia"
+       "focus": "porcentajes, regla de tres, promedio, mediana, moda, interpretación de tablas",
+       "eje": "rc"
       }
      ]
     },
@@ -1283,15 +1283,15 @@
        "track": "Disciplinar: Ciencias Naturales y Ed. Ambiental",
        "review": true,
        "covers": [
-        "Electricidad y circuitos",
+        "Didáctica de las ciencias: indagación, trabajo práctico y bioseguridad (2.ª vuelta)",
         "Ciencias de la Tierra y el espacio",
         "Gestión del riesgo en la escuela",
         "Magnetismo y electromagnetismo",
-        "Competencias científicas y evaluación en Ciencias Naturales",
+        "Residuos sólidos, economía circular y energías renovables",
         "Célula: estructura, organelos y transporte de membrana (2.ª vuelta)"
        ],
        "eje": "repaso",
-       "focus": "casos nuevos e integradores sobre: Electricidad y circuitos; Ciencias de la Tierra y el espacio; Gestión del riesgo en la escuela; Magnetismo y electromagnetismo; Competencias científicas y evaluación en Ciencias Naturales; Célula: estructura, organelos y transporte de membrana (2.ª vuelta)"
+       "focus": "casos nuevos e integradores sobre: Didáctica de las ciencias: indagación, trabajo práctico y bioseguridad (2.ª vuelta); Ciencias de la Tierra y el espacio; Gestión del riesgo en la escuela; Magnetismo y electromagnetismo; Residuos sólidos, economía circular y energías renovables; Célula: estructura, organelos y transporte de membrana (2.ª vuelta)"
       },
       {
        "id": "repaso-s7-2",
@@ -1299,15 +1299,15 @@
        "track": "Conocimiento general del concurso",
        "review": true,
        "covers": [
+        "Uso pedagógico de las TIC (2.ª vuelta)",
+        "Planeación de clase y secuencias didácticas (2.ª vuelta)",
+        "Ley 115 de 1994: fines, objetivos y áreas obligatorias (3.ª vuelta)",
+        "Estatuto docente: Decreto Ley 1278 de 2002 (2.ª vuelta)",
         "Lectura crítica: tesis, argumentos e inferencias (2.ª vuelta)",
-        "Competencias blandas: liderazgo y trabajo en equipo (2.ª vuelta)",
-        "Constitución Política y derecho a la educación (2.ª vuelta)",
-        "Razonamiento cuantitativo: probabilidad e interpretación de gráficas (2.ª vuelta)",
-        "Competencias funcionales del docente: Resolución 003842 de 2022 (2.ª vuelta)",
-        "Planeación de clase y secuencias didácticas (2.ª vuelta)"
+        "Razonamiento cuantitativo: porcentajes, proporciones y estadística (2.ª vuelta)"
        ],
        "eje": "repaso",
-       "focus": "casos nuevos e integradores sobre: Lectura crítica: tesis, argumentos e inferencias (2.ª vuelta); Competencias blandas: liderazgo y trabajo en equipo (2.ª vuelta); Constitución Política y derecho a la educación (2.ª vuelta); Razonamiento cuantitativo: probabilidad e interpretación de gráficas (2.ª vuelta); Competencias funcionales del docente: Resolución 003842 de 2022 (2.ª vuelta); Planeación de clase y secuencias didácticas (2.ª vuelta)"
+       "focus": "casos nuevos e integradores sobre: Uso pedagógico de las TIC (2.ª vuelta); Planeación de clase y secuencias didácticas (2.ª vuelta); Ley 115 de 1994: fines, objetivos y áreas obligatorias (3.ª vuelta); Estatuto docente: Decreto Ley 1278 de 2002 (2.ª vuelta); Lectura crítica: tesis, argumentos e inferencias (2.ª vuelta); Razonamiento cuantitativo: porcentajes, proporciones y estadística (2.ª vuelta)"
       }
      ]
     },
@@ -1326,12 +1326,12 @@
        "eje": "cn-vivo"
       },
       {
-       "id": "lectura-critica-textos-discontinuos-y-falacias-v2",
-       "title": "Lectura crítica: textos discontinuos y falacias (2.ª vuelta)",
+       "id": "prueba-psicotecnica-y-entrevista-competencias-co-v2",
+       "title": "Prueba psicotécnica y entrevista: competencias comportamentales (2.ª vuelta)",
        "track": "Conocimiento general del concurso",
        "review": false,
-       "focus": "tablas, infografías, falacias ad hominem, generalización apresurada, falsa causa",
-       "eje": "lc"
+       "focus": "liderazgo; comunicación y relaciones interpersonales; trabajo en equipo; negociación y mediación; compromiso social e institucional; iniciativa; orientación al logro (Res. 003842 de 2022)",
+       "eje": "psico"
       }
      ]
     },
@@ -1350,12 +1350,12 @@
        "eje": "cn-vivo"
       },
       {
-       "id": "competencias-blandas-etica-y-ciudadania-v2",
-       "title": "Competencias blandas: ética y ciudadanía (2.ª vuelta)",
+       "id": "lectura-critica-textos-discontinuos-y-falacias-v2",
+       "title": "Lectura crítica: textos discontinuos y falacias (2.ª vuelta)",
        "track": "Conocimiento general del concurso",
        "review": false,
-       "focus": "componente 3 de la prueba; dilemas éticos en la escuela, ciudadanía, convivencia, respeto a la diferencia, compromiso social e institucional",
-       "eje": "blandas"
+       "focus": "tablas, infografías, falacias ad hominem, generalización apresurada, falsa causa",
+       "eje": "lc"
       }
      ]
     },
@@ -1374,12 +1374,12 @@
        "eje": "cn-vivo"
       },
       {
-       "id": "pei-autonomia-escolar-y-gobierno-escolar-v2",
-       "title": "PEI, autonomía escolar y gobierno escolar (2.ª vuelta)",
+       "id": "razonamiento-cuantitativo-probabilidad-e-interpr-v2",
+       "title": "Razonamiento cuantitativo: probabilidad e interpretación de gráficas (2.ª vuelta)",
        "track": "Conocimiento general del concurso",
        "review": false,
-       "focus": "Ley 115 arts. 73, 77, 142-145, Decreto 1860 de 1994, personero, consejo directivo, consejo académico, manual de convivencia",
-       "eje": "norma"
+       "focus": "probabilidad simple, conteo, gráficas de barras, líneas y circulares",
+       "eje": "rc"
       }
      ]
     },
@@ -1398,12 +1398,12 @@
        "eje": "cn-quimicos"
       },
       {
-       "id": "razonamiento-cuantitativo-proporcionalidad-medid-v2",
-       "title": "Razonamiento cuantitativo: proporcionalidad, medidas y conversiones (2.ª vuelta)",
+       "id": "competencias-funcionales-del-docente-resolucion--v2",
+       "title": "Competencias funcionales del docente: Resolución 003842 de 2022 (2.ª vuelta)",
        "track": "Conocimiento general del concurso",
        "review": false,
-       "focus": "razones, proporcionalidad directa e inversa, unidades, áreas y volúmenes, estimación",
-       "eje": "rc"
+       "focus": "gestión académica (dominio curricular, planeación, pedagógicas y didácticas, evaluación), gestión administrativa (recursos, procesos institucionales), gestión comunitaria (comunicación, interacción con el entorno); funciones generales del docente de aula",
+       "eje": "pedagogia"
       }
      ]
     },
@@ -1422,12 +1422,12 @@
        "eje": "cn-ambiental"
       },
       {
-       "id": "educacion-inclusiva-decreto-1421-de-2017-piar-y--v2",
-       "title": "Educación inclusiva: Decreto 1421 de 2017, PIAR y DUA (2.ª vuelta)",
+       "id": "pei-autonomia-escolar-y-gobierno-escolar-v2",
+       "title": "PEI, autonomía escolar y gobierno escolar (2.ª vuelta)",
        "track": "Conocimiento general del concurso",
        "review": false,
-       "focus": "ajustes razonables, PIAR, DUA, barreras, educación inclusiva",
-       "eje": "pedagogia"
+       "focus": "Ley 115 arts. 73, 77, 142-145, Decreto 1860 de 1994, personero, consejo directivo, consejo académico, manual de convivencia",
+       "eje": "norma"
       }
      ]
     },
@@ -1446,12 +1446,12 @@
        "eje": "cn-referentes"
       },
       {
-       "id": "evaluacion-formativa-rubricas-y-retroalimentacio-v2",
-       "title": "Evaluación formativa, rúbricas y retroalimentación (2.ª vuelta)",
+       "id": "evaluacion-del-docente-periodo-de-prueba-desempe-v2",
+       "title": "Evaluación del docente: periodo de prueba, desempeño y ascenso (Decreto Ley 1278) (2.ª vuelta)",
        "track": "Conocimiento general del concurso",
        "review": false,
-       "focus": "evaluación para el aprendizaje, autoevaluación, coevaluación, heteroevaluación, rúbricas, retroalimentación efectiva (Decreto 1290)",
-       "eje": "pedagogia"
+       "focus": "evaluación de periodo de prueba, evaluación anual de desempeño, evaluación de competencias para ascenso y reubicación",
+       "eje": "norma"
       }
      ]
     },
@@ -1483,15 +1483,15 @@
        "track": "Conocimiento general del concurso",
        "review": true,
        "covers": [
+        "Prueba psicotécnica y entrevista: competencias comportamentales (2.ª vuelta)",
         "Lectura crítica: textos discontinuos y falacias (2.ª vuelta)",
-        "Competencias blandas: ética y ciudadanía (2.ª vuelta)",
+        "Razonamiento cuantitativo: probabilidad e interpretación de gráficas (2.ª vuelta)",
+        "Competencias funcionales del docente: Resolución 003842 de 2022 (2.ª vuelta)",
         "PEI, autonomía escolar y gobierno escolar (2.ª vuelta)",
-        "Razonamiento cuantitativo: proporcionalidad, medidas y conversiones (2.ª vuelta)",
-        "Educación inclusiva: Decreto 1421 de 2017, PIAR y DUA (2.ª vuelta)",
-        "Evaluación formativa, rúbricas y retroalimentación (2.ª vuelta)"
+        "Evaluación del docente: periodo de prueba, desempeño y ascenso (Decreto Ley 1278) (2.ª vuelta)"
        ],
        "eje": "repaso",
-       "focus": "casos nuevos e integradores sobre: Lectura crítica: textos discontinuos y falacias (2.ª vuelta); Competencias blandas: ética y ciudadanía (2.ª vuelta); PEI, autonomía escolar y gobierno escolar (2.ª vuelta); Razonamiento cuantitativo: proporcionalidad, medidas y conversiones (2.ª vuelta); Educación inclusiva: Decreto 1421 de 2017, PIAR y DUA (2.ª vuelta); Evaluación formativa, rúbricas y retroalimentación (2.ª vuelta)"
+       "focus": "casos nuevos e integradores sobre: Prueba psicotécnica y entrevista: competencias comportamentales (2.ª vuelta); Lectura crítica: textos discontinuos y falacias (2.ª vuelta); Razonamiento cuantitativo: probabilidad e interpretación de gráficas (2.ª vuelta); Competencias funcionales del docente: Resolución 003842 de 2022 (2.ª vuelta); PEI, autonomía escolar y gobierno escolar (2.ª vuelta); Evaluación del docente: periodo de prueba, desempeño y ascenso (Decreto Ley 1278) (2.ª vuelta)"
       }
      ]
     },
@@ -1526,20 +1526,20 @@
      "difficulty": "Alto",
      "topics": [
       {
-       "id": "didactica-de-las-ciencias-indagacion-trabajo-pra-v2",
-       "title": "Didáctica de las ciencias: indagación, trabajo práctico y bioseguridad (2.ª vuelta)",
+       "id": "electricidad-y-circuitos",
+       "title": "Electricidad y circuitos",
        "track": "Disciplinar: Ciencias Naturales y Ed. Ambiental",
        "review": false,
-       "focus": "ciclo de indagación, preguntas investigables, variables, laboratorio seguro, ideas previas, cambio conceptual (Estándares: me aproximo al conocimiento como científico)",
-       "eje": "cn-didactica"
+       "focus": "carga, corriente, voltaje, resistencia, ley de Ohm, serie y paralelo, potencia eléctrica",
+       "eje": "cn-fisicos"
       },
       {
-       "id": "prueba-psicotecnica-y-entrevista-competencias-co-v2",
-       "title": "Prueba psicotécnica y entrevista: competencias comportamentales (2.ª vuelta)",
+       "id": "razonamiento-cuantitativo-proporcionalidad-medid-v2",
+       "title": "Razonamiento cuantitativo: proporcionalidad, medidas y conversiones (2.ª vuelta)",
        "track": "Conocimiento general del concurso",
        "review": false,
-       "focus": "liderazgo; comunicación y relaciones interpersonales; trabajo en equipo; negociación y mediación; compromiso social e institucional; iniciativa; orientación al logro (Res. 003842 de 2022)",
-       "eje": "psico"
+       "focus": "razones, proporcionalidad directa e inversa, unidades, áreas y volúmenes, estimación",
+       "eje": "rc"
       }
      ]
     },
@@ -1558,12 +1558,12 @@
        "eje": "cn-vivo"
       },
       {
-       "id": "ley-715-de-2001-competencias-y-funciones-del-rec-v2",
-       "title": "Ley 715 de 2001: competencias y funciones del rector (2.ª vuelta)",
+       "id": "educacion-inclusiva-decreto-1421-de-2017-piar-y--v2",
+       "title": "Educación inclusiva: Decreto 1421 de 2017, PIAR y DUA (2.ª vuelta)",
        "track": "Conocimiento general del concurso",
        "review": false,
-       "focus": "SGP, entidades territoriales certificadas, funciones de rectores",
-       "eje": "norma"
+       "focus": "ajustes razonables, PIAR, DUA, barreras, educación inclusiva",
+       "eje": "pedagogia"
       }
      ]
     },
@@ -1582,12 +1582,12 @@
        "eje": "cn-vivo"
       },
       {
-       "id": "razonamiento-cuantitativo-estadistica-descriptiv-v2",
-       "title": "Razonamiento cuantitativo: estadística descriptiva y lectura de datos (2.ª vuelta)",
+       "id": "proyectos-pedagogicos-transversales-y-prae-v2",
+       "title": "Proyectos pedagógicos transversales y PRAE (2.ª vuelta)",
        "track": "Conocimiento general del concurso",
        "review": false,
-       "focus": "media, mediana, moda, rango, tablas de frecuencia, comparación de grupos, conclusiones válidas",
-       "eje": "rc"
+       "focus": "Ley 115 art. 14, Decreto 1743 de 1994 (PRAE), educación para la sexualidad, democracia, tiempo libre",
+       "eje": "pedagogia"
       }
      ]
     },
@@ -1606,12 +1606,12 @@
        "eje": "cn-quimicos"
       },
       {
-       "id": "teorias-del-aprendizaje-y-ensenanza-v2",
-       "title": "Teorías del aprendizaje y enseñanza (2.ª vuelta)",
+       "id": "lectura-critica-estructura-del-texto-e-intencion-v2",
+       "title": "Lectura crítica: estructura del texto e intención comunicativa (2.ª vuelta)",
        "track": "Conocimiento general del concurso",
        "review": false,
-       "focus": "Piaget, Vygotsky (ZDP), Ausubel (aprendizaje significativo), Bruner, constructivismo; competencias pedagógicas para formar y enseñar",
-       "eje": "pedagogia"
+       "focus": "tipos de texto, estructura argumentativa, punto de vista, contraargumentos, evaluación de la solidez de un argumento",
+       "eje": "lc"
       }
      ]
     },
@@ -1630,12 +1630,12 @@
        "eje": "cn-fisicos"
       },
       {
-       "id": "codigo-de-infancia-y-adolescencia-ley-1098-de-20-v2",
-       "title": "Código de Infancia y Adolescencia: Ley 1098 de 2006 (2.ª vuelta)",
+       "id": "razonamiento-cuantitativo-estadistica-descriptiv-v2",
+       "title": "Razonamiento cuantitativo: estadística descriptiva y lectura de datos (2.ª vuelta)",
        "track": "Conocimiento general del concurso",
        "review": false,
-       "focus": "protección integral, interés superior, corresponsabilidad, obligaciones de las instituciones educativas",
-       "eje": "norma"
+       "focus": "media, mediana, moda, rango, tablas de frecuencia, comparación de grupos, conclusiones válidas",
+       "eje": "rc"
       }
      ]
     },
@@ -1652,14 +1652,14 @@
        "review": true,
        "covers": [
         "ADN, ARN y síntesis de proteínas (2.ª vuelta)",
-        "Didáctica de las ciencias: indagación, trabajo práctico y bioseguridad (2.ª vuelta)",
+        "Electricidad y circuitos",
         "División celular: mitosis y meiosis (2.ª vuelta)",
         "Evolución: selección natural y especiación (2.ª vuelta)",
         "Modelos atómicos y tabla periódica (2.ª vuelta)",
         "Cinemática: MRU, MRUA y caída libre (2.ª vuelta)"
        ],
        "eje": "repaso",
-       "focus": "casos nuevos e integradores sobre: ADN, ARN y síntesis de proteínas (2.ª vuelta); Didáctica de las ciencias: indagación, trabajo práctico y bioseguridad (2.ª vuelta); División celular: mitosis y meiosis (2.ª vuelta); Evolución: selección natural y especiación (2.ª vuelta); Modelos atómicos y tabla periódica (2.ª vuelta); Cinemática: MRU, MRUA y caída libre (2.ª vuelta)"
+       "focus": "casos nuevos e integradores sobre: ADN, ARN y síntesis de proteínas (2.ª vuelta); Electricidad y circuitos; División celular: mitosis y meiosis (2.ª vuelta); Evolución: selección natural y especiación (2.ª vuelta); Modelos atómicos y tabla periódica (2.ª vuelta); Cinemática: MRU, MRUA y caída libre (2.ª vuelta)"
       },
       {
        "id": "repaso-s9-2",
@@ -1668,14 +1668,14 @@
        "review": true,
        "covers": [
         "Lectura crítica: comprensión y reglas del lenguaje escrito (2.ª vuelta)",
-        "Prueba psicotécnica y entrevista: competencias comportamentales (2.ª vuelta)",
-        "Ley 715 de 2001: competencias y funciones del rector (2.ª vuelta)",
-        "Razonamiento cuantitativo: estadística descriptiva y lectura de datos (2.ª vuelta)",
-        "Teorías del aprendizaje y enseñanza (2.ª vuelta)",
-        "Código de Infancia y Adolescencia: Ley 1098 de 2006 (2.ª vuelta)"
+        "Razonamiento cuantitativo: proporcionalidad, medidas y conversiones (2.ª vuelta)",
+        "Educación inclusiva: Decreto 1421 de 2017, PIAR y DUA (2.ª vuelta)",
+        "Proyectos pedagógicos transversales y PRAE (2.ª vuelta)",
+        "Lectura crítica: estructura del texto e intención comunicativa (2.ª vuelta)",
+        "Razonamiento cuantitativo: estadística descriptiva y lectura de datos (2.ª vuelta)"
        ],
        "eje": "repaso",
-       "focus": "casos nuevos e integradores sobre: Lectura crítica: comprensión y reglas del lenguaje escrito (2.ª vuelta); Prueba psicotécnica y entrevista: competencias comportamentales (2.ª vuelta); Ley 715 de 2001: competencias y funciones del rector (2.ª vuelta); Razonamiento cuantitativo: estadística descriptiva y lectura de datos (2.ª vuelta); Teorías del aprendizaje y enseñanza (2.ª vuelta); Código de Infancia y Adolescencia: Ley 1098 de 2006 (2.ª vuelta)"
+       "focus": "casos nuevos e integradores sobre: Lectura crítica: comprensión y reglas del lenguaje escrito (2.ª vuelta); Razonamiento cuantitativo: proporcionalidad, medidas y conversiones (2.ª vuelta); Educación inclusiva: Decreto 1421 de 2017, PIAR y DUA (2.ª vuelta); Proyectos pedagógicos transversales y PRAE (2.ª vuelta); Lectura crítica: estructura del texto e intención comunicativa (2.ª vuelta); Razonamiento cuantitativo: estadística descriptiva y lectura de datos (2.ª vuelta)"
       }
      ]
     },
@@ -1694,12 +1694,12 @@
        "eje": "cn-vivo"
       },
       {
-       "id": "lectura-critica-estructura-del-texto-e-intencion-v2",
-       "title": "Lectura crítica: estructura del texto e intención comunicativa (2.ª vuelta)",
+       "id": "convivencia-escolar-ley-1620-de-2013-y-decreto-1-v2",
+       "title": "Convivencia escolar: Ley 1620 de 2013 y Decreto 1965 de 2013 (2.ª vuelta)",
        "track": "Conocimiento general del concurso",
        "review": false,
-       "focus": "tipos de texto, estructura argumentativa, punto de vista, contraargumentos, evaluación de la solidez de un argumento",
-       "eje": "lc"
+       "focus": "sistema nacional, comité escolar de convivencia, ruta de atención integral, situaciones tipo I, II y III",
+       "eje": "norma"
       }
      ]
     },
@@ -1718,12 +1718,12 @@
        "eje": "cn-ambiental"
       },
       {
-       "id": "competencias-blandas-comunicacion-negociacion-y--v2",
-       "title": "Competencias blandas: comunicación, negociación y mediación de conflictos (2.ª vuelta)",
+       "id": "constitucion-politica-y-derecho-a-la-educacion-v2",
+       "title": "Constitución Política y derecho a la educación (2.ª vuelta)",
        "track": "Conocimiento general del concurso",
        "review": false,
-       "focus": "componente 3 de la prueba y competencias comportamentales; mediación escolar, comunicación asertiva con familias y colegas",
-       "eje": "blandas"
+       "focus": "artículos 1, 4, 44, 67, 68, 125, 130",
+       "eje": "norma"
       }
      ]
     },
@@ -1742,12 +1742,12 @@
        "eje": "cn-quimicos"
       },
       {
-       "id": "proyectos-pedagogicos-transversales-y-prae-v2",
-       "title": "Proyectos pedagógicos transversales y PRAE (2.ª vuelta)",
+       "id": "razonamiento-cuantitativo-logica-patrones-y-reso-v2",
+       "title": "Razonamiento cuantitativo: lógica, patrones y resolución de problemas (2.ª vuelta)",
        "track": "Conocimiento general del concurso",
        "review": false,
-       "focus": "Ley 115 art. 14, Decreto 1743 de 1994 (PRAE), educación para la sexualidad, democracia, tiempo libre",
-       "eje": "pedagogia"
+       "focus": "secuencias, regularidades, razonamiento inductivo y deductivo, problemas de varios pasos",
+       "eje": "rc"
       }
      ]
     },
@@ -1766,12 +1766,12 @@
        "eje": "cn-fisicos"
       },
       {
-       "id": "razonamiento-cuantitativo-logica-patrones-y-reso-v2",
-       "title": "Razonamiento cuantitativo: lógica, patrones y resolución de problemas (2.ª vuelta)",
+       "id": "codigo-de-infancia-y-adolescencia-ley-1098-de-20-v2",
+       "title": "Código de Infancia y Adolescencia: Ley 1098 de 2006 (2.ª vuelta)",
        "track": "Conocimiento general del concurso",
        "review": false,
-       "focus": "secuencias, regularidades, razonamiento inductivo y deductivo, problemas de varios pasos",
-       "eje": "rc"
+       "focus": "protección integral, interés superior, corresponsabilidad, obligaciones de las instituciones educativas",
+       "eje": "norma"
       }
      ]
     },
@@ -1790,12 +1790,12 @@
        "eje": "cn-vivo"
       },
       {
-       "id": "uso-pedagogico-de-las-tic-v2",
-       "title": "Uso pedagógico de las TIC (2.ª vuelta)",
+       "id": "ley-715-de-2001-competencias-y-funciones-del-rec-v2",
+       "title": "Ley 715 de 2001: competencias y funciones del rector (2.ª vuelta)",
        "track": "Conocimiento general del concurso",
        "review": false,
-       "focus": "Competencias TIC para el desarrollo profesional docente (MEN 2013), recursos educativos, uso eficiente de recursos pedagógicos (Res. 003842)",
-       "eje": "pedagogia"
+       "focus": "SGP, entidades territoriales certificadas, funciones de rectores",
+       "eje": "norma"
       }
      ]
     },
@@ -1814,12 +1814,12 @@
        "eje": "cn-quimicos"
       },
       {
-       "id": "evaluacion-del-docente-periodo-de-prueba-desempe-v2",
-       "title": "Evaluación del docente: periodo de prueba, desempeño y ascenso (Decreto Ley 1278) (2.ª vuelta)",
+       "id": "competencias-blandas-liderazgo-y-trabajo-en-equi-v2",
+       "title": "Competencias blandas: liderazgo y trabajo en equipo (2.ª vuelta)",
        "track": "Conocimiento general del concurso",
        "review": false,
-       "focus": "evaluación de periodo de prueba, evaluación anual de desempeño, evaluación de competencias para ascenso y reubicación",
-       "eje": "norma"
+       "focus": "componente 3 de la prueba (Anexo CNSC 2026 num. 2.1); liderazgo y trabajo en equipo como competencias comportamentales del docente (Res. 003842 de 2022); casos situacionales en la institución",
+       "eje": "blandas"
       }
      ]
     },
@@ -1851,15 +1851,15 @@
        "track": "Conocimiento general del concurso",
        "review": true,
        "covers": [
-        "Lectura crítica: estructura del texto e intención comunicativa (2.ª vuelta)",
-        "Competencias blandas: comunicación, negociación y mediación de conflictos (2.ª vuelta)",
-        "Proyectos pedagógicos transversales y PRAE (2.ª vuelta)",
+        "Convivencia escolar: Ley 1620 de 2013 y Decreto 1965 de 2013 (2.ª vuelta)",
+        "Constitución Política y derecho a la educación (2.ª vuelta)",
         "Razonamiento cuantitativo: lógica, patrones y resolución de problemas (2.ª vuelta)",
-        "Uso pedagógico de las TIC (2.ª vuelta)",
-        "Evaluación del docente: periodo de prueba, desempeño y ascenso (Decreto Ley 1278) (2.ª vuelta)"
+        "Código de Infancia y Adolescencia: Ley 1098 de 2006 (2.ª vuelta)",
+        "Ley 715 de 2001: competencias y funciones del rector (2.ª vuelta)",
+        "Competencias blandas: liderazgo y trabajo en equipo (2.ª vuelta)"
        ],
        "eje": "repaso",
-       "focus": "casos nuevos e integradores sobre: Lectura crítica: estructura del texto e intención comunicativa (2.ª vuelta); Competencias blandas: comunicación, negociación y mediación de conflictos (2.ª vuelta); Proyectos pedagógicos transversales y PRAE (2.ª vuelta); Razonamiento cuantitativo: lógica, patrones y resolución de problemas (2.ª vuelta); Uso pedagógico de las TIC (2.ª vuelta); Evaluación del docente: periodo de prueba, desempeño y ascenso (Decreto Ley 1278) (2.ª vuelta)"
+       "focus": "casos nuevos e integradores sobre: Convivencia escolar: Ley 1620 de 2013 y Decreto 1965 de 2013 (2.ª vuelta); Constitución Política y derecho a la educación (2.ª vuelta); Razonamiento cuantitativo: lógica, patrones y resolución de problemas (2.ª vuelta); Código de Infancia y Adolescencia: Ley 1098 de 2006 (2.ª vuelta); Ley 715 de 2001: competencias y funciones del rector (2.ª vuelta); Competencias blandas: liderazgo y trabajo en equipo (2.ª vuelta)"
       }
      ]
     },
@@ -1902,11 +1902,11 @@
        "eje": "cn-ambiental"
       },
       {
-       "id": "ley-115-de-1994-fines-objetivos-y-areas-obligato-v3",
-       "title": "Ley 115 de 1994: fines, objetivos y áreas obligatorias (3.ª vuelta)",
+       "id": "estatuto-docente-decreto-ley-1278-de-2002-v3",
+       "title": "Estatuto docente: Decreto Ley 1278 de 2002 (3.ª vuelta)",
        "track": "Conocimiento general del concurso",
        "review": false,
-       "focus": "artículos 5, 13, 14, 20-23, niveles y ciclos, áreas obligatorias",
+       "focus": "ingreso, periodo de prueba, escalafón (grados y niveles), evaluaciones, ascenso, retiro",
        "eje": "norma"
       }
      ]
@@ -1926,12 +1926,12 @@
        "eje": "cn-vivo"
       },
       {
-       "id": "decreto-1290-de-2009-evaluacion-y-promocion-v3",
-       "title": "Decreto 1290 de 2009: evaluación y promoción (3.ª vuelta)",
+       "id": "convivencia-escolar-ley-1620-de-2013-y-decreto-1-v3",
+       "title": "Convivencia escolar: Ley 1620 de 2013 y Decreto 1965 de 2013 (3.ª vuelta)",
        "track": "Conocimiento general del concurso",
        "review": false,
-       "focus": "SIEE, escala nacional, comisión de evaluación y promoción, promoción anticipada, informes",
-       "eje": "pedagogia"
+       "focus": "sistema nacional, comité escolar de convivencia, ruta de atención integral, situaciones tipo I, II y III",
+       "eje": "norma"
       }
      ]
     },
@@ -1950,12 +1950,12 @@
        "eje": "cn-quimicos"
       },
       {
-       "id": "estatuto-docente-decreto-ley-1278-de-2002-v3",
-       "title": "Estatuto docente: Decreto Ley 1278 de 2002 (3.ª vuelta)",
+       "id": "competencias-blandas-etica-y-ciudadania-v2",
+       "title": "Competencias blandas: ética y ciudadanía (2.ª vuelta)",
        "track": "Conocimiento general del concurso",
        "review": false,
-       "focus": "ingreso, periodo de prueba, escalafón (grados y niveles), evaluaciones, ascenso, retiro",
-       "eje": "norma"
+       "focus": "componente 3 de la prueba; dilemas éticos en la escuela, ciudadanía, convivencia, respeto a la diferencia, compromiso social e institucional",
+       "eje": "blandas"
       }
      ]
     },
@@ -1974,12 +1974,12 @@
        "eje": "cn-fisicos"
       },
       {
-       "id": "convivencia-escolar-ley-1620-de-2013-y-decreto-1-v3",
-       "title": "Convivencia escolar: Ley 1620 de 2013 y Decreto 1965 de 2013 (3.ª vuelta)",
+       "id": "competencias-blandas-comunicacion-negociacion-y--v2",
+       "title": "Competencias blandas: comunicación, negociación y mediación de conflictos (2.ª vuelta)",
        "track": "Conocimiento general del concurso",
        "review": false,
-       "focus": "sistema nacional, comité escolar de convivencia, ruta de atención integral, situaciones tipo I, II y III",
-       "eje": "norma"
+       "focus": "componente 3 de la prueba y competencias comportamentales; mediación escolar, comunicación asertiva con familias y colegas",
+       "eje": "blandas"
       }
      ]
     },
@@ -2036,14 +2036,14 @@
        "review": true,
        "covers": [
         "El concurso docente: etapas, pruebas y puntajes (3.ª vuelta)",
-        "Ley 115 de 1994: fines, objetivos y áreas obligatorias (3.ª vuelta)",
-        "Decreto 1290 de 2009: evaluación y promoción (3.ª vuelta)",
         "Estatuto docente: Decreto Ley 1278 de 2002 (3.ª vuelta)",
         "Convivencia escolar: Ley 1620 de 2013 y Decreto 1965 de 2013 (3.ª vuelta)",
+        "Competencias blandas: ética y ciudadanía (2.ª vuelta)",
+        "Competencias blandas: comunicación, negociación y mediación de conflictos (2.ª vuelta)",
         "Razonamiento cuantitativo: porcentajes, proporciones y estadística (3.ª vuelta)"
        ],
        "eje": "repaso",
-       "focus": "casos nuevos e integradores sobre: El concurso docente: etapas, pruebas y puntajes (3.ª vuelta); Ley 115 de 1994: fines, objetivos y áreas obligatorias (3.ª vuelta); Decreto 1290 de 2009: evaluación y promoción (3.ª vuelta); Estatuto docente: Decreto Ley 1278 de 2002 (3.ª vuelta); Convivencia escolar: Ley 1620 de 2013 y Decreto 1965 de 2013 (3.ª vuelta); Razonamiento cuantitativo: porcentajes, proporciones y estadística (3.ª vuelta)"
+       "focus": "casos nuevos e integradores sobre: El concurso docente: etapas, pruebas y puntajes (3.ª vuelta); Estatuto docente: Decreto Ley 1278 de 2002 (3.ª vuelta); Convivencia escolar: Ley 1620 de 2013 y Decreto 1965 de 2013 (3.ª vuelta); Competencias blandas: ética y ciudadanía (2.ª vuelta); Competencias blandas: comunicación, negociación y mediación de conflictos (2.ª vuelta); Razonamiento cuantitativo: porcentajes, proporciones y estadística (3.ª vuelta)"
       }
      ]
     },
