@@ -1,0 +1,423 @@
+{
+ "version": "B",
+ "date": "2026-12-23",
+ "n": 39,
+ "kind": "estudio",
+ "difficulty": "Intermedio-alto",
+ "topics": [
+  {
+   "id": "representacion-de-la-informacion-datos-sistema-b-v2",
+   "title": "Representación de la información: datos, sistema binario y codificación (2.ª vuelta)",
+   "track": "Disciplinar: Tecnología e Informática",
+   "questions": [
+    {
+     "q": "¿Cuál es la unidad mínima de información que puede manejar un computador y qué valores puede tomar?",
+     "options": [
+      "El byte, que puede tomar uno de diez valores, del 0 al 9.",
+      "El píxel, que puede tomar cualquier valor entre 0 y 255.",
+      "El bit, que puede tomar uno de dos valores: 0 o 1."
+     ],
+     "answer": 2,
+     "explanation": "El bit es la unidad mínima y representa dos estados, 0 o 1. El byte agrupa 8 bits, y el píxel es el elemento mínimo de una imagen digital, no la unidad mínima de información."
+    },
+    {
+     "q": "¿Cuántos bits hay en 3 bytes?",
+     "options": [
+      "24 bits, porque cada byte tiene 8 bits.",
+      "3 bits, porque cada byte equivale a un bit.",
+      "11 bits, porque se suman los 3 bytes a los 8 bits de un byte."
+     ],
+     "answer": 0,
+     "explanation": "Como 1 byte = 8 bits, 3 bytes equivalen a 3 × 8 = 24 bits. Sumar 3 y 8 o igualar byte y bit son errores de concepto."
+    },
+    {
+     "q": "¿Cuál es el valor decimal del número binario 1011?",
+     "options": [
+      "1011, porque el número se lee igual en cualquier sistema.",
+      "11, porque 1011 = 8 + 0 + 2 + 1.",
+      "4, porque solo se cuentan los dígitos que valen 1."
+     ],
+     "answer": 1,
+     "explanation": "Cada posición del binario vale, de derecha a izquierda, 1, 2, 4 y 8; sumando las posiciones con 1 se obtiene 8 + 2 + 1 = 11. Leer el número como si fuera decimal o contar solo los unos no da su valor."
+    },
+    {
+     "q": "¿Cuál es la representación en binario del número decimal 13?",
+     "options": [
+      "1110, porque 13 = 8 + 4 + 2 + 0.",
+      "1011, porque 13 = 8 + 0 + 2 + 1.",
+      "1101, porque 13 = 8 + 4 + 0 + 1."
+     ],
+     "answer": 2,
+     "explanation": "13 se descompone en 8 + 4 + 1, lo que da 1101. El 1011 equivale a 11 y el 1110 equivale a 14."
+    },
+    {
+     "q": "Un docente muestra a sus estudiantes la tarjeta con el número binario 10 y pregunta cuánto vale en decimal. ¿Cuál es la respuesta correcta?",
+     "options": [
+      "2, porque en binario el 1 de la segunda posición vale 2 y el 0 de la primera vale 0.",
+      "10, porque el número se escribe igual en binario y en decimal.",
+      "1, porque solo se toma el primer dígito del número."
+     ],
+     "answer": 0,
+     "explanation": "En binario, 10 significa una vez 2 más cero veces 1, es decir, 2. Confundirlo con el diez decimal es un error frecuente, y no se toma solo el primer dígito."
+    },
+    {
+     "q": "¿Cuántos valores distintos se pueden representar con 4 bits?",
+     "options": [
+      "16 valores, porque con n bits se representan 2ⁿ combinaciones.",
+      "4 valores, porque cada bit representa un valor distinto.",
+      "8 valores, porque se multiplican los 4 bits por 2."
+     ],
+     "answer": 0,
+     "explanation": "Con 4 bits hay 2⁴ = 16 combinaciones, desde 0000 hasta 1111. Multiplicar por 2 da 8 y confundir el número de bits con el de valores da 4."
+    },
+    {
+     "q": "Se quiere asignar un código binario distinto a cada uno de los 30 estudiantes de un grupo. ¿Cuál es el número mínimo de bits necesario?",
+     "options": [
+      "5 bits, porque 2⁴ = 16 no alcanza y 2⁵ = 32 sí permite 30 códigos distintos.",
+      "4 bits, porque 2⁴ = 16 es suficiente para 30 estudiantes.",
+      "30 bits, porque se necesita un bit por cada estudiante."
+     ],
+     "answer": 0,
+     "explanation": "Con 4 bits solo hay 16 códigos, insuficientes para 30 estudiantes; con 5 bits hay 32, así que bastan 5. No se requiere un bit por estudiante."
+    },
+    {
+     "q": "¿Cuál es el mayor número decimal que se puede representar con 8 bits?",
+     "options": [
+      "256, porque con 8 bits se pueden representar 256 valores contando desde el 1.",
+      "255, porque con 8 bits hay 256 valores, del 0 al 255.",
+      "128, porque es la mitad de los 256 valores posibles."
+     ],
+     "answer": 1,
+     "explanation": "Los 8 bits permiten 256 combinaciones, que van del 0 al 255, por lo que el mayor valor es 255. El 256 no cabe porque el conteo empieza en 0, y 128 es el valor de la posición más alta."
+    },
+    {
+     "q": "¿Por qué se usa el sistema hexadecimal en informática?",
+     "options": [
+      "Porque los computadores procesan internamente los datos en base 16 y no en binario.",
+      "Porque abrevia la escritura de números binarios, ya que cada dígito hexadecimal equivale a 4 bits.",
+      "Porque permite representar más valores que el sistema binario con la misma cantidad de bits."
+     ],
+     "answer": 1,
+     "explanation": "El hexadecimal es una forma compacta de escribir binario: un dígito hexadecimal representa exactamente 4 bits. Internamente el computador trabaja en binario, y la cantidad de valores depende del número de bits, no de la base en que se escriban."
+    },
+    {
+     "q": "¿Cuál es el valor decimal del número hexadecimal 2F?",
+     "options": [
+      "215, porque los dígitos se leen como si fueran decimales.",
+      "47, porque 2 × 16 + 15 = 47.",
+      "35, porque 2 × 16 + 3 = 35."
+     ],
+     "answer": 1,
+     "explanation": "En hexadecimal, F equivale a 15, así que 2F = 2 × 16 + 15 = 47. Tomar F como 3 o leer los dígitos como decimales es incorrecto."
+    },
+    {
+     "q": "¿Qué ventaja tiene Unicode (por ejemplo, UTF-8) frente al código ASCII básico?",
+     "options": [
+      "Permite representar caracteres de muchos idiomas, como las letras con tilde, la ñ y los emojis.",
+      "Reduce todos los caracteres a un solo bit para ahorrar espacio.",
+      "Permite representar únicamente las letras del alfabeto inglés en mayúsculas."
+     ],
+     "answer": 0,
+     "explanation": "ASCII básico usa 7 bits y 128 caracteres, mientras que Unicode abarca los caracteres de prácticamente todos los sistemas de escritura. Unicode no se limita al inglés ni reduce cada carácter a un bit."
+    },
+    {
+     "q": "¿Cuál es la diferencia entre un dato y la información?",
+     "options": [
+      "El dato y la información son sinónimos, porque ambos se almacenan en el computador.",
+      "El dato es un valor sin interpretar, y la información es el dato procesado con contexto y significado.",
+      "El dato es siempre un número, y la información es siempre un texto."
+     ],
+     "answer": 1,
+     "explanation": "Un valor como 37,5 es un dato; al decir \"temperatura del paciente: 37,5 °C\" se convierte en información. La diferencia no depende de si es número o texto, y no son sinónimos."
+    },
+    {
+     "q": "En una actividad sin computadores, el docente entrega a cada estudiante tarjetas con valores como 1, 2, 4, 8 y 16, y les pide mostrar números encendiendo o apagando tarjetas. ¿Qué concepto se trabaja principalmente?",
+     "options": [
+      "La representación de números en el sistema binario, usando los valores de cada posición.",
+      "La clasificación de datos en tablas según su frecuencia.",
+      "El diseño de algoritmos con estructuras condicionales."
+     ],
+     "answer": 0,
+     "explanation": "Las tarjetas con potencias de 2 representan las posiciones del sistema binario, y combinarlas permite formar números decimales. No se trata de tablas de frecuencia ni de condicionales."
+    },
+    {
+     "q": "Una imagen digital se compone de pequeños puntos, cada uno con un color. ¿Cómo se llaman esos puntos?",
+     "options": [
+      "Vectores, que son instrucciones matemáticas para dibujar formas.",
+      "Bytes, que son las unidades que agrupan 8 bits de información.",
+      "Píxeles, que son los elementos mínimos que forman una imagen de mapa de bits."
+     ],
+     "answer": 2,
+     "explanation": "Un píxel es el punto mínimo de una imagen de mapa de bits. El byte es una unidad de almacenamiento, y los vectores describen formas mediante fórmulas en las imágenes vectoriales."
+    },
+    {
+     "q": "¿Qué indica el modelo de color RGB utilizado en las pantallas?",
+     "options": [
+      "Que cada color se forma combinando distintas intensidades de rojo, gris y blanco.",
+      "Que cada imagen se guarda como una lista de instrucciones para dibujar líneas.",
+      "Que cada color se forma combinando distintas intensidades de rojo, verde y azul."
+     ],
+     "answer": 2,
+     "explanation": "RGB corresponde a red, green y blue, y las combinaciones de sus intensidades producen los colores en pantalla. No incluye gris ni blanco como componentes básicos, y las instrucciones de dibujo corresponden a los gráficos vectoriales."
+    },
+    {
+     "q": "Una imagen de 100 × 100 píxeles se guarda en color RGB de 24 bits por píxel, sin compresión. ¿Cuántos bytes ocupa aproximadamente?",
+     "options": [
+      "10 000 bytes, porque son 10 000 píxeles y cada uno ocupa 1 byte.",
+      "240 000 bytes, porque son 10 000 píxeles y cada uno ocupa 24 bytes.",
+      "30 000 bytes, porque son 10 000 píxeles y cada uno ocupa 3 bytes."
+     ],
+     "answer": 2,
+     "explanation": "24 bits equivalen a 3 bytes por píxel, y 100 × 100 = 10 000 píxeles, así que ocupa 30 000 bytes. Asignar 1 byte por píxel o confundir bits con bytes da resultados erróneos."
+    },
+    {
+     "q": "Un estudiante necesita ampliar el logotipo de su proyecto para imprimirlo en una pancarta sin que pierda nitidez. ¿Qué tipo de imagen le conviene usar?",
+     "options": [
+      "Una fotografía en formato JPG muy comprimida, porque la compresión mejora la nitidez al ampliar.",
+      "Una imagen vectorial, porque se describe con formas matemáticas y se escala sin perder calidad.",
+      "Una imagen de mapa de bits de baja resolución, porque ocupa menos espacio al ampliarla."
+     ],
+     "answer": 1,
+     "explanation": "Las imágenes vectoriales se definen mediante ecuaciones y pueden ampliarse sin pixelarse. Un mapa de bits de baja resolución o un JPG comprimido pierde calidad al ampliarse, y la compresión con pérdida no mejora la nitidez."
+    },
+    {
+     "q": "¿Qué diferencia hay entre los formatos de imagen JPG y PNG en cuanto a la compresión?",
+     "options": [
+      "JPG usa compresión sin pérdida, mientras que PNG usa compresión con pérdida.",
+      "JPG usa compresión con pérdida, mientras que PNG usa compresión sin pérdida.",
+      "Ambos formatos guardan la imagen sin ningún tipo de compresión."
+     ],
+     "answer": 1,
+     "explanation": "JPG reduce el tamaño descartando parte de la información, lo que puede afectar la calidad; PNG comprime sin perder información. Además, ambos formatos sí aplican compresión."
+    },
+    {
+     "q": "Un grupo registra cada día la temperatura del patio escolar durante un mes y quiere mostrar cómo cambia a lo largo del tiempo. ¿Qué tipo de gráfico es más adecuado?",
+     "options": [
+      "Un pictograma de una sola imagen, porque resume todos los datos en un único valor.",
+      "Un gráfico circular, porque permite mostrar las partes de un todo en un momento dado.",
+      "Un gráfico de líneas, porque permite observar la evolución de una variable a lo largo del tiempo."
+     ],
+     "answer": 2,
+     "explanation": "El gráfico de líneas es apropiado para mostrar tendencias y cambios en el tiempo. El circular muestra proporciones de un todo, y un pictograma de una sola imagen no permite ver la evolución."
+    },
+    {
+     "q": "Un archivo de texto contiene únicamente la letra \"A\" repetida 10 veces, y cada carácter se codifica con 1 byte. Sin compresión, ¿cuántos bits ocupa el contenido del archivo?",
+     "options": [
+      "80 bits, porque son 10 bytes y cada byte tiene 8 bits.",
+      "18 bits, porque se suman los 10 caracteres y los 8 bits de un byte.",
+      "10 bits, porque cada carácter ocupa un bit."
+     ],
+     "answer": 0,
+     "explanation": "Diez caracteres de 1 byte cada uno ocupan 10 bytes, es decir, 10 × 8 = 80 bits. Considerar que cada carácter ocupa un bit o sumar en lugar de multiplicar es incorrecto."
+    }
+   ]
+  },
+  {
+   "id": "el-concurso-docente-etapas-pruebas-puntajes-y-si-v2",
+   "title": "El concurso docente: etapas, pruebas, puntajes y SIMO (2.ª vuelta)",
+   "track": "Leyes y conocimiento general del concurso",
+   "questions": [
+    {
+     "q": "Un aspirante a docente de aula obtiene 70 en aptitudes y competencias básicas, 80 en la psicotécnica, 60 en la valoración de antecedentes y 50 en la entrevista. Con pesos de 55 %, 5 %, 30 % y 10 %, ¿cuál es su puntaje total ponderado?",
+     "options": [
+      "260, porque se suman los cuatro puntajes sin ponderarlos.",
+      "65,5, porque 70 × 0,55 = 38,5; 80 × 0,05 = 4; 60 × 0,30 = 18 y 50 × 0,10 = 5, y la suma es 65,5.",
+      "65, porque se promedian los cuatro puntajes sin tener en cuenta los pesos."
+     ],
+     "answer": 1,
+     "explanation": "El puntaje ponderado es 38,5 + 4 + 18 + 5 = 65,5. El promedio simple y la suma directa ignoran los pesos de cada prueba."
+    },
+    {
+     "q": "En el concurso docente 2026, ¿en qué momento del proceso se realiza la verificación de requisitos mínimos?",
+     "options": [
+      "Antes de las pruebas escritas, para todos los inscritos en el proceso.",
+      "Después de conformar la lista de elegibles, justo antes del nombramiento.",
+      "Después de publicar los resultados de las pruebas escritas, y solo para quienes superan la prueba eliminatoria."
+     ],
+     "answer": 2,
+     "explanation": "En los Acuerdos de convocatoria 2026, la verificación de requisitos mínimos se hace después de las pruebas escritas y se aplica a quienes aprobaron la prueba de aptitudes y competencias básicas. No se realiza antes de las pruebas ni después de la lista de elegibles."
+    },
+    {
+     "q": "Un aspirante obtiene 62 en la prueba de aptitudes y competencias básicas, pero 40 en la psicotécnica. ¿Qué ocurre con su participación en el concurso?",
+     "options": [
+      "Continúa en el proceso, porque la psicotécnica es clasificatoria y no tiene puntaje mínimo eliminatorio.",
+      "Debe repetir la prueba psicotécnica antes de que se publiquen los resultados.",
+      "Queda excluido, porque todas las pruebas del concurso tienen un puntaje mínimo aprobatorio."
+     ],
+     "answer": 0,
+     "explanation": "Solo la prueba de aptitudes y competencias básicas es eliminatoria; la psicotécnica aporta puntaje para ordenar a los aspirantes, pero un puntaje bajo en ella no excluye. No existe la opción de repetir la prueba."
+    },
+    {
+     "q": "Según los pesos establecidos para el cargo de docente de aula en el concurso 2026, ¿qué prueba tiene mayor peso después de la de aptitudes y competencias básicas?",
+     "options": [
+      "La entrevista, con un peso del 30 %.",
+      "La prueba psicotécnica, con un peso del 30 %.",
+      "La valoración de antecedentes, con un peso del 30 %."
+     ],
+     "answer": 2,
+     "explanation": "Para docente de aula, los pesos son 55 % en aptitudes y competencias básicas, 5 % en psicotécnica, 30 % en valoración de antecedentes y 10 % en entrevista. Por eso los antecedentes tienen el segundo mayor peso."
+    },
+    {
+     "q": "Un aspirante quiere consultar la citación a la aplicación de las pruebas escritas. ¿Dónde debe hacerlo?",
+     "options": [
+      "En la plataforma SIMO, donde se publican las citaciones y demás actuaciones del proceso.",
+      "En un correo enviado por la secretaría de educación de su municipio, que es el único medio válido.",
+      "En la página de la institución educativa donde trabaja actualmente."
+     ],
+     "answer": 0,
+     "explanation": "SIMO es la plataforma de la CNSC para la inscripción, la consulta de citaciones y resultados y la presentación de reclamaciones. La institución donde trabaja y la secretaría de educación no son el canal de citación."
+    },
+    {
+     "q": "En la OPEC de un proceso de selección, ¿qué información encuentra un aspirante sobre cada empleo ofertado?",
+     "options": [
+      "Las preguntas que se aplicarán en la prueba escrita de aptitudes y competencias básicas.",
+      "El puntaje que obtuvo cada aspirante en las pruebas anteriores del concurso.",
+      "El cargo, el área o nivel, la entidad territorial y el número de vacantes, entre otros datos del empleo."
+     ],
+     "answer": 2,
+     "explanation": "La OPEC (Oferta Pública de Empleos de Carrera) lista las vacantes ofertadas con sus características. Las preguntas de la prueba son reservadas y los puntajes se consultan en los resultados, no en la OPEC."
+    },
+    {
+     "q": "¿Qué vigencia tienen las listas de elegibles del concurso docente una vez quedan en firme?",
+     "options": [
+      "Cinco años, contados a partir de la fecha de inscripción.",
+      "Un año, contado a partir de la aplicación de las pruebas escritas.",
+      "Dos años, contados a partir de su firmeza."
+     ],
+     "answer": 2,
+     "explanation": "Las listas de elegibles del concurso docente tienen una vigencia de dos años desde su firmeza. No son de cinco años ni de uno, y el conteo no parte de la inscripción ni de las pruebas."
+    },
+    {
+     "q": "Un profesional con título de ingeniero, distinto al de licenciado, ingresa a la carrera docente por concurso y es nombrado en periodo de prueba. Según el Decreto Ley 1278 de 2002, ¿qué debe acreditar al terminar ese periodo?",
+     "options": [
+      "Que tiene al menos diez años de experiencia laboral en su profesión de origen.",
+      "Que aprobó un curso libre de informática de cualquier duración.",
+      "Que cursa o terminó un posgrado en educación, o que realizó un programa de pedagogía en una institución de educación superior."
+     ],
+     "answer": 2,
+     "explanation": "El artículo 12 del Decreto Ley 1278 de 2002 exige a los profesionales con título distinto al de licenciado en educación acreditar formación pedagógica al término del periodo de prueba. Un curso libre o la experiencia en otra profesión no reemplazan ese requisito."
+    },
+    {
+     "q": "¿Qué etapa sigue a la conformación y firmeza de la lista de elegibles en el concurso docente?",
+     "options": [
+      "La aplicación de la prueba psicotécnica a los elegibles.",
+      "La audiencia pública de escogencia de vacante en establecimiento educativo.",
+      "La verificación de requisitos mínimos de todos los inscritos."
+     ],
+     "answer": 1,
+     "explanation": "Después de la lista de elegibles, los elegibles participan en la audiencia pública para escoger la vacante, y luego viene el nombramiento en periodo de prueba. La verificación de requisitos mínimos y las pruebas ocurren antes de la lista."
+    },
+    {
+     "q": "Un aspirante a docente obtiene 59,5 en la prueba de aptitudes y competencias básicas, cuyo mínimo aprobatorio es 60. ¿Cuál es su situación?",
+     "options": [
+      "No supera la prueba eliminatoria y queda excluido del proceso, aunque haya obtenido buenos puntajes en otras pruebas.",
+      "Continúa en el proceso, porque el puntaje se aproxima a 60 y se redondea hacia arriba.",
+      "Continúa en el proceso, siempre que la suma de todas sus pruebas supere los 60 puntos."
+     ],
+     "answer": 0,
+     "explanation": "Al ser eliminatoria, la prueba de aptitudes y competencias básicas exige alcanzar el mínimo de 60 para continuar; 59,5 no lo alcanza. No se redondea ni se compensa con otras pruebas."
+    },
+    {
+     "q": "¿Qué documento se considera la \"ley del concurso\" y fija las reglas específicas del proceso de selección para cada entidad territorial?",
+     "options": [
+      "El Acuerdo de convocatoria expedido por la CNSC para ese proceso de selección.",
+      "El manual de convivencia de la institución donde se presenta la prueba.",
+      "El Proyecto Educativo Institucional de cada establecimiento educativo."
+     ],
+     "answer": 0,
+     "explanation": "Cada Acuerdo de convocatoria regula el proceso de selección de una entidad territorial y establece sus etapas, pruebas y reglas. El PEI y el manual de convivencia son documentos institucionales ajenos al concurso."
+    },
+    {
+     "q": "¿Para qué sirve principalmente el Anexo técnico de los Procesos de Selección 2026 de docentes y directivos docentes?",
+     "options": [
+      "Para establecer el manual de convivencia de las instituciones educativas oficiales.",
+      "Para detallar de manera común a todos los procesos aspectos como la inscripción, las pruebas, los antecedentes y la entrevista.",
+      "Para definir los planes de estudio de cada área en la educación básica."
+     ],
+     "answer": 1,
+     "explanation": "El Anexo técnico es un documento común que precisa cómo se desarrollan las etapas del concurso. No regula la convivencia escolar ni los planes de estudio."
+    },
+    {
+     "q": "Un aspirante considera que la calificación de su prueba escrita es incorrecta. ¿Qué debe hacer dentro de los términos establecidos?",
+     "options": [
+      "Esperar a la audiencia de escogencia de vacante para manifestar su inconformidad.",
+      "Presentar una reclamación a través de SIMO dentro del plazo fijado tras la publicación de resultados.",
+      "Enviar una carta física a la institución educativa donde presentó la prueba."
+     ],
+     "answer": 1,
+     "explanation": "Las reclamaciones contra los resultados se presentan por SIMO en los plazos que fija la convocatoria. Otros medios o momentos posteriores no corresponden al procedimiento previsto."
+    },
+    {
+     "q": "¿Qué evalúa principalmente la entrevista en el concurso para docentes de aula?",
+     "options": [
+      "Los conocimientos disciplinares del área, mediante preguntas de selección múltiple.",
+      "Las competencias comportamentales del aspirante, de acuerdo con el manual de funciones, requisitos y competencias.",
+      "La experiencia laboral, mediante la revisión de certificados y títulos."
+     ],
+     "answer": 1,
+     "explanation": "La entrevista valora competencias comportamentales. Los conocimientos disciplinares se evalúan en la prueba escrita, y la experiencia se valora en los antecedentes."
+    },
+    {
+     "q": "En la valoración de antecedentes del concurso 2026, ¿qué puntaje se asigna al título exigido como requisito mínimo?",
+     "options": [
+      "5 puntos, dentro de una tabla que suma hasta 100 puntos.",
+      "40 puntos, porque el título mínimo es el factor de mayor peso en los antecedentes.",
+      "0 puntos, porque el requisito mínimo solo sirve para ser admitido y nunca se puntúa."
+     ],
+     "answer": 0,
+     "explanation": "En la tabla de valoración de antecedentes 2026, el título mínimo otorga 5 puntos; los 40 puntos corresponden al máximo de la experiencia. No es cierto que el título mínimo no puntúe."
+    },
+    {
+     "q": "¿Qué significa que un aspirante sea declarado \"no admitido\" en la verificación de requisitos mínimos?",
+     "options": [
+      "Que no acreditó cumplir los requisitos mínimos del empleo y no continúa en el proceso.",
+      "Que debe esperar a la siguiente convocatoria para presentar las pruebas escritas.",
+      "Que obtuvo un puntaje bajo en la prueba psicotécnica y debe repetirla."
+     ],
+     "answer": 0,
+     "explanation": "La verificación de requisitos mínimos determina si el aspirante cumple las condiciones del empleo, como formación y experiencia; si no las cumple, no es admitido. No se relaciona con la psicotécnica ni implica repetir pruebas."
+    },
+    {
+     "q": "Un aspirante es nombrado en periodo de prueba. ¿Cuál es la duración de ese periodo y qué ocurre si lo aprueba?",
+     "options": [
+      "Dura seis meses y, si lo aprueba, queda nombrado en provisionalidad.",
+      "Dura un año escolar y, si lo aprueba con una evaluación satisfactoria, adquiere los derechos de carrera y es inscrito en el escalafón.",
+      "Dura tres años y, si lo aprueba, puede ascender automáticamente al cargo de rector."
+     ],
+     "answer": 1,
+     "explanation": "Según el Decreto Ley 1278 de 2002, el periodo de prueba dura un año escolar, y superarlo satisfactoriamente permite ingresar a la carrera y ser inscrito en el escalafón. No dura seis meses ni tres años, ni conduce a la provisionalidad o al ascenso automático."
+    },
+    {
+     "q": "¿Qué artículo de la Constitución Política establece que los empleos en los órganos y entidades del Estado son de carrera y que el ingreso se hace por concurso público de méritos?",
+     "options": [
+      "El artículo 67.",
+      "El artículo 125.",
+      "El artículo 44."
+     ],
+     "answer": 1,
+     "explanation": "El artículo 125 de la Constitución consagra la carrera administrativa y el ingreso por mérito. El artículo 67 se refiere al derecho a la educación y el 44 a los derechos de los niños."
+    },
+    {
+     "q": "Si dos aspirantes empatan en el puntaje total de la lista de elegibles y persiste el empate tras aplicar otros criterios, ¿qué puntaje se considera primero para desempatar, según el Decreto 1075 de 2015?",
+     "options": [
+      "El de la prueba de aptitudes y competencias básicas.",
+      "El de la entrevista.",
+      "El de la valoración de antecedentes."
+     ],
+     "answer": 0,
+     "explanation": "El Decreto 1075 de 2015 establece que, si persiste el empate, se usa el mayor puntaje en el orden: aptitudes y competencias básicas, psicotécnica, antecedentes y entrevista."
+    },
+    {
+     "q": "Un aspirante se inscribe en un empleo de la OPEC y carga sus documentos en SIMO. ¿Qué debe tener en cuenta respecto a los documentos que acreditan sus estudios y experiencia?",
+     "options": [
+      "Que puede cargarlos en cualquier momento, incluso después de la lista de elegibles, sin consecuencias.",
+      "Que basta con mencionarlos en su hoja de vida, sin necesidad de adjuntar soportes.",
+      "Que debe cargarlos dentro de los plazos de inscripción y que cumplan los requisitos formales, porque serán revisados en la verificación de requisitos mínimos y en la valoración de antecedentes."
+     ],
+     "answer": 2,
+     "explanation": "Los documentos deben aportarse oportunamente y con las formalidades exigidas, pues con ellos se verifica el cumplimiento de requisitos y se valoran los antecedentes. Cargarlos tarde o no adjuntar soportes puede impedir su valoración."
+    }
+   ]
+  }
+ ]
+}

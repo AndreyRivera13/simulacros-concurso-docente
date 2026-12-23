@@ -1,0 +1,241 @@
+## optica-reflexion-refraccion-y-lentes
+Q: Un rayo de luz incide sobre un espejo plano formando un ángulo de 35° con la normal. ¿Cuál es el ángulo de reflexión, medido también desde la normal?
++ 35°, porque el ángulo de incidencia es igual al ángulo de reflexión.
+- 55°, porque el ángulo de reflexión es el complemento del ángulo de incidencia.
+- 70°, porque el ángulo de reflexión es el doble del ángulo de incidencia.
+E: La ley de la reflexión establece que el ángulo de incidencia es igual al de reflexión, ambos medidos desde la normal, así que vale 35°. Los 55° corresponden al ángulo respecto a la superficie, no a la normal, y no hay razón para duplicar el ángulo.
+
+Q: En un experimento, una estudiante mide el ángulo entre el rayo incidente y la superficie de un espejo y obtiene 30°. Luego afirma que el ángulo de reflexión es 30°. ¿Por qué es incorrecta su conclusión?
++ Porque los ángulos de incidencia y reflexión se miden desde la normal, y respecto a ella ese rayo forma 60°.
+- Porque el ángulo de reflexión siempre es la mitad del ángulo de incidencia, medido desde la superficie.
+- Porque en un espejo plano el rayo reflejado sale siempre perpendicular a la superficie.
+E: La convención de la óptica mide los ángulos desde la normal, perpendicular a la superficie; si el rayo forma 30° con la superficie, forma 60° con la normal y se refleja a 60° de la normal. El ángulo de reflexión no es la mitad del de incidencia ni el rayo sale siempre perpendicular.
+
+Q: ¿Qué característica tiene la imagen que forma un espejo plano de un objeto colocado frente a él?
++ Es virtual, derecha, del mismo tamaño que el objeto y parece estar detrás del espejo.
+- Es real, invertida y de menor tamaño que el objeto.
+- Es real, derecha y se proyecta sobre una pantalla colocada frente al espejo.
+E: En un espejo plano los rayos reflejados divergen y sus prolongaciones se cruzan detrás del espejo, por eso la imagen es virtual, derecha y del mismo tamaño. No es real ni invertida, y no puede proyectarse en una pantalla.
+
+Q: Los espejos retrovisores exteriores de muchos vehículos son convexos. ¿Cuál es la ventaja principal de usar este tipo de espejo?
++ Ofrecen un campo de visión más amplio, aunque muestran los objetos más pequeños.
+- Concentran la luz en un punto, lo que permite ver los objetos con mayor aumento.
+- Invierten la imagen de arriba abajo, lo que facilita calcular distancias.
+E: Un espejo convexo es divergente y reduce el tamaño aparente de las imágenes, pero abarca una zona más amplia detrás del vehículo. Concentrar la luz y aumentar la imagen es propio de los espejos cóncavos, y no invierte la imagen de arriba abajo.
+
+Q: ¿Por qué un lápiz parcialmente sumergido en un vaso con agua parece "quebrado" en la superficie del agua?
++ Porque la luz que viene de la parte sumergida cambia de dirección al pasar del agua al aire.
+- Porque el agua absorbe una parte de la luz y oscurece la parte sumergida del lápiz.
+- Porque el vidrio del vaso refleja la imagen del lápiz y la duplica.
+E: Al pasar del agua al aire, la luz cambia de velocidad y se desvía (refracción), por lo que la parte sumergida se ve desplazada respecto a la que está fuera. La absorción y el reflejo en el vidrio no explican ese desplazamiento aparente.
+
+Q: La luz viaja en el vacío a unos 300 000 km/s y en cierto vidrio a 200 000 km/s. ¿Cuál es el índice de refracción de ese vidrio?
++ 1,5, porque el índice es la razón entre la velocidad de la luz en el vacío y en el medio.
+- 0,67, porque el índice es la razón entre la velocidad en el medio y en el vacío.
+- 100 000, porque el índice es la diferencia entre ambas velocidades.
+E: El índice de refracción es n = c/v = 300 000 / 200 000 = 1,5. Invertir la razón daría un valor menor que 1, imposible para un medio material, y el índice no es una diferencia de velocidades.
+
+Q: Un rayo de luz pasa del aire al agua con un ángulo de incidencia distinto de cero. ¿Cómo cambia su dirección?
++ Se acerca a la normal, porque el agua tiene mayor índice de refracción que el aire.
+- Se aleja de la normal, porque el agua tiene menor índice de refracción que el aire.
+- No cambia de dirección, porque el ángulo de incidencia siempre es igual al de refracción.
+E: El agua (n ≈ 1,33) es ópticamente más densa que el aire (n ≈ 1), y al pasar a un medio de mayor índice el rayo se desvía hacia la normal. Alejarse de la normal ocurre al pasar a un medio de menor índice, y el ángulo solo se conserva si el rayo incide perpendicularmente.
+
+Q: ¿En qué se basa el funcionamiento de la fibra óptica, que transmite información mediante luz?
++ En la reflexión total interna, que mantiene la luz dentro de la fibra cuando incide con un ángulo mayor que el crítico.
+- En la dispersión de la luz blanca en sus colores, que separa las señales dentro de la fibra.
+- En la absorción de la luz por el material de la fibra, que la convierte en energía eléctrica.
+E: Dentro de la fibra, la luz incide en la frontera con un ángulo mayor que el crítico y se refleja totalmente, avanzando por reflexiones sucesivas sin escapar. La dispersión separaría colores y la absorción haría perder la señal, así que no explican la transmisión.
+
+Q: En clase se hace pasar luz blanca por un prisma de vidrio y aparece una banda de colores sobre una pantalla. ¿Cómo se explica este fenómeno?
++ Cada color se refracta con un ángulo ligeramente distinto porque el índice del vidrio depende de la longitud de onda.
+- Cada color se refleja con un ángulo distinto en la cara de entrada del prisma.
+- El prisma añade pigmentos a la luz blanca y la tiñe de varios colores.
+E: La dispersión ocurre porque la velocidad de la luz en el vidrio, y por tanto su índice de refracción, varía con la longitud de onda, de modo que cada color se desvía de forma diferente. El prisma no refleja la luz para separarla ni le añade pigmentos.
+
+Q: ¿Qué le ocurre a un haz de rayos paralelos al atravesar una lente convergente (biconvexa)?
++ Los rayos se juntan en un punto llamado foco, situado al otro lado de la lente.
+- Los rayos se separan como si vinieran de un punto situado antes de la lente.
+- Los rayos siguen paralelos, porque la lente solo cambia la intensidad de la luz.
+E: Una lente convergente es más gruesa en el centro y desvía los rayos paralelos hacia un foco. Separar los rayos es propio de las lentes divergentes, y la lente modifica la dirección de los rayos, no solo la intensidad.
+
+Q: Una persona ve borrosos los objetos lejanos y con nitidez los cercanos. ¿Qué defecto visual presenta y con qué tipo de lente se corrige?
++ Miopía, que se corrige con lentes divergentes.
+- Hipermetropía, que se corrige con lentes divergentes.
+- Miopía, que se corrige con lentes convergentes.
+E: En la miopía la imagen de los objetos lejanos se forma delante de la retina, y una lente divergente separa un poco los rayos para que la imagen llegue a la retina. La hipermetropía afecta la visión cercana y se corrige con lentes convergentes.
+
+Q: Una persona mayor tiene dificultad para leer de cerca, pero ve bien a lo lejos. ¿Qué defecto presenta y qué lente lo corrige?
++ Hipermetropía, que se corrige con lentes convergentes.
+- Miopía, que se corrige con lentes convergentes.
+- Hipermetropía, que se corrige con lentes divergentes.
+E: La dificultad para enfocar objetos cercanos corresponde a la hipermetropía (en personas mayores, presbicia), y se corrige con lentes convergentes que ayudan a reunir los rayos sobre la retina. La miopía afecta la visión lejana y las lentes divergentes no corrigen la hipermetropía.
+
+Q: ¿Cómo es la imagen que el cristalino forma sobre la retina del ojo humano?
++ Real e invertida; el cerebro la interpreta y la percibimos derecha.
+- Virtual y derecha, porque el cristalino funciona como un espejo plano.
+- Real y derecha, porque el cristalino no invierte la imagen.
+E: El cristalino es una lente convergente que forma sobre la retina una imagen real e invertida, y el cerebro la procesa para percibirla derecha. No es virtual como en un espejo plano, y sí se invierte.
+
+Q: Un objeto se coloca a una distancia mayor que el doble de la distancia focal de una lente convergente. ¿Cómo es la imagen que se forma?
++ Real, invertida y de menor tamaño que el objeto.
+- Virtual, derecha y de mayor tamaño que el objeto.
+- Real, derecha y del mismo tamaño que el objeto.
+E: Cuando el objeto está más allá del doble de la distancia focal, los rayos se cruzan al otro lado y forman una imagen real, invertida y reducida. La imagen virtual y aumentada se obtiene cuando el objeto está entre la lente y el foco, como en una lupa.
+
+Q: Una estudiante usa una lupa para observar los detalles de una hoja y la sostiene cerca de ella. ¿Por qué ve la imagen aumentada?
++ Porque la hoja está entre la lupa y su foco, y la lente forma una imagen virtual, derecha y aumentada.
+- Porque la hoja está más allá del doble de la distancia focal, y la lente forma una imagen real aumentada.
+- Porque la lupa es una lente divergente que amplía la luz reflejada por la hoja.
+E: Una lupa es una lente convergente usada con el objeto dentro de la distancia focal, lo que produce una imagen virtual, derecha y mayor. Más allá del doble de la distancia focal la imagen sería real y reducida, y una lente divergente no aumenta.
+
+Q: La fórmula de una lente delgada es 1/f = 1/do + 1/di. Si un objeto está a 30 cm de una lente convergente de distancia focal 10 cm, ¿a qué distancia de la lente se forma la imagen?
++ A 15 cm, porque 1/di = 1/10 − 1/30 = 1/15.
+- A 20 cm, porque 1/di = 1/10 − 1/20 = 1/20.
+- A 40 cm, porque la distancia de la imagen es la suma de la distancia del objeto y la focal.
+E: Despejando, 1/di = 1/f − 1/do = 1/10 − 1/30 = 3/30 − 1/30 = 2/30, así que di = 15 cm. Usar 20 cm en el cálculo es un error aritmético, y la distancia de la imagen no es la suma de las otras dos.
+
+Q: ¿Cuál es la potencia, en dioptrías, de una lente convergente cuya distancia focal es de 0,5 m?
++ +2 dioptrías, porque la potencia es el inverso de la distancia focal en metros.
+- +0,5 dioptrías, porque la potencia es igual a la distancia focal en metros.
+- −2 dioptrías, porque las lentes convergentes tienen potencia negativa.
+E: La potencia es P = 1/f = 1/0,5 m = 2 dioptrías, y es positiva para lentes convergentes. No coincide con la distancia focal, y el signo negativo corresponde a las lentes divergentes.
+
+Q: En una práctica, los estudiantes dirigen un rayo láser hacia un espejo y varían el ángulo de incidencia. Registran que cuando el ángulo de incidencia es 20°, el reflejado es 20°, y cuando es 50°, el reflejado es 50°. ¿Qué conclusión apoyan estos datos?
++ Que el ángulo de reflexión es igual al de incidencia para cualquier ángulo.
+- Que el ángulo de reflexión es siempre de 20°, sin importar el ángulo de incidencia.
+- Que el ángulo de reflexión disminuye cuando aumenta el ángulo de incidencia.
+E: Los dos registros muestran que ambos ángulos coinciden, lo que apoya la ley de la reflexión. Los datos no indican un ángulo fijo de 20° ni una relación inversa entre los ángulos.
+
+Q: Al pasar de un medio a otro, ¿qué le sucede a la frecuencia de la luz, y cómo afecta esto a su color?
++ La frecuencia no cambia, por lo que el color de la luz se mantiene; lo que cambia es su velocidad y su longitud de onda.
+- La frecuencia aumenta, por lo que la luz cambia de color al entrar en el nuevo medio.
+- La frecuencia disminuye hasta cero, por lo que la luz deja de ser visible.
+E: La frecuencia de la luz la determina la fuente y no cambia al pasar de un medio a otro; al cambiar la velocidad se modifica la longitud de onda, pero el color, asociado a la frecuencia, se conserva. La luz no cambia de color ni deja de ser visible por refractarse.
+
+Q: Un docente pide a sus estudiantes explicar por qué la Luna se ve, pero no emite luz propia. ¿Cuál es la explicación correcta?
++ La Luna refleja la luz que recibe del Sol, y esa luz reflejada llega a nuestros ojos.
+- La Luna produce su propia luz, pero solo durante la noche, cuando no hay luz solar.
+- La Luna refracta la luz de las estrellas y la concentra hacia la Tierra.
+E: La Luna es un cuerpo que no emite luz visible propia; la vemos porque refleja la luz solar. No genera luz por la noche, y su brillo no se debe a refractar la luz de las estrellas.
+
+## teorias-del-aprendizaje-y-ensenanza-v2
+Q: ¿Qué expresa el principio pedagógico de la educabilidad?
++ La capacidad del ser humano de aprender, formarse y perfeccionarse a lo largo de la vida.
+- La posibilidad de que un saber sea enseñado y adaptado a quienes aprenden.
+- La obligación del Estado de financiar la educación pública en todos los niveles.
+E: La educabilidad se refiere a la capacidad de la persona para aprender y formarse, mientras que la enseñabilidad se refiere a la posibilidad de enseñar un saber. La financiación de la educación es un asunto de política pública, no un principio sobre la capacidad de aprender.
+
+Q: Una docente de Ciencias Naturales transforma los contenidos de genética para que sean comprensibles y pertinentes para estudiantes de 8.º, usando ejemplos de su contexto. ¿Qué principio pedagógico se evidencia principalmente?
++ La enseñabilidad, porque adapta y hace enseñable el saber según las características de los estudiantes.
+- La educabilidad, porque se refiere a la capacidad de los estudiantes de memorizar definiciones.
+- La evaluación sumativa, porque verifica al final del periodo cuánto aprendieron los estudiantes.
+E: La enseñabilidad alude a que un saber puede organizarse y presentarse de manera que pueda ser enseñado y aprendido. La educabilidad se refiere a la capacidad de aprender de la persona, y la evaluación sumativa es un tipo de evaluación, no un principio de adaptación del saber.
+
+Q: Una institución planea actividades académicas, deportivas, artísticas y de formación en valores para desarrollar todas las dimensiones de sus estudiantes. ¿Qué principio orienta esta decisión?
++ La formación integral, que busca el desarrollo armónico de las dimensiones del ser humano.
+- La enseñanza transmisiva, que centra el proceso en la exposición del docente.
+- La especialización temprana, que concentra al estudiante en una sola área del conocimiento.
+E: La formación integral promueve el desarrollo de todas las dimensiones de la persona, como la intelectual, física, ética, social y estética. La enseñanza transmisiva y la especialización temprana no buscan ese desarrollo completo.
+
+Q: En una clase, los estudiantes diseñan y realizan un experimento sobre la germinación de semillas, registran datos y discuten sus resultados, en lugar de solo escuchar la explicación. ¿Qué tipo de aprendizaje se promueve?
++ Un aprendizaje activo, en el que el estudiante participa, indaga y construye conocimiento.
+- Un aprendizaje pasivo, en el que el estudiante recibe información sin intervenir.
+- Un aprendizaje memorístico, en el que el estudiante repite definiciones sin comprenderlas.
+E: Cuando el estudiante experimenta, registra y discute, asume un papel protagónico y construye conocimiento, lo que caracteriza el aprendizaje activo. Escuchar sin intervenir o repetir definiciones corresponde a formas pasivas o memorísticas.
+
+Q: ¿Qué caracteriza a un aprendizaje contextualizado?
++ Relacionar los contenidos con situaciones, problemas y realidades cercanas a la vida de los estudiantes.
+- Presentar los contenidos de forma abstracta, sin ejemplos, para que el estudiante los generalice solo.
+- Repetir los mismos ejercicios del libro de texto sin relación con el entorno del estudiante.
+E: Contextualizar significa vincular lo que se aprende con el entorno y las experiencias de los estudiantes, lo que da sentido al aprendizaje. Presentar contenidos sin ejemplos o repetir ejercicios desconectados no favorece esa relación.
+
+Q: En una secuencia didáctica se propone iniciar con una situación que despierte el interés, luego explorar lo que los estudiantes saben, seguir con la construcción de nuevos conocimientos y terminar con su aplicación y valoración. ¿Qué describe esta propuesta?
++ Las fases del proceso de aprendizaje, organizadas desde la motivación y la exploración de saberes previos hasta la aplicación.
+- Las etapas del concurso docente, que van desde la inscripción hasta el nombramiento.
+- Los niveles de la educación formal establecidos en la Ley 115 de 1994.
+E: El proceso de aprendizaje suele organizarse en momentos como motivación, exploración de saberes previos, construcción, aplicación y valoración. Las etapas del concurso y los niveles educativos son asuntos distintos y no describen el desarrollo de una clase.
+
+Q: Antes de iniciar el tema de ecosistemas, una docente pregunta a sus estudiantes qué saben sobre las relaciones entre los seres vivos y su entorno, y registra sus respuestas. ¿Qué fase del proceso de aprendizaje está desarrollando?
++ La exploración de saberes previos, que permite conocer desde dónde parten los estudiantes.
+- La evaluación final, que certifica la promoción de los estudiantes al grado siguiente.
+- La profundización, que consiste en ampliar contenidos ya dominados por completo.
+E: Indagar lo que los estudiantes saben al inicio permite diagnosticar sus ideas previas y planear la enseñanza a partir de ellas. No se trata de una evaluación final de promoción ni de profundizar contenidos ya dominados.
+
+Q: Según Piaget, ¿cómo se denomina el proceso por el cual una persona modifica sus esquemas mentales para incorporar una experiencia que no encaja en ellos?
++ Acomodación, porque los esquemas se ajustan ante la nueva información.
+- Asimilación, porque la nueva información se incorpora a esquemas que ya existen sin modificarlos.
+- Refuerzo, porque una conducta aumenta cuando es seguida de una consecuencia agradable.
+E: La acomodación implica cambiar los esquemas para dar cabida a lo nuevo, mientras que la asimilación incorpora la información a esquemas existentes. El refuerzo es un concepto del conductismo, no de la teoría piagetiana.
+
+Q: Un niño de 9 años resuelve problemas de clasificación y seriación con objetos concretos, pero tiene dificultades con razonamientos puramente abstractos e hipotéticos. ¿En qué estadio del desarrollo cognitivo, según Piaget, se encuentra?
++ En el de operaciones concretas, en el que el razonamiento lógico se apoya en objetos y situaciones concretas.
+- En el de operaciones formales, en el que ya se razona sobre hipótesis y abstracciones.
+- En el preoperacional, en el que predomina el pensamiento egocéntrico y simbólico.
+E: Entre aproximadamente los 7 y los 11 años, en las operaciones concretas, el niño razona lógicamente sobre lo concreto. El pensamiento hipotético-deductivo aparece en las operaciones formales, y el estadio preoperacional corresponde a edades menores, de unos 2 a 7 años.
+
+Q: Una estudiante resuelve sola ejercicios de suma, pero solo logra resolver problemas con dos incógnitas cuando su docente le hace preguntas guía. ¿Qué concepto de Vygotsky describe esta situación?
++ La zona de desarrollo próximo, que es la distancia entre lo que el estudiante hace solo y lo que logra con ayuda.
+- El estadio de operaciones formales, que corresponde al pensamiento abstracto sin necesidad de ayuda.
+- El aprendizaje memorístico, que consiste en repetir procedimientos sin comprenderlos.
+E: La zona de desarrollo próximo es el espacio entre el nivel de desarrollo real, lo que se hace solo, y el potencial, lo que se alcanza con apoyo de otros. Los estadios de Piaget describen formas de razonamiento según la edad, y la estudiante comprende el procedimiento con ayuda, por lo que no se trata de memorización.
+
+Q: Un docente acompaña a sus estudiantes con apoyos que retira poco a poco a medida que ganan autonomía. ¿Cómo se denomina esta ayuda temporal y gradual?
++ Andamiaje, porque brinda apoyos ajustados que se retiran cuando el estudiante puede avanzar solo.
+- Refuerzo negativo, porque elimina un estímulo desagradable para aumentar una conducta.
+- Evaluación sumativa, porque asigna una calificación al final del proceso.
+E: El andamiaje, asociado a Bruner, Wood y Ross, consiste en ayudas temporales que se ajustan y se retiran gradualmente. El refuerzo negativo pertenece al conductismo y la evaluación sumativa califica resultados, por lo que no describen esta ayuda.
+
+Q: ¿Qué caracteriza al aprendizaje significativo propuesto por Ausubel?
++ Relacionar la nueva información de manera sustantiva y no arbitraria con lo que el estudiante ya sabe.
+- Repetir la información varias veces hasta recordarla, aunque no se comprenda.
+- Descubrir por ensayo y error las respuestas, sin apoyo de conocimientos anteriores.
+E: Para Ausubel, aprender significativamente es conectar lo nuevo con los conocimientos previos (conceptos inclusores). La repetición sin comprensión corresponde al aprendizaje memorístico, y el descubrimiento por ensayo y error no define esta propuesta.
+
+Q: Antes de explicar la fotosíntesis, un docente presenta un esquema general que relaciona la energía, las plantas y los seres vivos, para servir de puente con lo que se estudiará. ¿Qué estrategia de Ausubel está usando?
++ Un organizador previo, que ofrece un marco general para relacionar lo nuevo con lo que se sabe.
+- Un refuerzo positivo, que premia a los estudiantes por prestar atención.
+- Una prueba diagnóstica calificada, que determina la nota del periodo.
+E: Los organizadores previos son materiales introductorios de mayor generalidad que facilitan el anclaje de los nuevos contenidos en la estructura cognitiva. No son premios ni pruebas calificadas.
+
+Q: ¿En qué consiste el currículo en espiral propuesto por Bruner?
++ En retomar los mismos temas a lo largo de la escolaridad con niveles crecientes de complejidad.
+- En enseñar cada tema una sola vez y no volver a abordarlo en grados posteriores.
+- En organizar los contenidos según el orden alfabético de los conceptos.
+E: Bruner plantea que cualquier tema puede enseñarse de forma intelectualmente honesta a cualquier edad si se presenta adecuadamente, y que conviene volver sobre él con mayor profundidad. No propone abordar cada tema una sola vez ni ordenarlo alfabéticamente.
+
+Q: ¿Cuáles son, según Bruner, los tres modos de representación del conocimiento?
++ Enactivo, icónico y simbólico.
+- Sensoriomotor, preoperacional y concreto.
+- Auditivo, visual y kinestésico.
+E: Bruner distingue la representación enactiva (acción), la icónica (imágenes) y la simbólica (lenguaje y símbolos). Los estadios mencionados corresponden a Piaget, y la clasificación en estilos auditivo, visual y kinestésico es otra propuesta.
+
+Q: ¿Qué papel se asigna al estudiante en una perspectiva constructivista del aprendizaje?
++ Un papel activo, porque construye su conocimiento a partir de sus experiencias, ideas previas e interacciones.
+- Un papel pasivo, porque recibe y almacena la información que transmite el docente.
+- Un papel de simple imitador, porque repite exactamente lo que hace el docente.
+E: El constructivismo entiende el aprendizaje como una construcción activa del sujeto, no como una copia de la información. Recibir pasivamente o solo imitar corresponde a enfoques transmisivos.
+
+Q: Una docente diseña una actividad en la que los estudiantes usan una plataforma en línea, consultan recursos desde distintos dispositivos y continúan el trabajo fuera del aula y del horario escolar. ¿Qué tipo de entorno de aprendizaje está promoviendo?
++ Un entorno conectado y ubicuo, que permite aprender en distintos lugares y momentos mediante tecnologías digitales.
+- Un entorno cerrado, que limita el aprendizaje al aula y al horario de clase.
+- Un entorno transmisivo, en el que la plataforma solo reemplaza el tablero para exponer contenidos.
+E: Los entornos conectados y ubicuos amplían el aprendizaje más allá del espacio y el tiempo de la clase gracias a la conectividad y los dispositivos. Limitarlo al aula o usar la tecnología solo para exponer no corresponde a esta idea.
+
+Q: Un estudiante afirma que "las plantas se alimentan del suelo". La docente le pide que observe plantas cultivadas en agua y compare sus ideas con lo observado, para revisar su explicación. ¿Qué propósito didáctico tiene esta estrategia?
++ Promover el cambio conceptual, haciendo explícitas las ideas previas y confrontándolas con evidencias.
+- Reforzar la idea previa del estudiante mediante la repetición de la explicación del docente.
+- Evaluar únicamente la memoria del estudiante sobre las partes de la planta.
+E: En la didáctica de las ciencias, las ideas previas se hacen explícitas y se contrastan con evidencias para favorecer su transformación. Reforzar la idea o evaluar solo la memoria no busca modificar la concepción del estudiante.
+
+Q: Una docente quiere evaluar si sus estudiantes comprendieron el tema y usar los resultados para ajustar su enseñanza durante el proceso. ¿Qué tipo de evaluación es más coherente con este propósito?
++ La evaluación formativa, que recoge evidencias durante el proceso para retroalimentar y mejorar el aprendizaje.
+- La evaluación sumativa, que solo certifica al final del periodo si el estudiante aprueba o no.
+- La evaluación punitiva, que usa la calificación como sanción por los errores cometidos.
+E: La evaluación formativa acompaña el proceso, permite identificar dificultades y orientar ajustes en la enseñanza. La sumativa se centra en certificar resultados al final, y usar la calificación como castigo no favorece el aprendizaje.
+
+Q: En la competencia pedagógica de enseñar, ¿qué se espera principalmente de un docente?
++ Planear y desarrollar experiencias de aprendizaje pertinentes, que consideren a los estudiantes, el contexto y los referentes de calidad.
+- Limitarse a dictar los contenidos del texto guía sin adaptarlos a los estudiantes.
+- Delegar la planeación de las clases en los estudiantes para que ellos decidan los contenidos.
+E: Enseñar implica planear, organizar y desarrollar situaciones de aprendizaje pertinentes, teniendo en cuenta a los estudiantes, el contexto y los referentes curriculares. Dictar sin adaptar o delegar la planeación no corresponde a esta competencia.

@@ -1,0 +1,241 @@
+## representacion-de-la-informacion-datos-sistema-b-v2
+Q: ¿Cuál es la unidad mínima de información que puede manejar un computador y qué valores puede tomar?
++ El bit, que puede tomar uno de dos valores: 0 o 1.
+- El byte, que puede tomar uno de diez valores, del 0 al 9.
+- El píxel, que puede tomar cualquier valor entre 0 y 255.
+E: El bit es la unidad mínima y representa dos estados, 0 o 1. El byte agrupa 8 bits, y el píxel es el elemento mínimo de una imagen digital, no la unidad mínima de información.
+
+Q: ¿Cuántos bits hay en 3 bytes?
++ 24 bits, porque cada byte tiene 8 bits.
+- 11 bits, porque se suman los 3 bytes a los 8 bits de un byte.
+- 3 bits, porque cada byte equivale a un bit.
+E: Como 1 byte = 8 bits, 3 bytes equivalen a 3 × 8 = 24 bits. Sumar 3 y 8 o igualar byte y bit son errores de concepto.
+
+Q: ¿Cuál es el valor decimal del número binario 1011?
++ 11, porque 1011 = 8 + 0 + 2 + 1.
+- 1011, porque el número se lee igual en cualquier sistema.
+- 4, porque solo se cuentan los dígitos que valen 1.
+E: Cada posición del binario vale, de derecha a izquierda, 1, 2, 4 y 8; sumando las posiciones con 1 se obtiene 8 + 2 + 1 = 11. Leer el número como si fuera decimal o contar solo los unos no da su valor.
+
+Q: ¿Cuál es la representación en binario del número decimal 13?
++ 1101, porque 13 = 8 + 4 + 0 + 1.
+- 1011, porque 13 = 8 + 0 + 2 + 1.
+- 1110, porque 13 = 8 + 4 + 2 + 0.
+E: 13 se descompone en 8 + 4 + 1, lo que da 1101. El 1011 equivale a 11 y el 1110 equivale a 14.
+
+Q: Un docente muestra a sus estudiantes la tarjeta con el número binario 10 y pregunta cuánto vale en decimal. ¿Cuál es la respuesta correcta?
++ 2, porque en binario el 1 de la segunda posición vale 2 y el 0 de la primera vale 0.
+- 10, porque el número se escribe igual en binario y en decimal.
+- 1, porque solo se toma el primer dígito del número.
+E: En binario, 10 significa una vez 2 más cero veces 1, es decir, 2. Confundirlo con el diez decimal es un error frecuente, y no se toma solo el primer dígito.
+
+Q: ¿Cuántos valores distintos se pueden representar con 4 bits?
++ 16 valores, porque con n bits se representan 2ⁿ combinaciones.
+- 8 valores, porque se multiplican los 4 bits por 2.
+- 4 valores, porque cada bit representa un valor distinto.
+E: Con 4 bits hay 2⁴ = 16 combinaciones, desde 0000 hasta 1111. Multiplicar por 2 da 8 y confundir el número de bits con el de valores da 4.
+
+Q: Se quiere asignar un código binario distinto a cada uno de los 30 estudiantes de un grupo. ¿Cuál es el número mínimo de bits necesario?
++ 5 bits, porque 2⁴ = 16 no alcanza y 2⁵ = 32 sí permite 30 códigos distintos.
+- 4 bits, porque 2⁴ = 16 es suficiente para 30 estudiantes.
+- 30 bits, porque se necesita un bit por cada estudiante.
+E: Con 4 bits solo hay 16 códigos, insuficientes para 30 estudiantes; con 5 bits hay 32, así que bastan 5. No se requiere un bit por estudiante.
+
+Q: ¿Cuál es el mayor número decimal que se puede representar con 8 bits?
++ 255, porque con 8 bits hay 256 valores, del 0 al 255.
+- 256, porque con 8 bits se pueden representar 256 valores contando desde el 1.
+- 128, porque es la mitad de los 256 valores posibles.
+E: Los 8 bits permiten 256 combinaciones, que van del 0 al 255, por lo que el mayor valor es 255. El 256 no cabe porque el conteo empieza en 0, y 128 es el valor de la posición más alta.
+
+Q: ¿Por qué se usa el sistema hexadecimal en informática?
++ Porque abrevia la escritura de números binarios, ya que cada dígito hexadecimal equivale a 4 bits.
+- Porque los computadores procesan internamente los datos en base 16 y no en binario.
+- Porque permite representar más valores que el sistema binario con la misma cantidad de bits.
+E: El hexadecimal es una forma compacta de escribir binario: un dígito hexadecimal representa exactamente 4 bits. Internamente el computador trabaja en binario, y la cantidad de valores depende del número de bits, no de la base en que se escriban.
+
+Q: ¿Cuál es el valor decimal del número hexadecimal 2F?
++ 47, porque 2 × 16 + 15 = 47.
+- 35, porque 2 × 16 + 3 = 35.
+- 215, porque los dígitos se leen como si fueran decimales.
+E: En hexadecimal, F equivale a 15, así que 2F = 2 × 16 + 15 = 47. Tomar F como 3 o leer los dígitos como decimales es incorrecto.
+
+Q: ¿Qué ventaja tiene Unicode (por ejemplo, UTF-8) frente al código ASCII básico?
++ Permite representar caracteres de muchos idiomas, como las letras con tilde, la ñ y los emojis.
+- Permite representar únicamente las letras del alfabeto inglés en mayúsculas.
+- Reduce todos los caracteres a un solo bit para ahorrar espacio.
+E: ASCII básico usa 7 bits y 128 caracteres, mientras que Unicode abarca los caracteres de prácticamente todos los sistemas de escritura. Unicode no se limita al inglés ni reduce cada carácter a un bit.
+
+Q: ¿Cuál es la diferencia entre un dato y la información?
++ El dato es un valor sin interpretar, y la información es el dato procesado con contexto y significado.
+- El dato es siempre un número, y la información es siempre un texto.
+- El dato y la información son sinónimos, porque ambos se almacenan en el computador.
+E: Un valor como 37,5 es un dato; al decir "temperatura del paciente: 37,5 °C" se convierte en información. La diferencia no depende de si es número o texto, y no son sinónimos.
+
+Q: En una actividad sin computadores, el docente entrega a cada estudiante tarjetas con valores como 1, 2, 4, 8 y 16, y les pide mostrar números encendiendo o apagando tarjetas. ¿Qué concepto se trabaja principalmente?
++ La representación de números en el sistema binario, usando los valores de cada posición.
+- La clasificación de datos en tablas según su frecuencia.
+- El diseño de algoritmos con estructuras condicionales.
+E: Las tarjetas con potencias de 2 representan las posiciones del sistema binario, y combinarlas permite formar números decimales. No se trata de tablas de frecuencia ni de condicionales.
+
+Q: Una imagen digital se compone de pequeños puntos, cada uno con un color. ¿Cómo se llaman esos puntos?
++ Píxeles, que son los elementos mínimos que forman una imagen de mapa de bits.
+- Bytes, que son las unidades que agrupan 8 bits de información.
+- Vectores, que son instrucciones matemáticas para dibujar formas.
+E: Un píxel es el punto mínimo de una imagen de mapa de bits. El byte es una unidad de almacenamiento, y los vectores describen formas mediante fórmulas en las imágenes vectoriales.
+
+Q: ¿Qué indica el modelo de color RGB utilizado en las pantallas?
++ Que cada color se forma combinando distintas intensidades de rojo, verde y azul.
+- Que cada color se forma combinando distintas intensidades de rojo, gris y blanco.
+- Que cada imagen se guarda como una lista de instrucciones para dibujar líneas.
+E: RGB corresponde a red, green y blue, y las combinaciones de sus intensidades producen los colores en pantalla. No incluye gris ni blanco como componentes básicos, y las instrucciones de dibujo corresponden a los gráficos vectoriales.
+
+Q: Una imagen de 100 × 100 píxeles se guarda en color RGB de 24 bits por píxel, sin compresión. ¿Cuántos bytes ocupa aproximadamente?
++ 30 000 bytes, porque son 10 000 píxeles y cada uno ocupa 3 bytes.
+- 10 000 bytes, porque son 10 000 píxeles y cada uno ocupa 1 byte.
+- 240 000 bytes, porque son 10 000 píxeles y cada uno ocupa 24 bytes.
+E: 24 bits equivalen a 3 bytes por píxel, y 100 × 100 = 10 000 píxeles, así que ocupa 30 000 bytes. Asignar 1 byte por píxel o confundir bits con bytes da resultados erróneos.
+
+Q: Un estudiante necesita ampliar el logotipo de su proyecto para imprimirlo en una pancarta sin que pierda nitidez. ¿Qué tipo de imagen le conviene usar?
++ Una imagen vectorial, porque se describe con formas matemáticas y se escala sin perder calidad.
+- Una imagen de mapa de bits de baja resolución, porque ocupa menos espacio al ampliarla.
+- Una fotografía en formato JPG muy comprimida, porque la compresión mejora la nitidez al ampliar.
+E: Las imágenes vectoriales se definen mediante ecuaciones y pueden ampliarse sin pixelarse. Un mapa de bits de baja resolución o un JPG comprimido pierde calidad al ampliarse, y la compresión con pérdida no mejora la nitidez.
+
+Q: ¿Qué diferencia hay entre los formatos de imagen JPG y PNG en cuanto a la compresión?
++ JPG usa compresión con pérdida, mientras que PNG usa compresión sin pérdida.
+- JPG usa compresión sin pérdida, mientras que PNG usa compresión con pérdida.
+- Ambos formatos guardan la imagen sin ningún tipo de compresión.
+E: JPG reduce el tamaño descartando parte de la información, lo que puede afectar la calidad; PNG comprime sin perder información. Además, ambos formatos sí aplican compresión.
+
+Q: Un grupo registra cada día la temperatura del patio escolar durante un mes y quiere mostrar cómo cambia a lo largo del tiempo. ¿Qué tipo de gráfico es más adecuado?
++ Un gráfico de líneas, porque permite observar la evolución de una variable a lo largo del tiempo.
+- Un gráfico circular, porque permite mostrar las partes de un todo en un momento dado.
+- Un pictograma de una sola imagen, porque resume todos los datos en un único valor.
+E: El gráfico de líneas es apropiado para mostrar tendencias y cambios en el tiempo. El circular muestra proporciones de un todo, y un pictograma de una sola imagen no permite ver la evolución.
+
+Q: Un archivo de texto contiene únicamente la letra "A" repetida 10 veces, y cada carácter se codifica con 1 byte. Sin compresión, ¿cuántos bits ocupa el contenido del archivo?
++ 80 bits, porque son 10 bytes y cada byte tiene 8 bits.
+- 10 bits, porque cada carácter ocupa un bit.
+- 18 bits, porque se suman los 10 caracteres y los 8 bits de un byte.
+E: Diez caracteres de 1 byte cada uno ocupan 10 bytes, es decir, 10 × 8 = 80 bits. Considerar que cada carácter ocupa un bit o sumar en lugar de multiplicar es incorrecto.
+
+## el-concurso-docente-etapas-pruebas-puntajes-y-si-v2
+Q: Un aspirante a docente de aula obtiene 70 en aptitudes y competencias básicas, 80 en la psicotécnica, 60 en la valoración de antecedentes y 50 en la entrevista. Con pesos de 55 %, 5 %, 30 % y 10 %, ¿cuál es su puntaje total ponderado?
++ 65,5, porque 70 × 0,55 = 38,5; 80 × 0,05 = 4; 60 × 0,30 = 18 y 50 × 0,10 = 5, y la suma es 65,5.
+- 65, porque se promedian los cuatro puntajes sin tener en cuenta los pesos.
+- 260, porque se suman los cuatro puntajes sin ponderarlos.
+E: El puntaje ponderado es 38,5 + 4 + 18 + 5 = 65,5. El promedio simple y la suma directa ignoran los pesos de cada prueba.
+
+Q: En el concurso docente 2026, ¿en qué momento del proceso se realiza la verificación de requisitos mínimos?
++ Después de publicar los resultados de las pruebas escritas, y solo para quienes superan la prueba eliminatoria.
+- Antes de las pruebas escritas, para todos los inscritos en el proceso.
+- Después de conformar la lista de elegibles, justo antes del nombramiento.
+E: En los Acuerdos de convocatoria 2026, la verificación de requisitos mínimos se hace después de las pruebas escritas y se aplica a quienes aprobaron la prueba de aptitudes y competencias básicas. No se realiza antes de las pruebas ni después de la lista de elegibles.
+
+Q: Un aspirante obtiene 62 en la prueba de aptitudes y competencias básicas, pero 40 en la psicotécnica. ¿Qué ocurre con su participación en el concurso?
++ Continúa en el proceso, porque la psicotécnica es clasificatoria y no tiene puntaje mínimo eliminatorio.
+- Queda excluido, porque todas las pruebas del concurso tienen un puntaje mínimo aprobatorio.
+- Debe repetir la prueba psicotécnica antes de que se publiquen los resultados.
+E: Solo la prueba de aptitudes y competencias básicas es eliminatoria; la psicotécnica aporta puntaje para ordenar a los aspirantes, pero un puntaje bajo en ella no excluye. No existe la opción de repetir la prueba.
+
+Q: Según los pesos establecidos para el cargo de docente de aula en el concurso 2026, ¿qué prueba tiene mayor peso después de la de aptitudes y competencias básicas?
++ La valoración de antecedentes, con un peso del 30 %.
+- La entrevista, con un peso del 30 %.
+- La prueba psicotécnica, con un peso del 30 %.
+E: Para docente de aula, los pesos son 55 % en aptitudes y competencias básicas, 5 % en psicotécnica, 30 % en valoración de antecedentes y 10 % en entrevista. Por eso los antecedentes tienen el segundo mayor peso.
+
+Q: Un aspirante quiere consultar la citación a la aplicación de las pruebas escritas. ¿Dónde debe hacerlo?
++ En la plataforma SIMO, donde se publican las citaciones y demás actuaciones del proceso.
+- En la página de la institución educativa donde trabaja actualmente.
+- En un correo enviado por la secretaría de educación de su municipio, que es el único medio válido.
+E: SIMO es la plataforma de la CNSC para la inscripción, la consulta de citaciones y resultados y la presentación de reclamaciones. La institución donde trabaja y la secretaría de educación no son el canal de citación.
+
+Q: En la OPEC de un proceso de selección, ¿qué información encuentra un aspirante sobre cada empleo ofertado?
++ El cargo, el área o nivel, la entidad territorial y el número de vacantes, entre otros datos del empleo.
+- Las preguntas que se aplicarán en la prueba escrita de aptitudes y competencias básicas.
+- El puntaje que obtuvo cada aspirante en las pruebas anteriores del concurso.
+E: La OPEC (Oferta Pública de Empleos de Carrera) lista las vacantes ofertadas con sus características. Las preguntas de la prueba son reservadas y los puntajes se consultan en los resultados, no en la OPEC.
+
+Q: ¿Qué vigencia tienen las listas de elegibles del concurso docente una vez quedan en firme?
++ Dos años, contados a partir de su firmeza.
+- Cinco años, contados a partir de la fecha de inscripción.
+- Un año, contado a partir de la aplicación de las pruebas escritas.
+E: Las listas de elegibles del concurso docente tienen una vigencia de dos años desde su firmeza. No son de cinco años ni de uno, y el conteo no parte de la inscripción ni de las pruebas.
+
+Q: Un profesional con título de ingeniero, distinto al de licenciado, ingresa a la carrera docente por concurso y es nombrado en periodo de prueba. Según el Decreto Ley 1278 de 2002, ¿qué debe acreditar al terminar ese periodo?
++ Que cursa o terminó un posgrado en educación, o que realizó un programa de pedagogía en una institución de educación superior.
+- Que aprobó un curso libre de informática de cualquier duración.
+- Que tiene al menos diez años de experiencia laboral en su profesión de origen.
+E: El artículo 12 del Decreto Ley 1278 de 2002 exige a los profesionales con título distinto al de licenciado en educación acreditar formación pedagógica al término del periodo de prueba. Un curso libre o la experiencia en otra profesión no reemplazan ese requisito.
+
+Q: ¿Qué etapa sigue a la conformación y firmeza de la lista de elegibles en el concurso docente?
++ La audiencia pública de escogencia de vacante en establecimiento educativo.
+- La verificación de requisitos mínimos de todos los inscritos.
+- La aplicación de la prueba psicotécnica a los elegibles.
+E: Después de la lista de elegibles, los elegibles participan en la audiencia pública para escoger la vacante, y luego viene el nombramiento en periodo de prueba. La verificación de requisitos mínimos y las pruebas ocurren antes de la lista.
+
+Q: Un aspirante a docente obtiene 59,5 en la prueba de aptitudes y competencias básicas, cuyo mínimo aprobatorio es 60. ¿Cuál es su situación?
++ No supera la prueba eliminatoria y queda excluido del proceso, aunque haya obtenido buenos puntajes en otras pruebas.
+- Continúa en el proceso, porque el puntaje se aproxima a 60 y se redondea hacia arriba.
+- Continúa en el proceso, siempre que la suma de todas sus pruebas supere los 60 puntos.
+E: Al ser eliminatoria, la prueba de aptitudes y competencias básicas exige alcanzar el mínimo de 60 para continuar; 59,5 no lo alcanza. No se redondea ni se compensa con otras pruebas.
+
+Q: ¿Qué documento se considera la "ley del concurso" y fija las reglas específicas del proceso de selección para cada entidad territorial?
++ El Acuerdo de convocatoria expedido por la CNSC para ese proceso de selección.
+- El Proyecto Educativo Institucional de cada establecimiento educativo.
+- El manual de convivencia de la institución donde se presenta la prueba.
+E: Cada Acuerdo de convocatoria regula el proceso de selección de una entidad territorial y establece sus etapas, pruebas y reglas. El PEI y el manual de convivencia son documentos institucionales ajenos al concurso.
+
+Q: ¿Para qué sirve principalmente el Anexo técnico de los Procesos de Selección 2026 de docentes y directivos docentes?
++ Para detallar de manera común a todos los procesos aspectos como la inscripción, las pruebas, los antecedentes y la entrevista.
+- Para establecer el manual de convivencia de las instituciones educativas oficiales.
+- Para definir los planes de estudio de cada área en la educación básica.
+E: El Anexo técnico es un documento común que precisa cómo se desarrollan las etapas del concurso. No regula la convivencia escolar ni los planes de estudio.
+
+Q: Un aspirante considera que la calificación de su prueba escrita es incorrecta. ¿Qué debe hacer dentro de los términos establecidos?
++ Presentar una reclamación a través de SIMO dentro del plazo fijado tras la publicación de resultados.
+- Enviar una carta física a la institución educativa donde presentó la prueba.
+- Esperar a la audiencia de escogencia de vacante para manifestar su inconformidad.
+E: Las reclamaciones contra los resultados se presentan por SIMO en los plazos que fija la convocatoria. Otros medios o momentos posteriores no corresponden al procedimiento previsto.
+
+Q: ¿Qué evalúa principalmente la entrevista en el concurso para docentes de aula?
++ Las competencias comportamentales del aspirante, de acuerdo con el manual de funciones, requisitos y competencias.
+- Los conocimientos disciplinares del área, mediante preguntas de selección múltiple.
+- La experiencia laboral, mediante la revisión de certificados y títulos.
+E: La entrevista valora competencias comportamentales. Los conocimientos disciplinares se evalúan en la prueba escrita, y la experiencia se valora en los antecedentes.
+
+Q: En la valoración de antecedentes del concurso 2026, ¿qué puntaje se asigna al título exigido como requisito mínimo?
++ 5 puntos, dentro de una tabla que suma hasta 100 puntos.
+- 0 puntos, porque el requisito mínimo solo sirve para ser admitido y nunca se puntúa.
+- 40 puntos, porque el título mínimo es el factor de mayor peso en los antecedentes.
+E: En la tabla de valoración de antecedentes 2026, el título mínimo otorga 5 puntos; los 40 puntos corresponden al máximo de la experiencia. No es cierto que el título mínimo no puntúe.
+
+Q: ¿Qué significa que un aspirante sea declarado "no admitido" en la verificación de requisitos mínimos?
++ Que no acreditó cumplir los requisitos mínimos del empleo y no continúa en el proceso.
+- Que obtuvo un puntaje bajo en la prueba psicotécnica y debe repetirla.
+- Que debe esperar a la siguiente convocatoria para presentar las pruebas escritas.
+E: La verificación de requisitos mínimos determina si el aspirante cumple las condiciones del empleo, como formación y experiencia; si no las cumple, no es admitido. No se relaciona con la psicotécnica ni implica repetir pruebas.
+
+Q: Un aspirante es nombrado en periodo de prueba. ¿Cuál es la duración de ese periodo y qué ocurre si lo aprueba?
++ Dura un año escolar y, si lo aprueba con una evaluación satisfactoria, adquiere los derechos de carrera y es inscrito en el escalafón.
+- Dura seis meses y, si lo aprueba, queda nombrado en provisionalidad.
+- Dura tres años y, si lo aprueba, puede ascender automáticamente al cargo de rector.
+E: Según el Decreto Ley 1278 de 2002, el periodo de prueba dura un año escolar, y superarlo satisfactoriamente permite ingresar a la carrera y ser inscrito en el escalafón. No dura seis meses ni tres años, ni conduce a la provisionalidad o al ascenso automático.
+
+Q: ¿Qué artículo de la Constitución Política establece que los empleos en los órganos y entidades del Estado son de carrera y que el ingreso se hace por concurso público de méritos?
++ El artículo 125.
+- El artículo 67.
+- El artículo 44.
+E: El artículo 125 de la Constitución consagra la carrera administrativa y el ingreso por mérito. El artículo 67 se refiere al derecho a la educación y el 44 a los derechos de los niños.
+
+Q: Si dos aspirantes empatan en el puntaje total de la lista de elegibles y persiste el empate tras aplicar otros criterios, ¿qué puntaje se considera primero para desempatar, según el Decreto 1075 de 2015?
++ El de la prueba de aptitudes y competencias básicas.
+- El de la entrevista.
+- El de la valoración de antecedentes.
+E: El Decreto 1075 de 2015 establece que, si persiste el empate, se usa el mayor puntaje en el orden: aptitudes y competencias básicas, psicotécnica, antecedentes y entrevista.
+
+Q: Un aspirante se inscribe en un empleo de la OPEC y carga sus documentos en SIMO. ¿Qué debe tener en cuenta respecto a los documentos que acreditan sus estudios y experiencia?
++ Que debe cargarlos dentro de los plazos de inscripción y que cumplan los requisitos formales, porque serán revisados en la verificación de requisitos mínimos y en la valoración de antecedentes.
+- Que puede cargarlos en cualquier momento, incluso después de la lista de elegibles, sin consecuencias.
+- Que basta con mencionarlos en su hoja de vida, sin necesidad de adjuntar soportes.
+E: Los documentos deben aportarse oportunamente y con las formalidades exigidas, pues con ellos se verifica el cumplimiento de requisitos y se valoran los antecedentes. Cargarlos tarde o no adjuntar soportes puede impedir su valoración.
