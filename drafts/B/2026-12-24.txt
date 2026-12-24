@@ -1,0 +1,267 @@
+## programacion-como-estrategia-de-pensamiento-comp-v2
+Q: En programación, ¿qué es una función?
++ Un bloque de instrucciones con nombre que realiza una tarea y puede reutilizarse varias veces.
+- Una variable que solo puede almacenar números enteros.
+- Un error que aparece cuando el programa se ejecuta.
+E: Una función agrupa instrucciones bajo un nombre para ejecutarlas cuando se necesiten, lo que favorece la reutilización y la organización del código. No es un tipo de variable ni un error.
+
+Q: ¿Cuál es la principal ventaja de dividir un programa en funciones?
++ Facilita organizar, probar y reutilizar partes del programa, y hace el código más fácil de entender.
+- Hace que el programa siempre se ejecute más rápido, sin importar su contenido.
+- Elimina por completo la posibilidad de que existan errores lógicos.
+E: Las funciones permiten descomponer un problema en partes más pequeñas y manejables. No garantizan mayor velocidad ni eliminan los errores lógicos.
+
+Q: Observe el siguiente código en Python:
+    def doble(x):
+        return x * 2
+    print(doble(5))
+¿Qué muestra en pantalla?
++ 10
+- 5
+- doble(5)
+E: La función recibe 5, lo multiplica por 2 y devuelve 10, que es lo que imprime print. No imprime el valor original ni el nombre de la llamada.
+
+Q: ¿Qué diferencia hay entre un parámetro y un argumento en una función?
++ El parámetro es la variable definida en la función, y el argumento es el valor concreto que se le pasa al llamarla.
+- El parámetro es el valor que devuelve la función, y el argumento es el nombre de la función.
+- Son exactamente lo mismo: ambos son el resultado que entrega la función.
+E: Los parámetros se declaran en la definición de la función y los argumentos son los valores reales usados en la llamada. Ninguno de los dos es el valor de retorno ni el nombre de la función.
+
+Q: Observe el siguiente código:
+    def saludar(nombre):
+        print("Hola, " + nombre)
+    saludar("Ana")
+¿Qué muestra en pantalla?
++ Hola, Ana
+- Hola, nombre
+- Ana
+E: El argumento "Ana" se asigna al parámetro nombre, por lo que se imprime el saludo con ese valor. No se imprime la palabra «nombre» ni solo el argumento.
+
+Q: ¿Qué hace la instrucción return dentro de una función?
++ Devuelve un valor a quien llamó la función y termina su ejecución.
+- Muestra siempre el valor en pantalla.
+- Reinicia el programa desde la primera línea.
+E: return entrega un resultado para que pueda usarse en otra parte del programa y finaliza la función. Mostrar en pantalla es tarea de instrucciones como print.
+
+Q: Observe el siguiente código:
+    def suma(a, b):
+        resultado = a + b
+    print(suma(3, 4))
+En Python, ¿qué muestra en pantalla?
++ None, porque la función no devuelve el resultado con return.
+- 7, porque la función calcula la suma.
+- Un error, porque la función no tiene print.
+E: La función calcula la suma pero no la devuelve, así que en Python retorna None. Para obtener 7 debería incluir return resultado.
+
+Q: Un docente pide a sus estudiantes crear una función que calcule el área de un rectángulo. ¿Cuál definición es correcta?
++ def area(base, altura): return base * altura
+- def area(base, altura): return base + altura
+- def area(base, altura): print(base, altura)
+E: El área de un rectángulo es el producto de la base por la altura, y la función debe devolver ese valor. Sumar las medidas o solo imprimirlas no calcula el área.
+
+Q: ¿Qué es una lista (o arreglo) en programación?
++ Una estructura que almacena varios valores ordenados en una sola variable.
+- Una instrucción que repite un bloque de código un número fijo de veces.
+- Un tipo de dato que solo puede guardar un valor verdadero o falso.
+E: Las listas permiten guardar y recorrer colecciones de datos en orden. No son estructuras de repetición ni valores booleanos.
+
+Q: Dada la lista notas = [3.5, 4.0, 2.8, 5.0] en Python, ¿qué valor tiene notas[0]?
++ 3.5
+- 4.0
+- 5.0
+E: En Python los índices comienzan en 0, así que notas[0] es el primer elemento, 3.5. El valor 4.0 corresponde a notas[1].
+
+Q: Dada la lista colores = ["rojo", "verde", "azul"], ¿qué ocurre al ejecutar print(colores[3]) en Python?
++ Se produce un error porque el índice está fuera del rango de la lista.
+- Se muestra "azul".
+- Se muestra "rojo".
+E: La lista tiene índices 0, 1 y 2, por lo que acceder al índice 3 genera un error de índice fuera de rango.
+
+Q: Observe el siguiente código:
+    numeros = [2, 4, 6, 8]
+    total = 0
+    for n in numeros:
+        total = total + n
+    print(total)
+¿Qué muestra en pantalla?
++ 20
+- 4
+- 8
+E: El ciclo recorre la lista y acumula 2 + 4 + 6 + 8 = 20. El valor 4 es la cantidad de elementos y 8 es el último elemento.
+
+Q: ¿Qué función de Python permite conocer cuántos elementos tiene una lista llamada datos?
++ len(datos)
+- datos.append(1)
+- sum(datos)
+E: len devuelve la cantidad de elementos. append agrega un elemento y sum devuelve la suma de los valores, no la cantidad.
+
+Q: Un estudiante quiere agregar el número 7 al final de la lista valores en Python. ¿Qué instrucción debe usar?
++ valores.append(7)
+- valores.remove(7)
+- valores[7] = 0
+E: append agrega un elemento al final de la lista. remove elimina un elemento, y asignar en la posición 7 modifica o falla según el tamaño de la lista.
+
+Q: Observe el siguiente código:
+    def mayor(lista):
+        m = lista[0]
+        for x in lista:
+            if x > m:
+                m = x
+        return m
+    print(mayor([4, 9, 2, 7]))
+¿Qué muestra en pantalla?
++ 9
+- 4
+- 7
+E: La función inicia con el primer elemento y lo reemplaza cada vez que encuentra uno mayor; el mayor es 9. Los valores 4 y 7 no son el máximo.
+
+Q: En una búsqueda lineal sobre una lista, ¿cómo se procede?
++ Se revisan los elementos uno por uno, desde el inicio, hasta encontrar el valor buscado o terminar la lista.
+- Se divide la lista siempre por la mitad, aunque no esté ordenada.
+- Se ordena la lista de mayor a menor y se toma el primer elemento.
+E: La búsqueda lineal recorre secuencialmente los elementos. Dividir por la mitad corresponde a la búsqueda binaria, que requiere una lista ordenada, y ordenar no equivale a buscar.
+
+Q: ¿Qué condición se requiere para aplicar búsqueda binaria en una lista?
++ Que la lista esté ordenada.
+- Que la lista tenga un número par de elementos.
+- Que todos los elementos de la lista sean diferentes de cero.
+E: La búsqueda binaria compara con el elemento central y descarta una mitad, lo que solo funciona si los datos están ordenados. La cantidad par de elementos o su valor no son requisitos.
+
+Q: Un docente propone a sus estudiantes resolver un problema complejo separándolo en partes pequeñas, cada una resuelta con una función. ¿Qué componente del pensamiento computacional aplica principalmente?
++ La descomposición.
+- La ejecución manual sin planificación.
+- La memorización del código.
+E: La descomposición consiste en dividir un problema en subproblemas más sencillos, y las funciones son una forma de implementarla. Ejecutar sin planificar o memorizar no desarrolla este componente.
+
+Q: En un entorno de programación por bloques, un estudiante crea un bloque propio llamado «dibujar cuadrado» y lo usa varias veces en su proyecto. ¿A qué concepto de la programación textual equivale?
++ A definir y llamar una función.
+- A declarar una variable booleana.
+- A escribir un comentario en el código.
+E: Un bloque propio que se reutiliza cumple el papel de una función: agrupa instrucciones bajo un nombre y se ejecuta al llamarlo. No corresponde a una variable ni a un comentario.
+
+Q: Una función recibe una lista de notas y debe devolver el promedio. ¿Cuál es el procedimiento correcto?
++ Sumar todos los elementos y dividir el resultado entre la cantidad de elementos.
+- Sumar todos los elementos y devolver esa suma.
+- Devolver el último elemento de la lista.
+E: El promedio es la suma de los valores dividida entre la cantidad de datos. Devolver solo la suma o el último elemento no corresponde al promedio.
+
+## decreto-1290-de-2009-evaluacion-y-promocion-v2
+Q: El Decreto 1290 de 2009 reglamenta:
++ La evaluación del aprendizaje y la promoción de los estudiantes de los niveles de educación básica y media.
+- El ingreso, permanencia y ascenso de los docentes al servicio educativo estatal.
+- La organización del servicio de apoyo pedagógico para estudiantes con discapacidad.
+E: El Decreto 1290 regula la evaluación y promoción de estudiantes de básica y media. El ingreso y ascenso docente corresponde al Decreto Ley 1278 de 2002, y la educación inclusiva al Decreto 1421 de 2017.
+
+Q: Una institución registra las valoraciones de sus estudiantes con letras y otra con números. Para facilitar la movilidad, el Decreto 1290 establece una escala nacional con los desempeños:
++ Superior, alto, básico y bajo.
+- Excelente, bueno, aceptable e insuficiente.
+- Aprobado, reprobado y pendiente.
+E: La escala de valoración nacional definida en el Decreto 1290 tiene cuatro desempeños: superior, alto, básico y bajo. Las demás escalas no corresponden a la escala nacional.
+
+Q: Un estudiante alcanza los desempeños necesarios en relación con las áreas obligatorias y fundamentales, con actividades de refuerzo y superación. ¿Qué desempeño de la escala nacional le corresponde?
++ Básico.
+- Alto.
+- Bajo.
+E: El desempeño básico se entiende como la superación de los desempeños necesarios con relación a las áreas obligatorias y fundamentales, teniendo como referente los estándares básicos. El alto supone superar lo básico, y el bajo indica que no se alcanzan los desempeños básicos.
+
+Q: Un colegio privado y uno oficial de la misma ciudad quieren adoptar criterios de evaluación distintos. ¿Quién define el Sistema Institucional de Evaluación de los Estudiantes (SIEE) en cada establecimiento?
++ Cada establecimiento educativo, en ejercicio de su autonomía.
+- El Ministerio de Educación Nacional, mediante un formato único obligatorio.
+- La secretaría de educación, que impone un sistema común para todos los colegios de su jurisdicción.
+E: El Decreto 1290 otorga a cada establecimiento la responsabilidad de definir su SIEE, atendiendo los criterios mínimos establecidos. No existe un formato único impuesto por el MEN o la secretaría.
+
+Q: ¿Cuáles son los ámbitos de la evaluación de los estudiantes mencionados en el Decreto 1290?
++ Internacional, nacional e institucional.
+- Diagnóstico, formativo y sumativo.
+- Inicial, periódica y final.
+E: El Decreto 1290 distingue los ámbitos internacional, nacional e institucional de la evaluación. Los otros grupos se refieren a tipos o momentos de evaluación, no a los ámbitos de la norma.
+
+Q: Una estudiante no fue promovida al grado siguiente el año anterior. Durante el primer periodo del nuevo año demuestra un desempeño superior. ¿Qué puede hacer el consejo académico?
++ Recomendar su promoción anticipada al grado siguiente, con el consentimiento de los padres.
+- Promoverla de manera automática al finalizar el año, sin revisar su desempeño.
+- Negarle la posibilidad de avanzar porque no fue promovida el año anterior.
+E: El Decreto 1290 prevé la promoción anticipada durante el primer periodo para estudiantes no promovidos el año anterior que demuestren un desempeño superior, con consentimiento de los padres y recomendación del consejo académico al consejo directivo.
+
+Q: ¿Qué instancia del establecimiento educativo aprueba el Sistema Institucional de Evaluación?
++ El consejo directivo.
+- El consejo de padres.
+- La asamblea de estudiantes.
+E: El consejo directivo aprueba el SIEE, luego de que el consejo académico lo estudia y presenta la propuesta, con la participación de la comunidad educativa.
+
+Q: Una comisión de evaluación y promoción se reúne al finalizar cada periodo. ¿Cuál es su función principal?
++ Analizar los casos de estudiantes con desempeños bajos y hacer recomendaciones de actividades de refuerzo y superación.
+- Asignar directamente las notas finales de todos los estudiantes del establecimiento.
+- Reemplazar al consejo directivo en la aprobación del SIEE.
+E: La comisión de evaluación y promoción hace seguimiento a los procesos y recomienda actividades de apoyo para estudiantes con dificultades. No asigna todas las notas ni aprueba el SIEE.
+
+Q: Un padre de familia considera que la valoración final de su hijo no se ajusta a los criterios del SIEE y presenta una reclamación. ¿Qué debe garantizar el SIEE frente a esta situación?
++ Instancias, procedimientos y mecanismos de atención y resolución de reclamaciones de padres y estudiantes sobre la evaluación y promoción.
+- Que la nota asignada por el docente no pueda ser revisada en ningún caso.
+- Que las reclamaciones se resuelvan únicamente ante un juez.
+E: El SIEE debe definir mecanismos claros para atender y resolver reclamaciones sobre evaluación y promoción dentro del establecimiento. No puede negar la revisión ni remitir todo directamente a instancias judiciales.
+
+Q: Según el Decreto 1290, ¿qué deben incluir los informes periódicos de evaluación que se entregan a los padres de familia?
++ Una descripción clara de los avances, las dificultades y las recomendaciones para mejorar el desempeño.
+- Solo la nota numérica final de cada área, sin comentarios.
+- Únicamente el listado de inasistencias del estudiante.
+E: Los informes deben ser claros, comprensibles y dar información integral del avance, incluyendo fortalezas, dificultades y recomendaciones. Una nota aislada o el registro de inasistencias no cumple ese propósito.
+
+Q: ¿Cuál es un derecho de los estudiantes en relación con la evaluación, según el Decreto 1290?
++ Conocer el sistema institucional de evaluación y ser evaluados de manera integral en todos los aspectos académicos, personales y sociales.
+- Elegir la nota que desean obtener en cada periodo.
+- Exigir que se eliminen las actividades de refuerzo.
+E: Entre los derechos de los estudiantes están conocer el SIEE y ser evaluados de manera integral. No tienen derecho a escoger su nota ni a eliminar los apoyos de refuerzo.
+
+Q: ¿Cuál es un deber de los estudiantes frente al proceso de evaluación, según el Decreto 1290?
++ Cumplir con los compromisos académicos y de convivencia definidos por el establecimiento educativo.
+- Definir por su cuenta los criterios de promoción del grado.
+- Calificar a los docentes en reemplazo de la evaluación institucional.
+E: Los estudiantes deben cumplir con los compromisos académicos y de convivencia establecidos. Los criterios de promoción los define la institución con participación de la comunidad, no cada estudiante.
+
+Q: Un estudiante que no aprobó el grado anterior continúa en el mismo grado. ¿Qué debe hacer el establecimiento educativo?
++ Crear las condiciones para que supere las dificultades y pueda ser promovido.
+- Impedir que participe en actividades de refuerzo.
+- Exigir que repita todas las áreas, incluso aquellas en las que obtuvo buen desempeño, sin ningún apoyo.
+E: El Decreto 1290 establece que, cuando un estudiante no es promovido, el establecimiento debe garantizarle la continuidad y generar condiciones para superar sus dificultades. No debe negarle apoyos.
+
+Q: ¿Qué requisito señala el Decreto 1290 para que un estudiante obtenga el título de bachiller?
++ Haber sido promovido en la educación media y haber presentado las pruebas Saber 11.
+- Haber aprobado únicamente el último periodo del grado undécimo.
+- Haber obtenido desempeño superior en todas las áreas durante la básica primaria.
+E: Para obtener el título de bachiller se requiere haber cumplido los requisitos de promoción de la educación media, incluida la presentación de las pruebas de Estado. Los otros criterios no corresponden a lo establecido.
+
+Q: Un colegio decide no inscribir a algunos estudiantes de bajo rendimiento en las pruebas externas para mejorar su promedio. ¿Qué establece el Decreto 1290 al respecto?
++ Que los establecimientos no pueden abstenerse de presentar a los estudiantes a las pruebas externas.
+- Que cada colegio puede decidir libremente qué estudiantes presenta.
+- Que solo deben presentar las pruebas los estudiantes con desempeño superior.
+E: El Decreto 1290 indica que los establecimientos educativos no pueden abstenerse de presentar a los estudiantes de grado correspondiente a las pruebas aplicadas por el ICFES. La participación no depende del rendimiento.
+
+Q: ¿Cuál es una responsabilidad de las secretarías de educación de las entidades territoriales certificadas frente al Decreto 1290?
++ Acompañar y hacer seguimiento a los establecimientos educativos en la definición e implementación del SIEE.
+- Asignar las notas finales de los estudiantes de cada institución.
+- Definir un SIEE único y obligatorio para todas las instituciones del país.
+E: Las secretarías de educación deben orientar, acompañar y hacer seguimiento a la implementación del decreto en los establecimientos. No asignan notas ni imponen un sistema único nacional.
+
+Q: Un estudiante es trasladado a otra institución y presenta la constancia de desempeño expedida por el colegio de origen. ¿Qué debe hacer el nuevo establecimiento?
++ Reconocerlo y facilitar su matrícula en el grado correspondiente, según la constancia.
+- Exigirle repetir el grado anterior aunque la constancia indique que fue promovido.
+- Negarle la matrícula hasta que presente una prueba de admisión.
+E: La constancia de desempeño facilita la movilidad de los estudiantes entre establecimientos, y el nuevo colegio debe reconocerla. No puede obligarlo a repetir ni condicionar la matrícula a pruebas de admisión.
+
+Q: ¿Qué debe contemplar el SIEE respecto de la autoevaluación de los estudiantes?
++ Estrategias de valoración integral de los desempeños, que incluyan la autoevaluación.
+- La prohibición de que los estudiantes valoren su propio proceso.
+- La sustitución total de la evaluación del docente por la nota que se asigne el estudiante.
+E: El SIEE debe incluir estrategias de valoración integral de los desempeños de los estudiantes, entre ellas la autoevaluación. No se trata de prohibirla ni de reemplazar la valoración docente.
+
+Q: El SIEE de una institución no define la periodicidad de entrega de informes a los padres. ¿Qué se puede afirmar?
++ Que le falta uno de los elementos que el SIEE debe definir, como la periodicidad de entrega de informes a los padres de familia.
+- Que la periodicidad no es relevante y puede decidirse de manera informal cada año.
+- Que los informes solo deben entregarse al finalizar el año escolar, por norma nacional.
+E: El Decreto 1290 establece que el SIEE debe definir, entre otros aspectos, la periodicidad de entrega de informes a los padres de familia. No es un asunto informal ni está fijado únicamente al cierre del año.
+
+Q: Un establecimiento aplica una escala interna de 1 a 10. Al expedir certificados de un estudiante que se traslada, ¿qué debe hacer según el Decreto 1290?
++ Expresar las valoraciones en la escala nacional, además de la escala institucional si así lo decide.
+- Entregar solo la escala interna, aunque dificulte la interpretación en otra institución.
+- Omitir las valoraciones y entregar únicamente una carta de recomendación.
+E: Para facilitar la movilidad, las instituciones deben expresar en los certificados e informes las equivalencias con la escala de valoración nacional. Usar solo la escala interna o no reportar valoraciones dificulta el traslado.

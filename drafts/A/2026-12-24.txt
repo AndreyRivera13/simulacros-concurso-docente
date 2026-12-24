@@ -1,0 +1,241 @@
+## competencias-cientificas-y-evaluacion-en-ciencia
+Q: Según los Estándares Básicos de Competencias en Ciencias Naturales, ¿qué implica la competencia «uso comprensivo del conocimiento científico»?
++ Relacionar conceptos y teorías con situaciones concretas para interpretar fenómenos y resolver problemas.
+- Memorizar definiciones y fórmulas para reproducirlas con exactitud en una prueba escrita.
+- Realizar únicamente experimentos de laboratorio siguiendo un protocolo entregado por el docente.
+E: El uso comprensivo se evidencia cuando el estudiante aplica lo que sabe para dar sentido a situaciones nuevas. Memorizar o ejecutar un protocolo sin comprender no demuestra esa competencia.
+
+Q: Una docente pide a sus estudiantes explicar por qué el hielo flota en el agua, usando el concepto de densidad. ¿Qué competencia científica está evaluando principalmente?
++ La explicación de fenómenos.
+- La indagación.
+- El manejo de compromisos personales y sociales.
+E: Explicar fenómenos consiste en construir argumentos que den razón de lo observado a partir de modelos o conceptos científicos, como la densidad. La indagación se centra en plantear preguntas y obtener evidencias, y los compromisos personales y sociales se refieren a la relación con el entorno y la sociedad.
+
+Q: En una clase de 5.°, los estudiantes observan que unas plantas cercanas a la ventana crecen inclinadas hacia la luz. Formulan la pregunta «¿qué pasaría si cambiamos la dirección de la luz?», diseñan una prueba y registran resultados. ¿Qué competencia están desarrollando?
++ La indagación.
+- Solo el uso comprensivo del conocimiento científico.
+- La comunicación escrita en ciencias, exclusivamente.
+E: Plantear preguntas a partir de la observación, diseñar pruebas, recoger y analizar datos son acciones propias de la indagación. Aunque también usan conocimientos y comunican, el eje de la actividad es investigar.
+
+Q: Un docente quiere que sus estudiantes de 9.° comprendan que el conocimiento científico cambia cuando aparecen nuevas evidencias. ¿Qué actividad es más coherente con este propósito?
++ Analizar cómo cambió el modelo del átomo a lo largo del tiempo a partir de nuevos experimentos.
+- Dictar la definición actual del átomo y pedir que la copien en el cuaderno.
+- Evaluar con un cuestionario de opción múltiple sobre los nombres de los científicos que propusieron modelos atómicos.
+E: Comparar modelos atómicos y las evidencias que llevaron a modificarlos muestra la ciencia como una construcción histórica y revisable. Copiar definiciones o recordar nombres no permite comprender la naturaleza cambiante del conocimiento científico.
+
+Q: ¿Qué caracteriza a una pregunta investigable en una actividad de indagación escolar?
++ Puede responderse mediante la observación, la experimentación o la recolección de datos.
+- Se responde únicamente con la opinión personal de cada estudiante.
+- Tiene una respuesta que el docente ya escribió en el tablero antes de iniciar la actividad.
+E: Una pregunta investigable orienta la búsqueda de evidencias y puede contrastarse con datos. Las preguntas de opinión o las que ya tienen la respuesta dada no promueven la indagación.
+
+Q: En una práctica sobre el efecto de la cantidad de luz en el crecimiento de las plantas, los estudiantes cambian la cantidad de agua y el tipo de suelo al mismo tiempo que la luz. ¿Qué debe señalar el docente para mejorar la indagación?
++ Que deben mantener constantes las demás condiciones y cambiar solo la cantidad de luz.
+- Que deben repetir la práctica con más plantas, sin importar qué variables cambien.
+- Que deben eliminar el registro de datos porque lo importante es observar el resultado final.
+E: Para identificar el efecto de una variable es necesario controlar las demás (control de variables). Aumentar la muestra sin controlar variables o dejar de registrar datos no permite sacar conclusiones válidas.
+
+Q: Una estudiante concluye que «las plantas de mi experimento crecieron más con más luz», pero no presenta los datos que registró. Desde el enfoque de competencias científicas, ¿qué le falta a su conclusión?
++ Sustentarla con evidencias obtenidas durante la indagación.
+- Usar un vocabulario más técnico para que parezca más científica.
+- Extenderla a todas las especies de plantas, aunque solo estudió una.
+E: Las conclusiones científicas deben apoyarse en evidencias. Usar términos técnicos no reemplaza los datos, y generalizar más allá de lo estudiado sin sustento debilita la conclusión.
+
+Q: Un docente de Ciencias Naturales quiere evaluar la competencia de explicación de fenómenos y no solo la memoria. ¿Qué pregunta es más adecuada?
++ «Explica por qué una cuchara metálica se calienta más rápido que una de madera cuando ambas están en una olla con agua caliente».
+- «Escribe la definición de conducción térmica».
+- «Menciona tres materiales que sean buenos conductores del calor».
+E: Pedir una explicación exige relacionar el concepto de conducción con una situación concreta. Definir o enumerar ejemplos puede resolverse por memoria sin comprender el fenómeno.
+
+Q: En una evaluación, un estudiante responde correctamente una pregunta conceptual, pero no logra aplicar ese concepto en un caso nuevo. ¿Qué interpretación es más adecuada desde el enfoque de competencias?
++ Su aprendizaje es todavía memorístico y requiere actividades que le permitan usar el concepto en contextos distintos.
+- Su aprendizaje es completo, porque respondió bien la pregunta conceptual.
+- El caso nuevo no debe tenerse en cuenta, porque la evaluación debe limitarse a lo explicado en clase.
+E: La competencia se evidencia en la capacidad de usar el conocimiento en situaciones diversas. Responder una definición no garantiza comprensión, y limitar la evaluación a lo memorizado impide conocer el nivel real de aprendizaje.
+
+Q: Una docente entrega a sus estudiantes una rúbrica antes de que elaboren un informe de laboratorio, para que conozcan los criterios y puedan mejorar su trabajo durante el proceso. ¿Qué tipo de evaluación está favoreciendo?
++ La evaluación formativa.
+- La evaluación sumativa al final del periodo.
+- La evaluación diagnóstica de inicio de año.
+E: Compartir criterios con anticipación y usarlos para mejorar el trabajo mientras se desarrolla es propio de la evaluación formativa. La sumativa certifica resultados al final y la diagnóstica identifica saberes previos al inicio.
+
+Q: Al revisar los dibujos de sus estudiantes sobre el ciclo del agua, una docente encuentra que varios creen que las nubes están hechas de vapor visible. ¿Cómo puede usar esta información de manera formativa?
++ Diseñar una experiencia sencilla que les permita observar la condensación y contrastar sus ideas.
+- Asignar una nota baja y continuar con el siguiente tema del plan.
+- Pedir que borren el dibujo y copien la definición correcta del libro.
+E: Identificar ideas previas permite planear actividades que las pongan a prueba y favorezcan el cambio conceptual. Calificar sin retroalimentar o copiar definiciones no ayuda a que los estudiantes revisen sus ideas.
+
+Q: ¿Cuál de las siguientes acciones corresponde al desarrollo de compromisos personales y sociales en Ciencias Naturales?
++ Proponer y llevar a cabo acciones para reducir el consumo de agua en la institución.
+- Resolver ejercicios de conversión de unidades de volumen.
+- Copiar el esquema de una planta de tratamiento de agua.
+E: Los compromisos personales y sociales se evidencian cuando los estudiantes actúan de manera responsable frente a su entorno y su comunidad. Resolver ejercicios o copiar esquemas evalúa otros aspectos.
+
+Q: Un docente evalúa un proyecto ambiental con una lista de chequeo que solo registra si el estudiante entregó el informe. ¿Qué limitación tiene este instrumento?
++ No permite valorar la calidad del proceso de indagación ni de las explicaciones de los estudiantes.
+- Impide que los estudiantes entreguen el informe a tiempo.
+- Hace que la evaluación sea demasiado formativa.
+E: Una lista de verificación de entrega solo registra cumplimiento, no el nivel de desarrollo de las competencias científicas. No afecta la puntualidad y, al no dar información para mejorar, tampoco es formativa.
+
+Q: Durante una feria de la ciencia, los estudiantes presentan sus proyectos y responden preguntas de sus compañeros justificando sus resultados. ¿Qué competencia se fortalece especialmente en esta situación?
++ La comunicación de resultados y la argumentación científica.
+- La memorización de procedimientos de laboratorio.
+- La reproducción fiel de los textos del libro guía.
+E: Presentar y defender resultados ante otros exige organizar ideas, usar evidencias y argumentar, lo que fortalece la comunicación científica. No se trata de memorizar ni de reproducir textos.
+
+Q: Una docente quiere que la autoevaluación sea útil en su clase de Ciencias Naturales. ¿Cuál propuesta es más adecuada?
++ Pedir a los estudiantes que revisen su informe con la rúbrica, identifiquen qué pueden mejorar y planteen cómo hacerlo.
+- Pedir a los estudiantes que se asignen una nota sin criterios y promediarla con la del docente.
+- Eliminar la autoevaluación porque solo el docente puede valorar el aprendizaje.
+E: La autoevaluación es formativa cuando se basa en criterios claros y lleva a identificar mejoras. Una nota sin criterios no aporta información, y descartar la autoevaluación desconoce su valor para la autorregulación.
+
+Q: En una práctica, los grupos obtienen resultados diferentes al medir la temperatura de ebullición del agua. El docente les pide comparar procedimientos y discutir las posibles causas. ¿Qué aprendizaje sobre la ciencia promueve?
++ Que los resultados deben analizarse críticamente y que los errores de medición deben revisarse.
+- Que en ciencias siempre existe una única medición exacta y sin error.
+- Que el resultado correcto es el que obtuvo el grupo que terminó primero.
+E: Comparar procedimientos permite comprender que la medición tiene incertidumbre y que los datos deben revisarse críticamente. La rapidez o la idea de mediciones sin error no son criterios científicos.
+
+Q: Un docente de preescolar propone a los niños clasificar hojas del patio según su forma y tamaño, y describir las diferencias que encuentran. ¿Qué competencia científica está favoreciendo?
++ La observación y la clasificación como bases de la indagación.
+- La formulación de modelos matemáticos complejos.
+- La memorización de nombres científicos de las especies.
+E: Observar, comparar y clasificar son habilidades fundamentales de la indagación en los primeros años. No se requiere modelación matemática compleja ni memorizar nombres científicos.
+
+Q: Al finalizar una unidad sobre ecosistemas, un docente pide a sus estudiantes elaborar un mapa conceptual que relacione los seres vivos, los factores abióticos y el flujo de energía. ¿Qué permite evaluar principalmente esta actividad?
++ La comprensión de las relaciones entre los conceptos de la unidad.
+- La capacidad de escribir con buena ortografía, únicamente.
+- La velocidad con que los estudiantes terminan la actividad.
+E: Los mapas conceptuales muestran cómo los estudiantes organizan y relacionan conceptos, lo que evidencia comprensión. La ortografía o la velocidad no son el propósito principal de esta actividad.
+
+Q: Una institución quiere que la evaluación en Ciencias Naturales sea coherente con los Estándares Básicos de Competencias. ¿Qué orientación debe seguir?
++ Valorar el desempeño de los estudiantes en situaciones que exijan indagar, explicar y usar el conocimiento científico.
+- Centrar todas las evaluaciones en la reproducción literal de los contenidos del libro de texto.
+- Evaluar únicamente la asistencia y la participación en clase.
+E: Los estándares describen lo que los estudiantes deben saber y saber hacer, por lo que la evaluación debe recoger evidencias de esas competencias. Reproducir textos o medir solo asistencia no lo permite.
+
+Q: Después de una prueba, una docente dedica una clase a revisar con sus estudiantes los errores más comunes sobre las mezclas y propone nuevas situaciones para aplicar lo aprendido. ¿Qué función cumple esta acción?
++ Retroalimentar el aprendizaje y ajustar la enseñanza a partir de las dificultades detectadas.
+- Sancionar a los estudiantes que obtuvieron resultados bajos.
+- Cumplir con un requisito administrativo sin relación con el aprendizaje.
+E: Analizar errores y ofrecer nuevas oportunidades de aplicación es retroalimentación formativa, que ayuda a mejorar el aprendizaje y la enseñanza. No se trata de sancionar ni de un trámite administrativo.
+
+## evaluacion-formativa-rubricas-y-retroalimentacio-v2
+Q: ¿Cuál es el propósito principal de la evaluación formativa?
++ Obtener información sobre el aprendizaje para mejorarlo y ajustar la enseñanza durante el proceso.
+- Asignar una calificación definitiva al finalizar el periodo académico.
+- Clasificar a los estudiantes de mayor a menor rendimiento para establecer un ranking.
+E: La evaluación formativa acompaña el proceso y orienta decisiones para mejorar el aprendizaje. Calificar al final corresponde a la función sumativa, y clasificar a los estudiantes no busca mejorar su aprendizaje.
+
+Q: Al inicio de una unidad sobre el sistema digestivo, una docente aplica una actividad para conocer qué saben sus estudiantes y qué ideas previas tienen. ¿Qué tipo de evaluación realiza?
++ Evaluación diagnóstica.
+- Evaluación sumativa.
+- Coevaluación.
+E: La evaluación diagnóstica identifica el punto de partida de los estudiantes antes de enseñar. La sumativa valora resultados al cierre, y la coevaluación es la valoración entre pares.
+
+Q: En un trabajo en grupo, cada estudiante valora el desempeño de sus compañeros con una lista de criterios previamente acordada. ¿Cómo se denomina esta estrategia?
++ Coevaluación.
+- Autoevaluación.
+- Heteroevaluación.
+E: La coevaluación es la valoración que realizan los estudiantes entre sí. La autoevaluación la hace el propio estudiante sobre su proceso, y la heteroevaluación la realiza el docente.
+
+Q: Un docente entrega a sus estudiantes de 10.° una rúbrica con los criterios y niveles de desempeño de una exposición, antes de que la preparen. ¿Cuál es la principal ventaja de hacerlo?
++ Los estudiantes conocen qué se espera de ellos y pueden orientar y autorregular su trabajo.
+- El docente puede asignar notas más bajas con mayor facilidad.
+- Los estudiantes pueden memorizar la rúbrica en lugar de preparar el contenido.
+E: Compartir la rúbrica hace transparentes los criterios y ayuda a los estudiantes a planear y revisar su trabajo. No busca bajar notas ni sustituir la preparación del contenido.
+
+Q: ¿Qué elementos caracterizan a una rúbrica analítica?
++ Criterios de evaluación descritos por separado, cada uno con niveles de desempeño.
+- Una única descripción global del trabajo, sin distinguir criterios.
+- Una lista de asistencia con casillas para marcar presencia o ausencia.
+E: La rúbrica analítica evalúa cada criterio por separado según niveles de desempeño, lo que permite retroalimentar aspectos específicos. Una descripción global corresponde a una rúbrica holística, y una lista de asistencia no describe desempeños.
+
+Q: Una docente escribe en el cuaderno de un estudiante: «Tu explicación del experimento es clara, pero falta relacionar los resultados con la hipótesis. Revisa la pregunta inicial y agrega esa relación». ¿Qué característica de una retroalimentación efectiva se evidencia?
++ Es específica, señala lo logrado y lo que falta, e indica cómo mejorar.
+- Es general y se limita a felicitar al estudiante.
+- Es una sanción que busca que el estudiante no repita el error.
+E: Una retroalimentación efectiva es clara, se refiere a criterios concretos y orienta los siguientes pasos. Los comentarios generales o las sanciones no ofrecen orientación para mejorar.
+
+Q: Después de entregar los trabajos corregidos, un docente observa que los estudiantes solo miran la nota y no leen los comentarios. ¿Qué acción favorece que la retroalimentación se use?
++ Dar tiempo en clase para leer los comentarios y corregir o mejorar el trabajo a partir de ellos.
+- Dejar de escribir comentarios y entregar solo la nota numérica.
+- Publicar las notas en orden de mayor a menor para motivar la competencia.
+E: La retroalimentación es útil cuando los estudiantes tienen la oportunidad de actuar sobre ella. Eliminar comentarios o comparar notas no ayuda a mejorar el aprendizaje.
+
+Q: Según el Decreto 1290 de 2009, la evaluación de los estudiantes debe ser, entre otras características:
++ Continua, integral, cualitativa y expresarse en informes comprensibles.
+- Únicamente cuantitativa y aplicada al final de cada periodo.
+- Reservada para los docentes, sin comunicarse a estudiantes ni familias.
+E: El Decreto 1290 concibe la evaluación como un proceso continuo e integral que se expresa en informes claros para estudiantes y familias. No se limita a una nota final ni debe mantenerse oculta.
+
+Q: Un docente califica las actividades de sus estudiantes, pero nunca les explica qué hicieron bien ni qué deben mejorar. Desde la evaluación para el aprendizaje, ¿qué falta en su práctica?
++ Usar los resultados para retroalimentar y orientar la mejora del aprendizaje.
+- Aumentar la cantidad de actividades calificadas durante el periodo.
+- Reducir el número de estudiantes evaluados en cada clase.
+E: Evaluar para el aprendizaje implica que la información recogida se convierta en orientación para mejorar. Más actividades calificadas sin retroalimentación no cumplen esa función.
+
+Q: En una clase, los estudiantes comparan su producción con los criterios de éxito que construyeron junto con la docente al inicio de la actividad. ¿Qué proceso se favorece?
++ La autorregulación del aprendizaje.
+- La evaluación externa estandarizada.
+- La promoción anticipada de grado.
+E: Comparar el propio trabajo con criterios conocidos permite a los estudiantes monitorear y ajustar su aprendizaje. No se trata de pruebas externas ni de una figura de promoción.
+
+Q: Una docente diseña una rúbrica para evaluar un proyecto, pero todos los descriptores dicen «excelente», «bueno» o «regular», sin explicar qué significa cada nivel. ¿Qué debe mejorar?
++ Describir de forma clara y observable qué caracteriza cada nivel de desempeño en cada criterio.
+- Cambiar las palabras «excelente», «bueno» y «regular» por números.
+- Eliminar los criterios y evaluar solo con una nota global.
+E: Los niveles de una rúbrica deben describir desempeños concretos para que estudiantes y docentes interpreten igual los criterios. Cambiar palabras por números o quitar criterios no mejora la claridad.
+
+Q: Un estudiante con discapacidad cuenta con ajustes razonables definidos en su PIAR. Al evaluar un trabajo escrito, ¿qué debe hacer el docente?
++ Aplicar los ajustes previstos, por ejemplo permitir otra forma de presentar la evidencia, manteniendo el propósito de aprendizaje.
+- Evaluarlo exactamente igual que a sus compañeros, sin ningún ajuste.
+- Eximirlo de toda evaluación porque tiene un PIAR.
+E: El Decreto 1421 de 2017 promueve ajustes razonables para que los estudiantes con discapacidad puedan demostrar su aprendizaje en condiciones equitativas. Evaluar sin ajustes desconoce sus necesidades, y tener un PIAR no significa no ser evaluado.
+
+Q: Un docente quiere recoger evidencias variadas del aprendizaje de sus estudiantes durante una unidad. ¿Cuál combinación es más adecuada?
++ Observaciones en clase, producciones escritas, exposiciones y autoevaluaciones.
+- Solo una prueba escrita de selección múltiple al final de la unidad.
+- Únicamente la revisión de la asistencia y la entrega puntual de tareas.
+E: Diversificar instrumentos permite valorar distintos aspectos del aprendizaje y obtener una visión más integral. Una sola prueba o el registro de asistencia y entregas dan información limitada.
+
+Q: Al revisar los resultados de una actividad, un docente nota que la mayoría de sus estudiantes confundió dos conceptos clave. ¿Qué decisión formativa es más coherente?
++ Retomar los conceptos con una estrategia diferente y proponer una nueva actividad para verificar la comprensión.
+- Continuar con el siguiente tema porque ya se aplicó la actividad.
+- Repetir exactamente la misma explicación y la misma actividad, sin cambios.
+E: Si la mayoría presenta la misma dificultad, conviene ajustar la enseñanza y volver a verificar el aprendizaje. Avanzar sin atender la dificultad o repetir lo mismo sin cambios no favorece la comprensión.
+
+Q: ¿Qué diferencia principal existe entre la evaluación formativa y la sumativa?
++ La formativa busca mejorar el aprendizaje durante el proceso, mientras que la sumativa valora y certifica los resultados alcanzados al final.
+- La formativa solo se aplica con pruebas escritas, mientras que la sumativa usa únicamente observaciones.
+- La formativa la realizan los estudiantes y la sumativa la realizan los padres de familia.
+E: La diferencia está en el propósito y el momento: mejorar durante el proceso o valorar los logros al cierre. Ambas pueden usar diversos instrumentos y no se distinguen por quién las aplica.
+
+Q: Una docente pide a sus estudiantes responder al final de la clase tres preguntas: «¿Qué aprendí hoy?», «¿Qué me resultó difícil?» y «¿Cómo puedo mejorar?». ¿Qué estrategia está utilizando?
++ Una estrategia de metacognición y autoevaluación.
+- Una evaluación externa de competencias.
+- Una prueba sumativa de periodo.
+E: Reflexionar sobre lo aprendido, las dificultades y cómo mejorar desarrolla la metacognición y la autoevaluación. No es una prueba externa ni una evaluación de cierre de periodo.
+
+Q: En una institución, los docentes acuerdan criterios comunes para evaluar los informes de laboratorio y los comparten con los estudiantes. ¿Qué beneficio tiene este acuerdo?
++ Mayor coherencia y transparencia en la evaluación entre los docentes del área.
+- Menor necesidad de retroalimentar a los estudiantes.
+- La posibilidad de eliminar los informes de laboratorio.
+E: Criterios compartidos hacen la evaluación más consistente y comprensible para los estudiantes. No reemplazan la retroalimentación ni eliminan las actividades evaluadas.
+
+Q: Un estudiante recibe como comentario en su trabajo: «Mal. Estudia más». ¿Por qué esta retroalimentación es poco efectiva?
++ Porque no indica qué estuvo mal ni cómo puede mejorar.
+- Porque es demasiado extensa y detallada.
+- Porque menciona la necesidad de estudiar.
+E: Un comentario vago no ofrece información útil para mejorar. El problema no es su extensión, sino la falta de orientaciones concretas.
+
+Q: Un docente usa los resultados de la evaluación para identificar qué estudiantes necesitan apoyo y cuáles pueden asumir retos adicionales. ¿Qué propósito de la evaluación se refleja?
++ Identificar las características personales, intereses y ritmos de desarrollo de los estudiantes para orientar el proceso pedagógico.
+- Seleccionar a los estudiantes que deben ser retirados de la institución.
+- Determinar únicamente el promedio general del curso.
+E: El Decreto 1290 incluye entre los propósitos de la evaluación institucional identificar las características de los estudiantes y ofrecerles apoyo según sus necesidades. No busca excluirlos ni limitarse a un promedio.
+
+Q: Una docente entrega la retroalimentación de un proyecto y luego pide a cada estudiante escribir qué cambios hará en su próxima entrega. ¿Qué busca esta acción?
++ Que los estudiantes usen la retroalimentación para planear mejoras concretas.
+- Que los estudiantes memoricen los comentarios sin aplicarlos.
+- Que la docente pueda evitar revisar la siguiente entrega.
+E: Pedir que los estudiantes planteen cambios concretos favorece que la retroalimentación se convierta en acción. Memorizar comentarios o evitar nuevas revisiones no promueve la mejora.
