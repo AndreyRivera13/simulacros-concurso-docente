@@ -1,0 +1,423 @@
+{
+ "version": "B",
+ "date": "2026-12-25",
+ "n": 41,
+ "kind": "estudio",
+ "difficulty": "Intermedio-alto",
+ "topics": [
+  {
+   "id": "mecanismos-transmision-de-fuerza-potencia-y-movi-v2",
+   "title": "Mecanismos: transmisión de fuerza, potencia y movimiento (2.ª vuelta)",
+   "track": "Disciplinar: Tecnología e Informática",
+   "questions": [
+    {
+     "q": "En una palanca, una fuerza de 150 N se aplica a 1,2 m del punto de apoyo y la resistencia está a 0,4 m del mismo punto. Si la palanca está en equilibrio, ¿cuál es la resistencia?",
+     "options": [
+      "450 N.",
+      "150 N.",
+      "50 N."
+     ],
+     "answer": 0,
+     "explanation": "Por la ley de la palanca, P·bp = R·br, entonces R = 150 × 1,2 / 0,4 = 450 N. No se divide al revés ni se conserva la misma fuerza."
+    },
+    {
+     "q": "Un balancín de parque tiene el punto de apoyo en el centro, entre los dos niños que se sientan en los extremos. ¿De qué género es esta palanca?",
+     "options": [
+      "De segundo género.",
+      "De primer género.",
+      "De tercer género."
+     ],
+     "answer": 1,
+     "explanation": "En la palanca de primer género el punto de apoyo está entre la potencia y la resistencia. En la de segundo género la resistencia está en el medio, y en la de tercer género la potencia está en el medio."
+    },
+    {
+     "q": "Un estudiante usa una carretilla para transportar tierra. El punto de apoyo está en la rueda, la carga queda en el medio y él aplica la fuerza en los mangos. ¿Qué género de palanca es?",
+     "options": [
+      "De segundo género.",
+      "De primer género.",
+      "De tercer género."
+     ],
+     "answer": 0,
+     "explanation": "Cuando la resistencia está entre el punto de apoyo y la potencia, la palanca es de segundo género, como la carretilla. El balancín es de primer género y las pinzas son de tercer género."
+    },
+    {
+     "q": "Al usar unas pinzas, la fuerza de la mano se aplica entre el punto de apoyo y la carga. ¿Qué se puede afirmar de esta palanca de tercer género?",
+     "options": [
+      "No ofrece ventaja de fuerza, pero permite ampliar el movimiento o la distancia recorrida por el extremo.",
+      "Multiplica siempre la fuerza aplicada, igual que una palanca de segundo género.",
+      "Elimina el punto de apoyo, por eso el movimiento es más amplio."
+     ],
+     "answer": 0,
+     "explanation": "La palanca de tercer género no ahorra fuerza; su utilidad está en ampliar el desplazamiento. Sigue teniendo punto de apoyo."
+    },
+    {
+     "q": "Una polea fija se usa para subir un balde desde un pozo. ¿Cuál es su principal efecto?",
+     "options": [
+      "Cambia la dirección de la fuerza, sin reducir a la mitad la fuerza necesaria.",
+      "Reduce la fuerza a la mitad y no cambia su dirección.",
+      "Aumenta el trabajo realizado, porque toda máquina simple crea energía."
+     ],
+     "answer": 0,
+     "explanation": "La polea fija cambia la dirección de la fuerza y no reduce su magnitud a la mitad. Ninguna máquina simple crea energía; solo cambia fuerza por distancia."
+    },
+    {
+     "q": "Para levantar una carga con una polea móvil ideal, ¿qué ocurre con la fuerza necesaria respecto de usar solo una cuerda?",
+     "options": [
+      "La fuerza necesaria se reduce aproximadamente a la mitad, a cambio de recoger más cuerda.",
+      "La fuerza necesaria se duplica, porque la polea móvil aumenta el peso de la carga.",
+      "La fuerza necesaria no cambia y la polea móvil solo sirve de adorno."
+     ],
+     "answer": 0,
+     "explanation": "Una polea móvil ideal reparte la carga y reduce la fuerza a la mitad, pero hay que tirar de una mayor longitud de cuerda."
+    },
+    {
+     "q": "Un plano inclinado permite subir una caja a una plataforma. ¿Qué ventaja ofrece?",
+     "options": [
+      "Permite subir la caja aplicando una fuerza menor, aunque a lo largo de una distancia mayor.",
+      "Aumenta el peso de la caja para que suba con más facilidad.",
+      "Reduce el trabajo necesario hasta hacerlo cero."
+     ],
+     "answer": 0,
+     "explanation": "El plano inclinado disminuye la fuerza a costa de aumentar la distancia. El trabajo no se anula y el peso de la caja no aumenta."
+    },
+    {
+     "q": "Un engranaje motor de 12 dientes gira a 240 rpm y mueve un engranaje conducido de 36 dientes. ¿A qué velocidad gira el conducido?",
+     "options": [
+      "720 rpm.",
+      "240 rpm.",
+      "80 rpm."
+     ],
+     "answer": 2,
+     "explanation": "Se cumple n₁·Z₁ = n₂·Z₂, así que n₂ = 240 × 12 / 36 = 80 rpm. El engranaje mayor gira más lento, no más rápido."
+    },
+    {
+     "q": "Un engranaje grande mueve a uno pequeño. ¿Qué cambio se produce en el movimiento?",
+     "options": [
+      "Disminuye la velocidad del engranaje pequeño y aumenta su torque.",
+      "Aumenta la velocidad de giro del engranaje pequeño y disminuye el torque disponible en él.",
+      "Ambos giran siempre a la misma velocidad y en el mismo sentido."
+     ],
+     "answer": 1,
+     "explanation": "Si el conductor es grande y el conducido es pequeño, este último gira más rápido y con menor torque. Dos engranajes en contacto no giran en el mismo sentido."
+    },
+    {
+     "q": "Dos engranajes están en contacto directo. Si el primero gira en sentido horario, ¿en qué sentido gira el segundo?",
+     "options": [
+      "En el mismo sentido horario.",
+      "No gira, porque los dientes solo transmiten fuerza si hay una correa.",
+      "En sentido contrario, es decir, antihorario."
+     ],
+     "answer": 2,
+     "explanation": "Dos engranajes engranados invierten el sentido de giro. No necesitan correa para transmitir el movimiento."
+    },
+    {
+     "q": "Dos poleas unidas por una correa abierta transmiten el giro. ¿Qué ocurre con el sentido de rotación de la polea conducida?",
+     "options": [
+      "Gira de forma alterna, cambiando de sentido en cada vuelta.",
+      "Gira siempre en sentido contrario, como dos engranajes en contacto.",
+      "Gira en el mismo sentido que la polea conductora."
+     ],
+     "answer": 2,
+     "explanation": "Con una correa abierta, las poleas giran en el mismo sentido. La inversión de sentido es propia de los engranajes en contacto o de una correa cruzada."
+    },
+    {
+     "q": "En una bicicleta, los pedales hacen girar el plato, que mediante la cadena mueve el piñón de la rueda trasera. ¿Qué tipo de transmisión es?",
+     "options": [
+      "Una transmisión por cadena y piñón.",
+      "Una transmisión por tornillo sin fin.",
+      "Una transmisión por biela-manivela que convierte el giro en movimiento lineal de la rueda."
+     ],
+     "answer": 0,
+     "explanation": "La bicicleta transmite el giro del plato al piñón mediante una cadena. El tornillo sin fin es otro mecanismo, y la rueda sigue girando: no se convierte el giro en movimiento lineal."
+    },
+    {
+     "q": "Un mecanismo de piñón y cremallera se usa en la dirección de algunos vehículos o en el enfoque de un microscopio. ¿Qué transformación realiza?",
+     "options": [
+      "Mantiene ambos elementos girando sobre el mismo eje, sin movimiento lineal.",
+      "Convierte el movimiento de giro del piñón en movimiento lineal de la cremallera, o al contrario.",
+      "Convierte el movimiento circular en calor, sin desplazamiento."
+     ],
+     "answer": 1,
+     "explanation": "El piñón, al girar, desplaza linealmente la cremallera. No es un mecanismo de calentamiento ni un giro compartido sin desplazamiento lineal."
+    },
+    {
+     "q": "En el motor de un automóvil, el movimiento alternativo de los pistones se relaciona con el giro del cigüeñal. ¿Qué mecanismo describe mejor esta transformación?",
+     "options": [
+      "El plano inclinado.",
+      "La polea fija.",
+      "El mecanismo de biela-manivela."
+     ],
+     "answer": 2,
+     "explanation": "La biela-manivela transforma el movimiento alternativo en circular, o viceversa. La polea fija y el plano inclinado no realizan esa conversión."
+    },
+    {
+     "q": "Una leva gira y empuja un seguidor que sube y baja. ¿Qué tipo de movimiento produce principalmente en el seguidor?",
+     "options": [
+      "Un movimiento que anula cualquier fuerza aplicada.",
+      "Un movimiento alternativo o de vaivén.",
+      "Un movimiento circular continuo del seguidor alrededor de la leva."
+     ],
+     "answer": 1,
+     "explanation": "La leva transforma el giro en un movimiento alternativo del seguidor. El seguidor no gira de forma continua alrededor de la leva."
+    },
+    {
+     "q": "Un tornillo sin fin mueve una rueda dentada y se busca una gran reducción de velocidad. ¿Por qué es adecuado este mecanismo?",
+     "options": [
+      "Porque no transmite movimiento y solo sujeta las piezas.",
+      "Porque una vuelta del tornillo hace avanzar solo un diente de la rueda, lo que produce una gran reducción.",
+      "Porque el tornillo sin fin aumenta siempre la velocidad de la rueda dentada."
+     ],
+     "answer": 1,
+     "explanation": "El tornillo sin fin permite grandes reducciones, pues cada vuelta avanza un diente de la rueda. No está pensado para aumentar la velocidad ni es solo un elemento de sujeción."
+    },
+    {
+     "q": "Un estudiante afirma que una máquina simple «ahorra energía» porque permite levantar una carga con menos fuerza. ¿Cuál es la corrección adecuada?",
+     "options": [
+      "Tiene razón: toda máquina simple crea energía adicional cuando disminuye la fuerza.",
+      "La máquina simple disminuye la fuerza y también la distancia, por eso el trabajo baja.",
+      "La máquina simple no ahorra energía ni trabajo: reduce la fuerza necesaria, pero aumenta la distancia a lo largo de la cual se aplica."
+     ],
+     "answer": 2,
+     "explanation": "En una máquina simple ideal, el trabajo de entrada y el de salida se corresponden: se cambia fuerza por distancia. No se crea energía ni se reducen a la vez fuerza y distancia."
+    },
+    {
+     "q": "Una rueda unida a un eje, como en un destornillador o en el volante, permite aplicar fuerza en la rueda para hacer girar el eje. ¿Cómo se clasifica este mecanismo?",
+     "options": [
+      "Como una palanca de tercer género sin punto de apoyo.",
+      "Como un plano inclinado.",
+      "Como una máquina simple de rueda y eje."
+     ],
+     "answer": 2,
+     "explanation": "La rueda y el eje son una máquina simple que transmite giro entre dos radios distintos. No es un plano inclinado ni una palanca sin apoyo."
+    },
+    {
+     "q": "Un hacha tiene un borde afilado que separa la madera al golpearla. ¿Qué máquina simple es?",
+     "options": [
+      "Un engranaje.",
+      "Una cuña.",
+      "Una polea móvil."
+     ],
+     "answer": 1,
+     "explanation": "La cuña es un plano inclinado doble que separa o corta materiales. El hacha no funciona como polea ni como engranaje."
+    },
+    {
+     "q": "En un proyecto escolar, un grupo necesita que un motor lento mueva un eje más rápido. ¿Qué combinación es más adecuada?",
+     "options": [
+      "Dos engranajes del mismo número de dientes, porque así se multiplica la velocidad.",
+      "Un engranaje conductor grande acoplado a un engranaje conducido pequeño.",
+      "Un engranaje conductor pequeño acoplado a un engranaje conducido grande."
+     ],
+     "answer": 1,
+     "explanation": "Para aumentar la velocidad, el engranaje que mueve debe ser mayor que el movido. Si el conductor es pequeño y el conducido grande, la velocidad disminuye; si tienen igual número de dientes, la velocidad se mantiene."
+    }
+   ]
+  },
+  {
+   "id": "estatuto-docente-decreto-ley-1278-de-2002-v2",
+   "title": "Estatuto docente: Decreto Ley 1278 de 2002 (2.ª vuelta)",
+   "track": "Leyes y conocimiento general del concurso",
+   "questions": [
+    {
+     "q": "Una docente fue vinculada al servicio educativo estatal en 1998 y otra ingresó por concurso después de 2002. ¿Qué estatuto rige, en principio, a cada una?",
+     "options": [
+      "Ambas se rigen por el Decreto 1290 de 2009, que regula la carrera docente.",
+      "Ambas se rigen por el Decreto Ley 1278, porque ese estatuto reemplazó por completo al anterior para todos los docentes.",
+      "La vinculada en 1998 se rige por el Decreto 2277 de 1979, y quien ingresó después de la expedición del Decreto Ley 1278 de 2002 se rige por este último."
+     ],
+     "answer": 2,
+     "explanation": "El Decreto 1278 se aplica a quienes ingresan desde su expedición; quienes ya estaban vinculados continúan, en principio, bajo el Decreto 2277 de 1979. El Decreto 1290 regula la evaluación y promoción de los estudiantes, no la carrera docente."
+    },
+    {
+     "q": "Un profesional en ingeniería gana el concurso para docente de Tecnología e Informática. ¿Puede ingresar al servicio educativo estatal aunque no sea licenciado?",
+     "options": [
+      "Sí. Los profesionales no licenciados pueden ingresar, y al terminar el periodo de prueba deben acreditar que cursan o terminaron un posgrado en educación o un programa de pedagogía.",
+      "Sí, pero queda exento de cualquier formación pedagógica durante toda su carrera.",
+      "No. Solo pueden ingresar quienes tengan título de licenciado o de normalista superior."
+     ],
+     "answer": 0,
+     "explanation": "El Decreto 1278 permite el ingreso de profesionales no licenciados, con la exigencia de acreditar formación pedagógica o un posgrado en educación al finalizar el periodo de prueba."
+    },
+    {
+     "q": "Un docente nombrado en periodo de prueba quiere saber hasta cuándo se extiende ese periodo. ¿Cuál es la regla del Decreto 1278?",
+     "options": [
+      "Durante exactamente dos años calendario, sin importar el año académico.",
+      "Hasta culminar el año académico en que fue nombrado, siempre que haya laborado por lo menos cuatro meses.",
+      "Durante un mes, al cabo del cual queda inscrito automáticamente en el escalafón."
+     ],
+     "answer": 1,
+     "explanation": "El periodo de prueba dura hasta culminar el año académico del nombramiento, si se laboraron al menos cuatro meses. No es de dos años ni de un mes, y la inscripción en el escalafón depende de aprobar la evaluación."
+    },
+    {
+     "q": "Al finalizar el periodo de prueba, un docente obtiene una evaluación no satisfactoria. ¿Qué consecuencia se sigue?",
+     "options": [
+      "Es retirado del servicio, porque no supera el periodo de prueba ni adquiere derechos de carrera.",
+      "Pasa a provisionalidad indefinida, conservando el cargo sin evaluación.",
+      "Queda inscrito en el escalafón en el grado 1, con la obligación de repetir la evaluación al año siguiente."
+     ],
+     "answer": 0,
+     "explanation": "Si la evaluación del periodo de prueba no es satisfactoria, el docente no ingresa a la carrera y es retirado. No se inscribe en el escalafón ni permanece de manera indefinida."
+    },
+    {
+     "q": "Una normalista superior ingresa por concurso y aprueba el periodo de prueba. ¿En qué grado del escalafón del Decreto 1278 se inscribe?",
+     "options": [
+      "En el grado 2.",
+      "En el grado 3.",
+      "En el grado 1."
+     ],
+     "answer": 2,
+     "explanation": "El grado 1 corresponde a normalistas superiores o tecnólogos en educación. El grado 2 corresponde a licenciados o profesionales con formación pedagógica, y el grado 3 a quienes tienen maestría o doctorado."
+    },
+    {
+     "q": "Un licenciado sin posgrado aprueba el periodo de prueba. ¿En qué grado del escalafón queda inscrito?",
+     "options": [
+      "En el grado 2.",
+      "En el grado 1.",
+      "En el grado 3."
+     ],
+     "answer": 0,
+     "explanation": "Los licenciados, y los profesionales con programa de pedagogía o especialización en educación, se ubican en el grado 2. El grado 1 es para normalistas superiores o tecnólogos en educación, y el grado 3 exige maestría o doctorado."
+    },
+    {
+     "q": "Una licenciada inscrita en el grado 2 obtiene un doctorado y quiere pasar al grado 3. ¿Qué debe hacer, además de acreditar el título?",
+     "options": [
+      "Solicitar únicamente una reubicación de nivel salarial, que es lo mismo que ascender de grado.",
+      "Esperar el ascenso automático, porque el título basta para cambiar de grado.",
+      "Presentar y aprobar la evaluación de competencias para el ascenso de grado."
+     ],
+     "answer": 2,
+     "explanation": "El ascenso de grado exige el título correspondiente y la evaluación de competencias. No es automático, y la reubicación cambia el nivel salarial dentro del mismo grado, no el grado."
+    },
+    {
+     "q": "Un docente del grado 2, nivel salarial inicial, aprueba la evaluación de competencias y pasa al siguiente nivel salarial sin cambiar de grado. ¿Cómo se denomina este movimiento?",
+     "options": [
+      "Ascenso de grado.",
+      "Nombramiento en periodo de prueba.",
+      "Reubicación salarial."
+     ],
+     "answer": 2,
+     "explanation": "La reubicación es el paso de un nivel salarial a otro dentro del mismo grado. El ascenso implica cambiar de grado, y el periodo de prueba es la etapa inicial después del nombramiento."
+    },
+    {
+     "q": "¿Cuántos niveles salariales tiene cada grado del escalafón del Decreto 1278?",
+     "options": [
+      "Cuatro niveles salariales.",
+      "Catorce niveles salariales, como en el estatuto anterior.",
+      "Tres niveles salariales, uno por cada grado."
+     ],
+     "answer": 0,
+     "explanation": "Cada uno de los tres grados del escalafón tiene cuatro niveles salariales. Los catorce grados corresponden al Decreto 2277 de 1979, no a los niveles del 1278."
+    },
+    {
+     "q": "El rector evalúa cada año el desempeño de los docentes a su cargo. ¿Qué valora principalmente esa evaluación?",
+     "options": [
+      "Solo el resultado de los estudiantes en una prueba internacional.",
+      "El cumplimiento de sus responsabilidades y las competencias propias del cargo, con base en evidencias.",
+      "Únicamente la antigüedad del docente en la institución."
+     ],
+     "answer": 1,
+     "explanation": "La evaluación anual de desempeño valora el cumplimiento de las responsabilidades y las competencias del docente. No se reduce a la antigüedad ni a una sola prueba externa."
+    },
+    {
+     "q": "Un coordinador y un rector se preguntan si son directivos docentes según el Decreto 1278. ¿Cuál es la respuesta correcta?",
+     "options": [
+      "No. Los directivos docentes son únicamente los supervisores de la secretaría de educación.",
+      "Sí. Son directivos docentes el rector, el director rural y el coordinador.",
+      "No. Solo el rector es directivo docente; el coordinador es un cargo administrativo sin esa condición."
+     ],
+     "answer": 1,
+     "explanation": "El Decreto 1278 incluye como directivos docentes al rector, al director rural y al coordinador."
+    },
+    {
+     "q": "¿Cuál de las siguientes actividades forma parte de la función docente según el Decreto 1278?",
+     "options": [
+      "Únicamente dictar clase, sin planeación, evaluación ni relación con las familias.",
+      "La realización directa de los procesos de enseñanza y aprendizaje, junto con actividades curriculares no lectivas y la atención a la comunidad educativa.",
+      "Administrar el presupuesto municipal de educación, como función principal del docente de aula."
+     ],
+     "answer": 1,
+     "explanation": "La función docente comprende el diagnóstico, la planificación, la ejecución y la evaluación del proceso de enseñanza, además de actividades no lectivas y de relación con la comunidad. No se limita a dictar clase ni consiste en administrar el presupuesto municipal."
+    },
+    {
+     "q": "Un docente inscrito en carrera obtiene evaluación de desempeño no satisfactoria en dos años consecutivos. ¿Qué establece el Decreto 1278?",
+     "options": [
+      "El docente asciende de grado para recibir acompañamiento salarial.",
+      "No hay consecuencia, porque la evaluación anual es solo informativa.",
+      "Esa situación es causal de retiro del servicio."
+     ],
+     "answer": 2,
+     "explanation": "La calificación no satisfactoria en la evaluación de desempeño durante dos años consecutivos es causal de retiro. No produce ascenso y la evaluación no es meramente informativa."
+    },
+    {
+     "q": "Además de dos evaluaciones de desempeño no satisfactorias consecutivas, ¿cuál de las siguientes es una causal de retiro del servicio docente?",
+     "options": [
+      "La aprobación del periodo de prueba.",
+      "La renuncia aceptada.",
+      "La reubicación salarial dentro del mismo grado."
+     ],
+     "answer": 1,
+     "explanation": "La renuncia es una causal de retiro. Aprobar el periodo de prueba permite ingresar a la carrera, y la reubicación es un movimiento salarial, no un retiro."
+    },
+    {
+     "q": "Un docente es vinculado en provisionalidad mientras se provee el cargo por concurso. ¿Tiene derechos de carrera?",
+     "options": [
+      "Sí. Cualquier vinculación temporal otorga de inmediato inscripción en el escalafón.",
+      "Sí, siempre que el docente tenga más de un año de experiencia en colegios privados.",
+      "No. La provisionalidad no otorga derechos de carrera; estos se adquieren al superar el concurso y el periodo de prueba."
+     ],
+     "answer": 2,
+     "explanation": "Los derechos de carrera se adquieren por el mérito del concurso y la superación del periodo de prueba. La provisionalidad es una vinculación temporal y no confiere esos derechos."
+    },
+    {
+     "q": "¿Cuál es el propósito de la evaluación de competencias en el Decreto 1278?",
+     "options": [
+      "Reemplazar la evaluación del periodo de prueba de quien acaba de ser nombrado.",
+      "Permitir el ascenso de grado o la reubicación de nivel salarial, cuando el docente cumple los requisitos y la aprueba.",
+      "Decidir la promoción de los estudiantes al grado siguiente."
+     ],
+     "answer": 1,
+     "explanation": "La evaluación de competencias es el mecanismo para ascender de grado o reubicarse salarialmente. No sustituye el periodo de prueba ni evalúa a los estudiantes."
+    },
+    {
+     "q": "Un aspirante afirma que el Decreto 1278 de 2002 es un decreto reglamentario, porque lo expidió el Presidente. ¿Qué corrección es adecuada?",
+     "options": [
+      "Es un decreto ley: fue expedido por el Presidente en ejercicio de facultades extraordinarias y tiene fuerza de ley.",
+      "Es un acuerdo municipal, porque regula el nombramiento en cada entidad territorial.",
+      "Es una ley ordinaria expedida por el Congreso, y por eso no puede llamarse decreto."
+     ],
+     "answer": 0,
+     "explanation": "El 1278 es un decreto con fuerza de ley, expedido con facultades extraordinarias. No es un decreto reglamentario ordinario ni un acuerdo municipal."
+    },
+    {
+     "q": "Una docente supera el periodo de prueba y es inscrita en el escalafón. ¿Qué adquiere con esa inscripción?",
+     "options": [
+      "Los derechos de carrera docente, de acuerdo con el grado y el nivel que le correspondan.",
+      "La obligación de presentar de nuevo el concurso cada año para conservar el cargo.",
+      "El cargo de directivo docente, aunque haya concursado para docente de aula."
+     ],
+     "answer": 0,
+     "explanation": "Al aprobar el periodo de prueba, el docente ingresa a la carrera y se inscribe en el escalafón. No debe repetir el concurso cada año ni pasa automáticamente a un cargo directivo."
+    },
+    {
+     "q": "¿Quién evalúa el desempeño anual de un rector?",
+     "options": [
+      "Los estudiantes del establecimiento, mediante votación al final del año.",
+      "Su superior inmediato, no el propio rector ni los docentes a su cargo.",
+      "El mismo rector, mediante autoevaluación, que es la única evaluación válida."
+     ],
+     "answer": 1,
+     "explanation": "El desempeño anual del rector lo evalúa su superior inmediato. La autoevaluación o la opinión de los estudiantes no sustituyen esa evaluación."
+    },
+    {
+     "q": "Un profesional no licenciado termina el periodo de prueba sin acreditar que cursa o terminó un posgrado en educación o un programa de pedagogía. ¿Qué establece el Decreto 1278?",
+     "options": [
+      "No cumple el requisito exigido a los profesionales no licenciados para continuar e inscribirse en el escalafón.",
+      "Puede inscribirse en el grado 3, porque la falta de formación pedagógica se compensa con el título profesional.",
+      "Queda inscrito automáticamente en el grado 1, como si fuera normalista superior."
+     ],
+     "answer": 0,
+     "explanation": "Al terminar el periodo de prueba, el profesional no licenciado debe acreditar esa formación pedagógica o el posgrado en educación. No se compensa con el solo título profesional ni equivale a ser normalista superior."
+    }
+   ]
+  }
+ ]
+}

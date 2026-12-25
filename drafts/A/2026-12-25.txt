@@ -1,0 +1,241 @@
+## quimica-organica-y-biomoleculas
+Q: En una clase de química, la docente pregunta por qué existe una cantidad tan grande de compuestos orgánicos. ¿Qué característica del carbono lo explica mejor?
++ El carbono es tetravalente, puede unirse a otros átomos de carbono formando cadenas o anillos y establecer enlaces simples, dobles o triples.
+- El carbono solo forma enlaces iónicos con metales, lo que multiplica las sales orgánicas.
+- El carbono tiene un único electrón de valencia, por eso se combina con casi todos los elementos en proporción 1:1.
+E: La tetravalencia y la capacidad de concatenarse permiten al carbono formar estructuras muy variadas. No se limita a enlaces iónicos ni tiene un solo electrón de valencia: tiene cuatro.
+
+Q: Un estudiante clasifica el eteno (etileno) y afirma que es un alcano porque solo contiene carbono e hidrógeno. ¿Cuál es la corrección adecuada?
++ Es un alqueno, porque tiene un doble enlace entre átomos de carbono; los alcanos solo tienen enlaces simples.
+- Es un alquino, porque cualquier hidrocarburo con doble enlace pertenece a esa familia.
+- Es correcto: todos los hidrocarburos son alcanos, sin importar el tipo de enlace.
+E: Los alquenos se caracterizan por al menos un doble enlace carbono-carbono. Los alquinos tienen triple enlace, y no todos los hidrocarburos son alcanos.
+
+Q: En el laboratorio se compara el metano, el etano y el propano. ¿Qué tienen en común estos tres compuestos?
++ Son alcanos: hidrocarburos con enlaces simples carbono-carbono, de uno, dos y tres átomos de carbono.
+- Son alcoholes, porque sus nombres terminan en una vocal y contienen el grupo -OH.
+- Son ácidos carboxílicos, porque se obtienen siempre de la fermentación de azúcares.
+E: Metano, etano y propano son alcanos de uno, dos y tres carbonos. No contienen el grupo hidroxilo de los alcoholes ni el grupo carboxilo.
+
+Q: Una docente presenta la fórmula del etanol y pide identificar su grupo funcional. ¿Cuál es?
++ El grupo hidroxilo (-OH), característico de los alcoholes.
+- El grupo carboxilo (-COOH), característico de los ácidos carboxílicos.
+- El grupo amino (-NH₂), característico de las aminas.
+E: El etanol es un alcohol y su grupo funcional es el hidroxilo. El carboxilo corresponde a los ácidos carboxílicos y el amino a las aminas.
+
+Q: El vinagre contiene ácido acético. ¿Qué grupo funcional permite reconocerlo como ácido carboxílico?
++ El grupo carboxilo (-COOH).
+- El grupo carbonilo de una cetona, ubicado entre dos carbonos de la cadena.
+- El grupo éster, responsable de los aromas de muchas frutas.
+E: Los ácidos carboxílicos se reconocen por el grupo -COOH. Una cetona tiene un carbonilo interno y un éster tiene el grupo -COO- unido a cadenas carbonadas.
+
+Q: Unos estudiantes perciben olor a frutas al mezclar un alcohol con un ácido carboxílico en condiciones adecuadas. ¿Qué tipo de compuesto se forma principalmente y explica ese aroma?
++ Un éster.
+- Un alcano saturado.
+- Una amina.
+E: La reacción entre un alcohol y un ácido carboxílico produce un éster, y muchos ésteres tienen olores frutales. Los alcanos y las aminas no son el producto característico de esa reacción.
+
+Q: Dos compuestos tienen la misma fórmula molecular, C₂H₆O, pero uno es etanol y el otro es dimetiléter, con propiedades distintas. ¿Cómo se denominan?
++ Isómeros.
+- Isótopos.
+- Alótropos.
+E: Los isómeros tienen la misma fórmula molecular y distinta estructura. Los isótopos son átomos del mismo elemento con distinto número de neutrones, y los alótropos son formas distintas de un mismo elemento, como el grafito y el diamante.
+
+Q: En una práctica, al agregar lugol a un trozo de papa la muestra se torna azul oscuro. ¿Qué biomolécula se evidencia?
++ Almidón.
+- Una proteína.
+- Un lípido.
+E: El lugol reacciona con el almidón y produce una coloración azul oscura o violeta. Esa prueba no identifica proteínas ni lípidos.
+
+Q: ¿Cuál es la principal diferencia funcional entre el almidón y la celulosa, ambos polisacáridos de las plantas?
++ El almidón es reserva de energía, mientras que la celulosa cumple una función estructural en la pared celular.
+- El almidón forma la pared celular y la celulosa es la reserva de energía de los animales.
+- Ambos son lípidos de reserva y solo se diferencian por su color.
+E: El almidón almacena glucosa en las plantas y la celulosa da soporte a la pared celular. La celulosa no es la reserva energética animal, y ninguno de los dos es un lípido.
+
+Q: Un estudiante dice que la celulosa «no sirve» porque los humanos no la digerimos. ¿Qué precisión es más adecuada?
++ La celulosa es un carbohidrato estructural y, aunque no la digerimos, forma parte de la fibra alimentaria.
+- La celulosa es una proteína de la pared celular y por eso no aporta fibra.
+- La celulosa es un ácido nucleico que solo usan las bacterias del suelo.
+E: La celulosa es un polisacárido de la pared celular vegetal y constituye fibra. No es una proteína ni un ácido nucleico.
+
+Q: ¿Dónde almacenan principalmente los animales el exceso de glucosa en forma de polisacárido?
++ En forma de glucógeno, sobre todo en el hígado y el músculo.
+- En forma de celulosa, en la pared de sus células.
+- En forma de sacarosa, disuelta en la sangre.
+E: El glucógeno es el polisacárido de reserva de los animales. La celulosa es vegetal y estructural, y la sacarosa es un disacárido, no la forma principal de reserva animal.
+
+Q: Una docente pide clasificar la glucosa, la sacarosa y el almidón. ¿Cuál clasificación es correcta?
++ La glucosa es un monosacárido, la sacarosa es un disacárido y el almidón es un polisacárido.
+- La glucosa es un disacárido, la sacarosa es un monosacárido y el almidón es un lípido.
+- Las tres son aminoácidos porque aportan energía inmediata.
+E: La glucosa es la unidad simple, la sacarosa une glucosa y fructosa, y el almidón es un polímero de glucosa. Ninguna de las tres es un aminoácido.
+
+Q: ¿Por qué los lípidos, como los aceites, no se mezclan con el agua?
++ Porque son predominantemente no polares e hidrofóbicos.
+- Porque son sales iónicas que el agua descompone de inmediato.
+- Porque todos los lípidos son gases a temperatura ambiente.
+E: Los lípidos tienen largas cadenas hidrocarbonadas poco polares, por eso son insolubles en agua. No son sales iónicas ni gases en condiciones ordinarias.
+
+Q: En un modelo de membrana celular, ¿qué lípidos forman la bicapa?
++ Los fosfolípidos, con una cabeza hidrofílica y colas hidrofóbicas.
+- La celulosa, que se organiza en dos capas de azúcares.
+- Los ácidos nucleicos, que separan el interior del exterior celular.
+E: La bicapa de la membrana está formada principalmente por fosfolípidos. La celulosa es propia de la pared vegetal y los ácidos nucleicos almacenan información genética.
+
+Q: ¿Qué función cumplen principalmente los triglicéridos en el organismo?
++ Son una reserva de energía a largo plazo.
+- Transportan el oxígeno en la sangre, como la hemoglobina.
+- Almacenan la información genética de la célula.
+E: Los triglicéridos almacenan energía. El transporte de oxígeno corresponde a la hemoglobina y la información genética a los ácidos nucleicos.
+
+Q: Las proteínas están formadas por aminoácidos. ¿Qué enlace une a los aminoácidos entre sí?
++ El enlace peptídico.
+- El enlace glucosídico, propio de los polisacáridos.
+- El puente de hidrógeno entre bases nitrogenadas, que es el único enlace de las proteínas.
+E: Los aminoácidos se unen mediante enlaces peptídicos. El enlace glucosídico une monosacáridos, y los puentes de hidrógeno no son el enlace que forma la cadena de aminoácidos.
+
+Q: Al cocinar un huevo, la clara pasa de líquida y transparente a sólida y blanca. ¿Qué proceso explica mejor este cambio?
++ La desnaturalización de las proteínas por el calor, que altera su estructura y su función.
+- La conversión de las proteínas en almidón por pérdida de agua.
+- La formación de nuevos aminoácidos a partir del oxígeno del aire.
+E: El calor desnaturaliza las proteínas de la clara y cambia su estructura. No se transforman en almidón ni se crean aminoácidos nuevos a partir del aire.
+
+Q: Una enzima deja de funcionar cuando se somete a una temperatura muy alta. ¿Cuál es la explicación más adecuada?
++ La mayoría de las enzimas son proteínas y el calor excesivo puede desnaturalizarlas, de modo que pierden su forma y su actividad.
+- Las enzimas son lípidos que se evaporan por completo al calentarse.
+- Las enzimas se consumen en cada reacción, y el calor solo acelera ese consumo.
+E: El calor puede desnaturalizar las enzimas proteicas y hacerles perder su actividad. Las enzimas no son lípidos y, como catalizadores, no se consumen en la reacción.
+
+Q: ¿Cuál de las siguientes asociaciones entre proteína y función es correcta?
++ La hemoglobina transporta oxígeno y los anticuerpos participan en la defensa del organismo.
+- La hemoglobina almacena información genética y los anticuerpos forman la pared celular.
+- La hemoglobina es un carbohidrato de reserva y los anticuerpos son lípidos de membrana.
+E: La hemoglobina transporta oxígeno y los anticuerpos son proteínas de defensa. Ninguna de las dos almacena información genética ni es un carbohidrato o un lípido.
+
+Q: En una clase sobre biomoléculas, un estudiante afirma que el ADN y el ARN son lípidos porque están dentro de la célula. ¿Cuál es la corrección adecuada?
++ El ADN y el ARN son ácidos nucleicos, polímeros de nucleótidos que almacenan o transmiten información genética.
+- El ADN y el ARN son carbohidratos estructurales, como la celulosa.
+- El ADN y el ARN son proteínas formadas solo por aminoácidos.
+E: Los ácidos nucleicos son polímeros de nucleótidos relacionados con la información genética. No son lípidos, carbohidratos ni proteínas.
+
+## decreto-1290-de-2009-evaluacion-y-promocion-v3
+Q: Una docente entrega una prueba internacional tipo PISA como si fuera la única evaluación válida del aprendizaje de sus estudiantes. Según los ámbitos del Decreto 1290, ¿qué está dejando de lado?
++ Que la evaluación también tiene un ámbito nacional, con las pruebas Saber, y un ámbito institucional, que es la evaluación continua e integral que hace el colegio.
+- Que el único ámbito reconocido es el institucional, por lo que las pruebas externas no existen en el decreto.
+- Que la evaluación internacional reemplaza al SIEE y decide por sí sola la promoción de cada estudiante.
+E: El Decreto 1290 distingue los ámbitos internacional, nacional e institucional. La evaluación del aula no desaparece frente a una prueba externa, y una prueba internacional no sustituye el sistema institucional ni decide sola la promoción.
+
+Q: Al iniciar el año, una docente usa los resultados de diagnóstico para reconocer ritmos, intereses y estilos de aprendizaje de su grupo. ¿Con qué propósito de la evaluación institucional del Decreto 1290 se relaciona esta acción?
++ Identificar las características personales, intereses, ritmos de desarrollo y estilos de aprendizaje para valorar sus avances.
+- Fijar un porcentaje máximo de estudiantes que pueden reprobar el año.
+- Reemplazar los informes a los padres por una sola prueba externa.
+E: Uno de los propósitos de la evaluación es identificar características, ritmos y estilos de aprendizaje. El decreto no fija un tope de reprobación ni elimina los informes a las familias.
+
+Q: Después de un periodo, el consejo académico revisa los resultados para ajustar las estrategias de enseñanza. ¿Qué propósito de la evaluación institucional se evidencia?
++ Suministrar información que permita consolidar o reorientar los procesos educativos relacionados con el desarrollo integral del estudiante.
+- Determinar la sanción disciplinaria de los estudiantes con desempeño bajo.
+- Establecer la escala salarial de los docentes según los resultados del grupo.
+E: La evaluación aporta información para consolidar o reorientar los procesos educativos. No es un mecanismo disciplinario ni define la escala salarial docente.
+
+Q: Una institución quiere usar la evaluación para decidir si un estudiante pasa al grado siguiente y, al mismo tiempo, para alimentar su plan de mejoramiento. ¿Cómo se entiende esto desde el Decreto 1290?
++ Ambos son propósitos de la evaluación: determinar la promoción de los estudiantes y aportar información para el plan de mejoramiento institucional.
+- Solo la promoción es un propósito válido; el plan de mejoramiento no se relaciona con la evaluación.
+- La promoción la decide únicamente una prueba nacional, y el colegio no puede usar sus propios resultados.
+E: Entre los propósitos de la evaluación están determinar la promoción y aportar al plan de mejoramiento. El colegio sí usa su evaluación institucional para la promoción, según su SIEE.
+
+Q: Un colegio aplica una escala de 1 a 10 y debe reportar resultados de un estudiante que se traslada. ¿Qué debe garantizar respecto de la escala nacional?
++ Que su escala institucional tenga una equivalencia con la escala nacional de desempeños superior, alto, básico y bajo.
+- Que abandone su escala interna y use únicamente números del 1 al 100 definidos por el Ministerio.
+- Que el estudiante sea evaluado de nuevo desde cero, porque las escalas institucionales no pueden convertirse.
+E: El SIEE define la escala institucional y su equivalencia con la escala nacional. El decreto no impone una escala numérica única ni obliga a reiniciar la evaluación del estudiante trasladado.
+
+Q: Un estudiante supera ampliamente los desempeños esperados, con calidad y alcance destacados en las actividades propuestas. ¿Qué desempeño de la escala nacional describe mejor esta situación?
++ Desempeño superior.
+- Desempeño básico.
+- Desempeño bajo.
+E: El desempeño superior corresponde a quien supera ampliamente los desempeños esperados. El básico indica la superación de los desempeños necesarios, y el bajo, que no se superaron.
+
+Q: Una estudiante cumple los desempeños esperados y realiza actividades de refuerzo cuando las necesita, sin superarlos de manera amplia. ¿Qué valoración de la escala nacional es la más cercana?
++ Desempeño alto.
+- Desempeño bajo.
+- Desempeño superior, porque cualquier refuerzo indica excelencia.
+E: El desempeño alto se asocia con alcanzar los desempeños esperados. El bajo corresponde a no superar los desempeños necesarios, y el superior exige superarlos ampliamente.
+
+Q: El consejo académico recomienda la promoción anticipada de un estudiante con rendimiento superior durante el primer periodo, y los padres están de acuerdo. ¿Quién decide y cómo queda constancia?
++ El consejo directivo decide y la decisión se consigna en su acta.
+- El docente de grupo decide solo y la registra en el observador del estudiante.
+- La secretaría de educación decide y la comunica por resolución al día siguiente.
+E: En la promoción anticipada, el consejo académico recomienda, previo consentimiento de los padres, y el consejo directivo decide dejando constancia en el acta.
+
+Q: Un estudiante no fue promovido el año anterior. En el primer periodo del nuevo año demuestra que superó las dificultades que tenía. ¿Qué debe prever el SIEE?
++ La promoción de quienes no fueron promovidos el año anterior, cuando demuestran la superación de esas dificultades.
+- La repetición obligatoria de todo el año, aunque el estudiante ya haya superado las dificultades.
+- La promoción automática al terminar el primer periodo, sin valorar el desempeño.
+E: El Decreto 1290 pide que el SIEE contemple la promoción de estudiantes no promovidos el año anterior cuando superan sus dificultades. No impone repetir el año en todos los casos ni una promoción automática sin valoración.
+
+Q: Una institución afirma que el Decreto 1290 le obliga a reprobar como máximo al 5 % de sus estudiantes. ¿Qué se puede afirmar?
++ Es incorrecto: el Decreto 1290 no fija un porcentaje máximo de estudiantes reprobados; los criterios de promoción los define cada establecimiento en su SIEE.
+- Es correcto: el decreto mantiene el tope de reprobación del Decreto 230 de 2002.
+- Es correcto solo en los colegios privados, que sí tienen un cupo nacional de reprobación.
+E: El Decreto 1290 dejó atrás el esquema de porcentaje máximo de reprobación y permite que cada establecimiento defina sus criterios de promoción en el SIEE.
+
+Q: Al definir la promoción, un colegio incluye en su SIEE el porcentaje de asistencia que exigirá. ¿Es esto coherente con el Decreto 1290?
++ Sí. Cada establecimiento define en su SIEE los criterios de promoción y el porcentaje de asistencia.
+- No. El porcentaje de asistencia lo fija siempre el ICFES en las pruebas Saber.
+- No. La asistencia no puede relacionarse con la promoción en ningún caso.
+E: El decreto asigna al establecimiento la definición de los criterios de promoción y del porcentaje de asistencia exigido, dentro de su SIEE.
+
+Q: Los padres preguntan qué deben encontrar en el informe periódico de evaluación de sus hijos. ¿Qué debe incluir, de acuerdo con el sentido del Decreto 1290?
++ Una descripción de fortalezas y dificultades, recomendaciones y la valoración según la escala institucional y su equivalencia nacional.
+- Únicamente el puesto que ocupa el estudiante entre sus compañeros.
+- Solo la firma del rector, sin información sobre el proceso de aprendizaje.
+E: Los informes deben dar cuenta del proceso, con fortalezas, dificultades y recomendaciones, y expresar la valoración de forma comprensible y equivalente a la escala nacional. No se reducen a un ranking ni a una firma.
+
+Q: Un estudiante pide conocer el SIEE y recibir explicación oportuna sobre sus resultados. ¿Cómo se clasifica esta solicitud?
++ Como ejercicio de derechos del estudiante frente a la evaluación.
+- Como un deber exclusivo de los padres, que el estudiante no puede ejercer.
+- Como una falta, porque el estudiante no debe conocer los criterios con los que se le evalúa.
+E: Entre los derechos de los estudiantes está conocer el SIEE y los resultados de su evaluación, y recibir respuesta a sus inquietudes. No es una falta ni un derecho reservado solo a los padres.
+
+Q: Una docente recuerda a sus estudiantes que deben cumplir los compromisos académicos y atender las recomendaciones de mejoramiento. ¿A qué se refiere?
++ A deberes de los estudiantes frente al proceso de evaluación.
+- A funciones exclusivas del consejo directivo.
+- A requisitos de inscripción en el concurso docente.
+E: El Decreto 1290 establece deberes de los estudiantes, como cumplir sus compromisos y las recomendaciones para mejorar. No son funciones del consejo directivo ni requisitos del concurso.
+
+Q: Una familia solicita acompañamiento para comprender el proceso evaluativo de su hijo. ¿Qué reconoce el Decreto 1290 en este caso?
++ El derecho de los padres a recibir información y acompañamiento sobre la evaluación de sus hijos.
+- La obligación de los padres de diseñar ellos mismos el SIEE.
+- La prohibición de que los padres conozcan los criterios de evaluación.
+E: Los padres tienen derecho a conocer el sistema de evaluación, recibir informes y ser acompañados. No les corresponde diseñar solos el SIEE, y los criterios deben ser conocidos por la comunidad.
+
+Q: Un establecimiento no promovió a un estudiante y considera que con esa decisión termina su responsabilidad. ¿Qué debe hacer, según el sentido del Decreto 1290?
++ Garantizar estrategias de apoyo y seguimiento para que el estudiante pueda superar sus dificultades.
+- Retirar al estudiante de la institución al finalizar el año, sin ofrecerle apoyos.
+- Cambiar la valoración a desempeño básico para evitar el registro de la no promoción.
+E: La no promoción no cierra el acompañamiento: el establecimiento debe prever apoyos para quienes presentan dificultades. No corresponde expulsar al estudiante ni alterar la valoración para ocultar el resultado.
+
+Q: El Ministerio de Educación y las secretarías tienen responsabilidades frente al Decreto 1290. ¿Cuál corresponde a la secretaría de educación de la entidad territorial certificada?
++ Hacer seguimiento a la aplicación del decreto en los establecimientos de su jurisdicción y orientar su implementación.
+- Redactar y aprobar el SIEE de cada colegio, reemplazando al consejo directivo.
+- Calificar directamente a todos los estudiantes de básica y media.
+E: Las secretarías acompañan, orientan y hacen seguimiento a la evaluación institucional en su territorio. No sustituyen al establecimiento en la definición del SIEE ni califican a los estudiantes.
+
+Q: Un colegio incorpora el SIEE al Proyecto Educativo Institucional después de definirlo y aprobarlo. ¿Qué paso del proceso de creación del SIEE se está cumpliendo?
++ La incorporación del SIEE al PEI, luego de su definición, socialización y aprobación.
+- La eliminación del PEI, porque el SIEE lo reemplaza por completo.
+- La entrega del SIEE al ICFES para que este decida la promoción de cada estudiante.
+E: El SIEE se define, se socializa, se aprueba, se incorpora al PEI y se divulga a la comunidad. No reemplaza el PEI ni traslada la promoción al ICFES.
+
+Q: En una clase de Ciencias Naturales, la docente usa la evaluación solo para poner una nota final y no informa a los estudiantes qué deben mejorar. Desde el Decreto 1290, ¿qué carácter de la evaluación se desconoce?
++ Su carácter formativo, continuo e integral, orientado a mejorar el aprendizaje y no solo a calificar.
+- Su carácter sancionatorio, porque la evaluación debe usarse ante todo para castigar el bajo rendimiento.
+- Su carácter externo, porque solo las pruebas internacionales pueden retroalimentar al estudiante.
+E: La evaluación institucional debe ser continua, integral y formativa, y servir para reorientar el aprendizaje. No es un instrumento de castigo ni depende únicamente de pruebas externas.
+
+Q: Una institución atiende a un estudiante con discapacidad y ajusta los instrumentos de evaluación de acuerdo con los apoyos definidos para él. ¿Cómo se relaciona esta práctica con la evaluación del aprendizaje?
++ Es coherente con una evaluación integral que reconoce las características del estudiante y le permite demostrar lo aprendido con los apoyos pertinentes.
+- Es contraria al Decreto 1290, porque todos los estudiantes deben presentar exactamente el mismo instrumento, sin ajustes.
+- Solo es válida si el estudiante renuncia a los apoyos antes de ser evaluado.
+E: Valorar el aprendizaje teniendo en cuenta las características y los apoyos del estudiante es coherente con una evaluación integral y con la educación inclusiva. No se exige un único instrumento idéntico ni renunciar a los apoyos.
