@@ -1,0 +1,241 @@
+## repaso-s6-1
+Q: En un laboratorio, un grupo golpea un diapasón y lo acerca a una cubeta con agua. Se observan ondas en la superficie. ¿Qué conclusión integra mejor lo observado con la naturaleza del sonido?
++ El sonido es una onda mecánica que se produce por vibraciones y necesita un medio material para propagarse.
+- El sonido es una onda electromagnética que viaja mejor en el vacío que en el agua.
+- El sonido no es una onda, porque solo se propaga cuando hay luz visible en el laboratorio.
+E: El diapasón vibra y transmite esa vibración al aire y al agua, lo que muestra que el sonido es mecánico y requiere medio. No es electromagnético ni depende de la luz.
+
+Q: Dos estudiantes escuchan la misma nota musical, pero uno dice que la oye más fuerte. Si la frecuencia es igual, ¿qué propiedad de la onda explica esa diferencia de intensidad percibida?
++ La amplitud: una mayor amplitud se asocia con un sonido de mayor intensidad.
+- La longitud de onda: una onda más larga siempre se percibe como más aguda.
+- El periodo: un periodo menor cambia solo el timbre y no la intensidad.
+E: Con la misma frecuencia, la intensidad depende de la amplitud. La longitud de onda y el periodo se relacionan con la frecuencia y el tono, no con que el sonido se oiga más fuerte.
+
+Q: Una docente hace sonar un parlante dentro de una campana de la que se extrae el aire. El sonido casi desaparece, aunque el parlante sigue vibrando. ¿Qué explica este resultado?
++ Al disminuir el medio material, las ondas sonoras no pueden transmitirse con la misma facilidad.
+- El vacío aumenta la frecuencia del sonido hasta volverlo inaudible para el oído humano.
+- El parlante deja de producir vibraciones cuando la presión baja, aunque se vea moverse.
+E: El sonido necesita un medio para propagarse; al extraer el aire, la transmisión se debilita. El vacío no convierte el sonido en una frecuencia inaudible ni impide que el parlante vibre.
+
+Q: En una actividad de salud escolar se comparan bacterias, hongos y virus. Un estudiante afirma que los tres son células procariotas. ¿Cuál es la corrección más precisa?
++ Las bacterias son procariotas, los hongos son eucariotas y los virus no son células.
+- Los tres son eucariotas porque todos tienen núcleo definido y orgánulos membranosos.
+- Los virus son procariotas porque se reproducen solos fuera de cualquier célula huésped.
+E: Las bacterias carecen de núcleo definido, los hongos sí lo tienen y los virus son entidades acelulares que dependen de una célula para replicarse. Ninguna de las otras afirmaciones describe correctamente a los tres grupos.
+
+Q: Después de una gripe, un estudiante pide antibiótico porque "mata los microbios". ¿Qué orientación científica es adecuada?
++ La gripe es causada por un virus, y los antibióticos actúan sobre bacterias, no sobre virus.
+- Cualquier antibiótico elimina virus y bacterias por igual si se toma durante varios días.
+- La gripe la produce un hongo, por lo que solo sirven los antimicóticos de uso libre.
+E: Los antibióticos se usan frente a infecciones bacterianas. La gripe es viral, así que un antibiótico no la cura; tampoco es una infección por hongos.
+
+Q: En una vereda se habla de prevenir enfermedades transmitidas por el agua. ¿Qué práctica integra mejor microbiología y educación ambiental?
++ Proteger las fuentes de agua, tratarla o hervirla y lavarse las manos antes de consumir alimentos.
+- Dejar el agua estancada cerca de las viviendas para que los microorganismos se sedimenten solos.
+- Usar antibióticos de manera preventiva todos los días, aunque no haya síntomas.
+E: La prevención combina cuidado de las fuentes, tratamiento del agua e higiene. El agua estancada favorece vectores y contaminación, y el uso preventivo de antibióticos favorece resistencia sin ser una medida ambiental adecuada.
+
+Q: Un grupo encierra cierta cantidad de gas en un recipiente y, manteniendo la temperatura constante, reduce el volumen a la mitad. ¿Qué ocurre con la presión si el gas se comporta como ideal?
++ La presión se duplica, porque a temperatura constante presión y volumen son inversamente proporcionales.
+- La presión se reduce a la mitad, porque presión y volumen aumentan o disminuyen juntos.
+- La presión no cambia, porque solo la temperatura puede modificar la presión de un gas.
+E: Según la ley de Boyle, a temperatura y cantidad de gas constantes, al reducir el volumen a la mitad la presión se duplica. La relación no es directa, y la temperatura no es la única variable que afecta la presión.
+
+Q: Se calienta un globo flexible con aire, a presión aproximadamente constante. El globo aumenta de volumen. ¿Qué ley de los gases describe mejor este comportamiento?
++ La ley de Charles: a presión constante, el volumen de un gas aumenta cuando aumenta su temperatura absoluta.
+- La ley de Boyle: a temperatura constante, el volumen aumenta cuando aumenta la presión.
+- La ley de conservación de la masa: el volumen crece porque se crean nuevas moléculas de aire.
+E: Si la presión se mantiene y la temperatura sube, el volumen aumenta, como describe Charles. Boyle exige temperatura constante, y calentar no crea moléculas nuevas.
+
+Q: En un problema de gases, un estudiante usa 27 °C directamente en la ecuación de estado. ¿Qué corrección debe hacer?
++ Convertir la temperatura a kelvin: 27 °C equivalen a 300 K, porque las leyes de los gases usan temperatura absoluta.
+- Dejar 27 °C, porque la escala Celsius y la kelvin tienen el mismo cero y dan el mismo resultado.
+- Multiplicar 27 °C por la presión, porque la temperatura en Celsius ya es absoluta.
+E: La ecuación de los gases ideales requiere temperatura absoluta. Se suma 273 al valor en grados Celsius, de modo que 27 °C son 300 K. Las dos escalas no comparten el cero.
+
+Q: Una estudiante coloca un lápiz frente a un espejo plano y observa su imagen. ¿Qué características tiene esa imagen?
++ Es virtual, derecha y del mismo tamaño que el objeto.
+- Es real, invertida y de mayor tamaño que el objeto.
+- Es real, derecha y se puede proyectar sobre una pantalla detrás del espejo.
+E: El espejo plano forma una imagen virtual, derecha y de igual tamaño, ubicada detrás del espejo. No es real ni se proyecta sobre una pantalla.
+
+Q: Al pasar de aire a agua, un rayo de luz cambia de dirección. ¿Qué fenómeno ocurre y cuál es su causa?
++ Refracción, porque la luz cambia de rapidez al pasar de un medio a otro.
+- Reflexión, porque la luz rebota y regresa siempre al mismo medio sin cambiar de rapidez.
+- Difracción, porque la luz se detiene por completo al tocar la superficie del agua.
+E: La refracción es el cambio de dirección asociado al cambio de rapidez de la luz al pasar entre medios. La reflexión devuelve la luz al medio de origen, y la luz no se detiene al entrar al agua.
+
+Q: En clase se usa una lupa, que es una lente convergente, para observar una hoja cercana. ¿Qué hace esta lente con los rayos que la atraviesan?
++ Los desvía hacia el eje óptico, de modo que pueden converger en un punto.
+- Los separa del eje óptico, de modo que siempre divergen y nunca forman imagen.
+- Los absorbe por completo, de modo que la hoja se ve solo por el calor de la lente.
+E: Una lente convergente hace que los rayos se acerquen al eje óptico. Una lente divergente los separa, y la lupa no funciona absorbiendo la luz.
+
+Q: Un docente pide a sus estudiantes diseñar una prueba para saber si la luz de una linterna se refleja igual en un espejo y en una cartulina negra. ¿Qué competencia científica se está promoviendo principalmente?
++ La indagación, porque los estudiantes formulan un procedimiento para obtener y contrastar evidencia.
+- La memorización de definiciones, porque basta repetir la palabra reflexión sin observar nada.
+- La copia del resultado del docente, porque la indagación consiste en reproducir una conclusión ya dada.
+E: Diseñar una prueba para contrastar una pregunta es propio de la indagación. Memorizar o copiar una conclusión no implica producir ni analizar evidencia.
+
+Q: En una evaluación de Ciencias Naturales, se pide explicar por qué una planta en un lugar oscuro amarillea, usando lo aprendido sobre fotosíntesis. ¿Qué se evalúa principalmente?
++ El uso comprensivo del conocimiento científico, porque el estudiante aplica un concepto para interpretar una situación.
+- Solo la velocidad de escritura, porque la explicación no requiere relacionar conceptos.
+- La opinión personal sin sustento, porque en ciencias no se espera usar evidencias ni modelos.
+E: Aplicar un concepto científico para dar sentido a un fenómeno corresponde al uso comprensivo del conocimiento. No se trata de velocidad ni de una opinión sin sustento.
+
+Q: Una institución quiere que la evaluación en Ciencias Naturales muestre si los estudiantes indagan, explican y usan el conocimiento. ¿Qué instrumento es más coherente con ese propósito?
++ Una situación problema que pida plantear preguntas, analizar datos y justificar conclusiones.
+- Un cuestionario que solo pida repetir definiciones textuales del cuaderno.
+- Una lista de asistencia, porque la presencia en clase demuestra por sí sola las competencias científicas.
+E: Las competencias científicas se evidencian cuando el estudiante pregunta, analiza y justifica. Repetir definiciones o registrar asistencia no muestra ese desempeño.
+
+Q: Un estudiante dice que todos los compuestos con carbono son orgánicos y que el dióxido de carbono es una proteína. ¿Cuál es la precisión adecuada?
++ No todo compuesto con carbono se clasifica igual: el CO₂ suele tratarse como inorgánico, y las proteínas son biomoléculas formadas por aminoácidos.
+- Todo compuesto con carbono es una proteína, porque las proteínas son la única biomolécula existente.
+- El dióxido de carbono es un lípido, porque los lípidos son gases a temperatura ambiente.
+E: Hay compuestos con carbono considerados inorgánicos, como el CO₂. Las proteínas están formadas por aminoácidos y no son la única clase de biomolécula; el CO₂ no es un lípido.
+
+Q: En una práctica se añade saliva a un poco de almidón y, después de un tiempo, la prueba de yodo deja de dar el color característico. ¿Qué explicación es más adecuada?
++ Una enzima de la saliva, la amilasa, hidroliza el almidón y por eso disminuye su presencia.
+- El yodo se evapora siempre que hay saliva, sin que cambie el almidón.
+- La saliva convierte el almidón en una proteína, y por eso el yodo ya no lo reconoce.
+E: La amilasa salival degrada el almidón. El cambio no se debe a que el yodo se evapore ni a una conversión del almidón en proteína.
+
+Q: Se comparan glucosa, almidón y celulosa. ¿Qué tienen en común estas sustancias?
++ Son carbohidratos: la glucosa es un monosacárido y el almidón y la celulosa son polisacáridos formados por unidades de glucosa.
+- Son lípidos, porque todos los carbohidratos almacenan energía en forma de grasas.
+- Son ácidos nucleicos, porque su función principal es guardar la información genética.
+E: Glucosa, almidón y celulosa son carbohidratos. No son lípidos ni ácidos nucleicos, aunque estos últimos sí almacenan información genética.
+
+Q: Una docente integra ondas, óptica y evaluación: pide explicar por qué un eco permite estimar una distancia y cómo se comprobaría. ¿Qué respuesta del estudiante muestra mejor comprensión?
++ El eco es sonido reflejado; midiendo el tiempo de ida y vuelta y conociendo la rapidez del sonido se puede estimar la distancia, y el procedimiento puede repetirse para contrastar el resultado.
+- El eco es luz reflejada en el vacío; la distancia se estima solo por el color del sonido.
+- El eco demuestra que el sonido no necesita medio; por eso el tiempo de regreso no aporta información.
+E: El eco es la reflexión del sonido. Con el tiempo de ida y vuelta y la rapidez del sonido se estima la distancia, y repetir la medición permite contrastar. El eco no es luz ni prueba que el sonido viaje sin medio.
+
+Q: En un proyecto ambiental, los estudiantes relacionan microorganismos del suelo, descomposición de materia orgánica y ciclo de nutrientes. ¿Qué conclusión es científicamente adecuada?
++ Muchos microorganismos descomponen la materia orgánica y devuelven nutrientes al suelo, lo que sostiene a otros seres vivos.
+- Los microorganismos del suelo solo causan enfermedades y no participan en los ciclos de la materia.
+- La descomposición elimina para siempre los nutrientes, por lo que el suelo queda sin posibilidad de sostener plantas.
+E: Los descomponedores transforman la materia orgánica y reciclan nutrientes. No todos los microorganismos del suelo son patógenos, y la descomposición no hace desaparecer los nutrientes de manera definitiva.
+
+## repaso-s6-2
+Q: Una aspirante revisa las etapas del concurso docente y confunde la inscripción con el nombramiento. ¿Cuál es el orden lógico de un proceso de selección por mérito?
++ Convocatoria e inscripción, verificación de requisitos, aplicación de pruebas, valoración de antecedentes, conformación de la lista de elegibles y nombramiento en periodo de prueba.
+- Nombramiento inmediato al inscribirse, y solo después se aplican las pruebas si la persona lo solicita.
+- Valoración de antecedentes antes de existir convocatoria, seguida de la inscripción cuando ya hay lista de elegibles.
+E: El concurso avanza desde la convocatoria y la inscripción hasta las pruebas, los antecedentes, la lista de elegibles y el nombramiento en periodo de prueba. Inscribirse no equivale a ser nombrado, y los antecedentes no se valoran antes de la convocatoria.
+
+Q: En una guía de estudio se afirma que superar las pruebas del concurso garantiza de inmediato un cargo en propiedad. ¿Cuál es la precisión correcta?
++ Los resultados permiten avanzar en el proceso y, si corresponde, integrar la lista de elegibles; el nombramiento y la superación del periodo de prueba son momentos posteriores.
+- Quien presenta las pruebas queda nombrado en propiedad desde el día de la aplicación, sin lista de elegibles.
+- La lista de elegibles solo sirve para cursos de formación y no tiene relación con la provisión de cargos.
+E: Las pruebas son una etapa, no el nombramiento. La lista de elegibles se usa para proveer cargos, y el periodo de prueba viene después del nombramiento.
+
+Q: Un docente explica que el concurso busca proveer cargos de carrera docente mediante mérito. ¿Qué principio se refuerza con esa explicación?
++ El ingreso y el ascenso deben basarse en el mérito, la igualdad y la publicidad del proceso, no en criterios ajenos a la evaluación.
+- El cargo se asigna por orden de llegada a la institución, sin pruebas ni verificación de requisitos.
+- El mérito se reemplaza por la antigüedad informal, aunque la persona no participe en el concurso.
+E: El concurso de méritos busca seleccionar con criterios públicos de mérito e igualdad. El orden de llegada o la antigüedad informal no sustituyen ese proceso.
+
+Q: Según la Ley 115 de 1994, la educación es un derecho de la persona y un servicio público con función social. ¿Qué implica esa definición en la práctica escolar?
++ La escuela debe contribuir a formar personas y a atender necesidades sociales, y el Estado, la sociedad y la familia tienen responsabilidades en ese servicio.
+- La educación es un asunto exclusivamente privado, sin función social ni responsabilidad del Estado.
+- El servicio educativo solo consiste en expedir certificados, sin propósitos de formación.
+E: La Ley 115 reconoce la educación como derecho y como servicio público con función social. No es un asunto solo privado ni se reduce a expedir certificados.
+
+Q: Una rectora quiere retirar Tecnología e Informática del plan de estudios porque "no es área obligatoria". ¿Qué establece la Ley 115 sobre las áreas obligatorias y fundamentales?
++ Tecnología e informática es una de las áreas obligatorias y fundamentales, por lo que no puede eliminarse del plan de estudios por esa razón.
+- Solo matemáticas y lenguaje son áreas obligatorias, y las demás son optativas en todos los niveles.
+- Las áreas obligatorias las define cada familia, y la institución no tiene un listado legal de referencia.
+E: El artículo 23 de la Ley 115 incluye tecnología e informática entre las áreas obligatorias y fundamentales. No se limita a matemáticas y lenguaje, ni queda a decisión individual de cada familia.
+
+Q: Al planear un proyecto sobre democracia y Constitución, una docente pregunta si ese contenido tiene respaldo en la Ley 115. ¿Cuál es la respuesta adecuada?
++ Sí: el estudio de la Constitución y la instrucción cívica hacen parte de la enseñanza obligatoria prevista en la ley.
+- No: la Constitución solo puede estudiarse en la universidad, fuera de la educación básica y media.
+- Sí, pero únicamente como actividad extracurricular voluntaria, sin relación con la enseñanza obligatoria.
+E: La Ley 115 incluye el estudio de la Constitución y la instrucción cívica entre las enseñanzas obligatorias. No está reservado a la universidad ni es solo una actividad voluntaria.
+
+Q: Un colegio define su sistema institucional de evaluación y afirma que el Decreto 1290 de 2009 le impide tener criterios propios. ¿Cuál es la lectura correcta?
++ El decreto establece la evaluación del aprendizaje y la promoción, y cada establecimiento define y adopta su sistema institucional de evaluación de acuerdo con esas reglas.
+- El decreto entrega a cada familia la redacción del sistema de evaluación, sin participación de la institución.
+- El decreto prohíbe cualquier sistema institucional y obliga a usar una única prueba nacional para promover.
+E: El Decreto 1290 regula la evaluación y la promoción, y asigna al establecimiento la definición de su sistema institucional de evaluación. No lo redactan las familias ni se reemplaza por una sola prueba nacional.
+
+Q: En un informe periódico, una familia encuentra desempeños descritos como superior, alto, básico y bajo. ¿A qué corresponde esa escala?
++ A la escala de valoración nacional del Decreto 1290 de 2009, con la que se expresan los desempeños de los estudiantes.
+- A una escala internacional de idiomas, que no se usa para informar la evaluación escolar en Colombia.
+- A una clasificación de cargos docentes, usada solo para el escalafón y no para los estudiantes.
+E: El Decreto 1290 establece la escala nacional: desempeño superior, alto, básico y bajo. No es una escala de idiomas ni una clasificación de cargos docentes.
+
+Q: Un estudiante no fue promovido y la institución considera cerrado el acompañamiento. ¿Qué orientación es coherente con el sentido de la evaluación y la promoción?
++ La evaluación debe servir para identificar dificultades y ofrecer estrategias de apoyo, no solo para registrar que el estudiante no fue promovido.
+- La no promoción elimina el deber de hacer seguimiento, porque la evaluación termina cuando se asigna la valoración final.
+- El acompañamiento solo procede si el estudiante obtuvo desempeño superior, pues en ese caso hay más posibilidades de mejora.
+E: La evaluación tiene un propósito formativo: reconocer avances y dificultades y orientar apoyos. La no promoción no cierra ese deber, y el apoyo no se reserva a quienes ya tienen desempeño superior.
+
+Q: Una docente parte de lo que sus estudiantes ya saben, plantea un reto un poco más avanzado y ofrece ayudas que luego retira. ¿Qué idea del aprendizaje está aplicando?
++ La zona de desarrollo próximo: el aprendizaje avanza con mediación entre lo que el estudiante hace solo y lo que logra con apoyo.
+- El condicionamiento por castigo, porque retirar las ayudas busca sancionar el error.
+- La memorización mecánica, porque el reto consiste en repetir información sin comprenderla.
+E: Partir del conocimiento previo y mediar hasta que el estudiante actúe con mayor autonomía se relaciona con la zona de desarrollo próximo de Vygotsky. No es un castigo ni una repetición mecánica.
+
+Q: En clase, los estudiantes construyen explicaciones a partir de experiencias, preguntas y contraste de ideas, en lugar de recibir solo definiciones terminadas. ¿Qué modelo de aprendizaje describe mejor esta práctica?
++ Un enfoque constructivista, en el que el estudiante elabora conocimiento relacionando lo nuevo con lo que ya sabe.
+- Un enfoque en el que el estudiante es un receptor pasivo y el aprendizaje es solo copia fiel de lo dicho por el docente.
+- Un enfoque que excluye la interacción, porque construir conocimiento impide conversar o contrastar ideas.
+E: El constructivismo entiende el aprendizaje como construcción activa de significados. No reduce al estudiante a receptor pasivo ni excluye la interacción.
+
+Q: Un grupo aprende en una plataforma compartida, consulta recursos en distintos momentos y conversa con compañeros fuera del aula física. ¿Qué rasgo del aprendizaje en entornos conectados se observa?
++ El aprendizaje puede ocurrir en distintos espacios y tiempos, apoyado en interacción y recursos digitales, y no solo dentro del salón en un horario único.
+- El aprendizaje conectado exige que todos estén en el mismo lugar y a la misma hora, sin recursos digitales.
+- El uso de una plataforma elimina la necesidad de orientar, retroalimentar o proponer propósitos de aprendizaje.
+E: Los entornos conectados y ubicuos permiten aprender en diversos espacios y tiempos. No exigen coincidir siempre en el aula, y la mediación docente sigue siendo necesaria.
+
+Q: Después de una actividad, la docente devuelve comentarios que indican qué logró cada estudiante, qué puede mejorar y cómo hacerlo. ¿Qué tipo de evaluación y retroalimentación se evidencia?
++ Evaluación formativa, porque la información se usa para orientar el aprendizaje y no solo para asignar una nota.
+- Evaluación exclusivamente sumativa, porque todo comentario posterior a una actividad sirve solo para certificar.
+- Evaluación sin criterios, porque la retroalimentación útil no debe decir qué mejorar ni cómo hacerlo.
+E: La retroalimentación que orienta el siguiente paso es propia de la evaluación formativa. No todo comentario es solo sumativo, y una buena retroalimentación se apoya en criterios.
+
+Q: Antes de un proyecto, el docente comparte una rúbrica con los niveles de desempeño y los criterios. ¿Cuál es el beneficio principal de hacerlo?
++ Los estudiantes conocen qué se espera, pueden autorregular su trabajo y comprenden mejor la valoración posterior.
+- La rúbrica sirve únicamente para que el docente calcule la nota final, sin orientar el proceso.
+- Compartir la rúbrica impide evaluar, porque los criterios deben permanecer ocultos hasta entregar la nota.
+E: Una rúbrica compartida hace visibles los criterios y favorece la autorregulación. No es solo un instrumento de nota final, y ocultar los criterios dificulta que el estudiante mejore.
+
+Q: Una estudiante recibe una nota sin comentarios y pregunta cómo mejorar. ¿Qué respuesta docente es más formativa?
++ Explicar, con base en los criterios, qué evidencias muestran avance y qué acciones concretas puede realizar para mejorar.
+- Indicar que la nota ya resume todo y que no hace falta explicar los criterios.
+- Cambiar la nota sin revisar el trabajo, para evitar conversar sobre el desempeño.
+E: La retroalimentación formativa relaciona el desempeño con los criterios y propone cómo avanzar. La nota sola no orienta la mejora, y cambiarla sin análisis no explica el proceso.
+
+Q: El consejo académico revisa casos de promoción y los criterios del sistema institucional de evaluación. ¿Qué debe orientar esa revisión según el sentido del Decreto 1290?
++ Los criterios de evaluación y promoción definidos y adoptados por el establecimiento, aplicados de manera conocida y coherente con el proceso de cada estudiante.
+- La decisión personal de un solo docente, aunque contradiga el sistema institucional ya adoptado.
+- Un porcentaje fijo de reprobados decidido al final del año, sin mirar los desempeños.
+E: La promoción se decide con los criterios del sistema institucional de evaluación. No depende de una decisión aislada contraria a ese sistema ni de una cuota de reprobación.
+
+Q: Una familia pide conocer cómo se evalúa a su hijo y recibir información oportuna sobre sus resultados. ¿Qué derecho se relaciona con esa solicitud?
++ Conocer el sistema institucional de evaluación y recibir información clara y oportuna sobre el proceso evaluativo.
+- Exigir que se modifiquen las valoraciones sin revisar evidencias, porque la familia define la escala nacional.
+- Impedir que la institución informe resultados, porque la evaluación es reservada y no se comunica.
+E: El Decreto 1290 reconoce que estudiantes y familias deben conocer el sistema de evaluación y recibir información sobre los resultados. Eso no significa cambiar valoraciones sin evidencias ni ocultar la información.
+
+Q: Al cierre del año, una institución revisa si sus informes permiten a las familias comprender fortalezas, dificultades y recomendaciones. ¿Qué propósito de la evaluación se está cuidando?
++ Informar el proceso de aprendizaje para que estudiantes y familias puedan comprenderlo y acompañarlo.
+- Limitar el informe a un número, porque las recomendaciones no hacen parte de la evaluación.
+- Usar el informe solo para comparar públicamente a los estudiantes y clasificarlos.
+E: Los informes deben ayudar a comprender el proceso, incluidas fortalezas, dificultades y recomendaciones. No se reducen a un número ni tienen como fin clasificar públicamente a los estudiantes.
+
+Q: Un docente diseña una secuencia sobre teorías del aprendizaje y quiere que sus estudiantes del curso de formación docente distingan aprendizaje significativo de repetición. ¿Qué situación lo muestra mejor?
++ El estudiante relaciona un concepto nuevo con ideas que ya comprende y puede usarlo para explicar un caso.
+- El estudiante repite una definición de memoria y no puede aplicarla cuando cambia el ejemplo.
+- El estudiante copia el texto completo sin identificar ideas ni relaciones.
+E: El aprendizaje significativo ocurre cuando la nueva información se relaciona de manera sustantiva con lo que ya se sabe y puede usarse. Repetir o copiar sin comprender no lo evidencia.
+
+Q: Una institución articula Ley 115, evaluación y teorías del aprendizaje: define áreas obligatorias, usa evaluación formativa y parte de los saberes previos. ¿Qué lectura integra mejor estas decisiones?
++ Son coherentes con una formación integral: el currículo incluye las áreas obligatorias, la evaluación orienta el aprendizaje y la enseñanza reconoce cómo aprenden los estudiantes.
+- Son contradictorias, porque la Ley 115 prohíbe evaluar de manera formativa y partir de saberes previos.
+- Son independientes de la pedagogía, porque las normas educativas no se relacionan con la enseñanza ni con la evaluación.
+E: La formación integral articula currículo, enseñanza y evaluación. La Ley 115 no prohíbe la evaluación formativa, y las normas educativas sí orientan la práctica pedagógica.

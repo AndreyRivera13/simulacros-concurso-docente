@@ -1,0 +1,423 @@
+{
+ "version": "B",
+ "date": "2026-12-26",
+ "n": 42,
+ "kind": "repaso",
+ "difficulty": "Intermedio-alto",
+ "topics": [
+  {
+   "id": "repaso-s6-1",
+   "title": "Repaso semana 6: Disciplinar",
+   "track": "Disciplinar: Tecnología e Informática",
+   "questions": [
+    {
+     "q": "En una clase de Tecnología e Informática, el docente quiere que los estudiantes comprendan la tecnología como actividad humana para resolver problemas, y no solo como aparatos. ¿Qué orientación de los referentes del área apoya mejor esa idea?",
+     "options": [
+      "Limitar el área al manejo de computadores, porque la tecnología se reduce a los dispositivos electrónicos.",
+      "Enseñar únicamente historia de inventos, sin analizar problemas, diseño ni impactos.",
+      "Abordar la tecnología como un conjunto de conocimientos, procesos y soluciones que las personas diseñan para atender necesidades, en relación con la sociedad y el ambiente."
+     ],
+     "answer": 2,
+     "explanation": "Los referentes del área, como la Guía 30 y las orientaciones curriculares, entienden la tecnología de manera amplia: conocimientos, procesos, artefactos y relaciones con la sociedad. No se reduce a usar computadores ni a memorizar inventos."
+    },
+    {
+     "q": "Un grupo analiza un puente peatonal de su barrio: materiales, función, uso por la comunidad y efecto en el entorno. ¿Qué componente del área se trabaja de forma integrada?",
+     "options": [
+      "La relación entre tecnología, sociedad y ambiente, junto con la comprensión de artefactos y procesos tecnológicos.",
+      "Solo la digitación, porque todo análisis tecnológico consiste en transcribir información.",
+      "Solo la memorización de marcas comerciales, porque un artefacto se comprende por su fabricante."
+     ],
+     "answer": 0,
+     "explanation": "Analizar función, uso social e impacto ambiental integra componentes del área de Tecnología e Informática. No se trata solo de digitar ni de identificar marcas."
+    },
+    {
+     "q": "Al planear el año, una docente revisa las Orientaciones Curriculares de Tecnología e Informática de 2022 para actualizar su propuesta. ¿Cuál es un uso adecuado de ese referente?",
+     "options": [
+      "Reemplazar con él la evaluación, porque las orientaciones eliminan la necesidad de recoger evidencias de aprendizaje.",
+      "Usarlo para orientar competencias, componentes y experiencias de aprendizaje del área, articulándolo con el contexto de la institución.",
+      "Usarlo como un listado cerrado de programas comerciales que deben comprarse obligatoriamente."
+     ],
+     "answer": 1,
+     "explanation": "Las orientaciones curriculares guían el diseño de la enseñanza del área y su contextualización. No son un catálogo de compras ni eliminan la evaluación."
+    },
+    {
+     "q": "Un estudiante guarda un archivo, apaga el equipo y al día siguiente lo abre de nuevo. ¿Qué función del sistema operativo se evidencia?",
+     "options": [
+      "La conexión a Internet, sin la cual ningún archivo puede guardarse en el equipo.",
+      "La edición de imágenes, que es la única tarea que realiza un sistema operativo.",
+      "La gestión del almacenamiento, que permite organizar, guardar y recuperar archivos en dispositivos de memoria."
+     ],
+     "answer": 2,
+     "explanation": "El sistema operativo administra archivos y almacenamiento. Editar imágenes corresponde a una aplicación, y guardar un archivo local no exige conexión a Internet."
+    },
+    {
+     "q": "En el aula hay un programa para redactar textos y otro que controla el funcionamiento básico del computador. ¿Cómo se clasifican?",
+     "options": [
+      "El procesador de texto es hardware, porque se ve en la pantalla del computador.",
+      "El procesador de texto es software de aplicación y el que administra los recursos del equipo es software de sistema.",
+      "Ambos son software de aplicación, porque todo programa sirve solo para redactar documentos."
+     ],
+     "answer": 1,
+     "explanation": "Las aplicaciones realizan tareas del usuario, como redactar. El sistema operativo es software de sistema. Un programa visible en pantalla sigue siendo software, no hardware."
+    },
+    {
+     "q": "Una hoja de cálculo tiene las notas de cinco estudiantes en las celdas B2 a B6. ¿Qué fórmula calcula el promedio de esas notas?",
+     "options": [
+      "=CONTAR(B2:B6)",
+      "=PROMEDIO(B2:B6)",
+      "=SUMA(B2:B6)"
+     ],
+     "answer": 1,
+     "explanation": "PROMEDIO calcula la media del rango indicado. SUMA obtiene el total y CONTAR cuenta cuántos valores hay, pero ninguna de las dos entrega el promedio."
+    },
+    {
+     "q": "Antes de construir un prototipo para recoger agua lluvia, los estudiantes identifican el problema, proponen alternativas, eligen una, la construyen y la prueban. ¿Qué están siguiendo?",
+     "options": [
+      "Un proceso de copia, en el que se reproduce un objeto sin definir el problema ni evaluar el resultado.",
+      "Un proceso exclusivamente estético, en el que solo importa la apariencia y no el funcionamiento.",
+      "El proceso de diseño tecnológico, que parte de un problema y avanza mediante alternativas, construcción, prueba y mejora."
+     ],
+     "answer": 2,
+     "explanation": "Diseñar tecnología implica comprender el problema, idear y seleccionar soluciones, construir, probar y mejorar. Copiar sin evaluar o atender solo la apariencia no completa ese proceso."
+    },
+    {
+     "q": "Después de probar un prototipo, el grupo ve que el agua se filtra por una unión. ¿Cuál es el siguiente paso más coherente con el diseño tecnológico?",
+     "options": [
+      "Dar por terminado el proyecto, porque una prueba fallida impide cualquier mejora.",
+      "Cambiar el problema original para que el prototipo parezca exitoso sin corregir la filtración.",
+      "Analizar la falla, ajustar el diseño o la construcción y volver a probar el prototipo."
+     ],
+     "answer": 2,
+     "explanation": "La prueba aporta evidencia para mejorar. Una falla no cierra el proceso, y cambiar el problema para ocultarla no es una mejora del diseño."
+    },
+    {
+     "q": "Un docente pide comparar dos soluciones para organizar cables en el aula según seguridad, costo, facilidad de uso e impacto ambiental. ¿Qué habilidad del proceso de diseño se favorece?",
+     "options": [
+      "La memorización de una única solución, porque el diseño no admite alternativas.",
+      "La elección al azar, porque los criterios impiden comparar soluciones tecnológicas.",
+      "La evaluación de alternativas con criterios, antes de elegir y desarrollar una solución."
+     ],
+     "answer": 2,
+     "explanation": "Comparar alternativas con criterios es parte del diseño tecnológico. No se elige al azar ni se asume que existe una sola solución posible."
+    },
+    {
+     "q": "El número binario 1011 se quiere interpretar en decimal. ¿Cuál es su valor?",
+     "options": [
+      "5, porque solo se suman los bits que están en los extremos.",
+      "11, porque equivale a 8 + 0 + 2 + 1.",
+      "1011, porque el sistema binario y el decimal escriben el mismo valor con los mismos dígitos."
+     ],
+     "answer": 1,
+     "explanation": "En binario, 1011 es 1×8 + 0×4 + 1×2 + 1×1 = 11. No se suman solo los extremos, y la misma escritura no representa el mismo valor en decimal."
+    },
+    {
+     "q": "Un estudiante pregunta por qué los computadores usan el sistema binario. ¿Cuál es la explicación más adecuada?",
+     "options": [
+      "Porque sus circuitos distinguen de manera confiable dos estados, representados con 0 y 1.",
+      "Porque los computadores no pueden representar textos ni imágenes, solo números decimales.",
+      "Porque el sistema binario tiene diez dígitos y facilita contar con los dedos."
+     ],
+     "answer": 0,
+     "explanation": "La electrónica digital trabaja con dos estados, que se representan con bits. El sistema decimal es el de diez dígitos, y los computadores sí representan textos e imágenes mediante codificaciones binarias."
+    },
+    {
+     "q": "En una actividad se asigna a cada letra un código numérico y luego ese código se expresa en bits. ¿Qué se está ilustrando?",
+     "options": [
+      "La compresión obligatoria, porque codificar significa siempre eliminar información.",
+      "La codificación: representar información, como caracteres, mediante un conjunto de símbolos o números que el computador puede procesar.",
+      "La transmisión de fuerza, porque los códigos de letras son mecanismos físicos."
+     ],
+     "answer": 1,
+     "explanation": "Codificar es representar datos con un código. No equivale a comprimir ni tiene relación con mecanismos de transmisión de fuerza."
+    },
+    {
+     "q": "Observe la función. ¿Qué valor retorna promedio(4, 8)?\n  funcion promedio(a, b):\n      retornar (a + b) / 2",
+     "options": [
+      "6, porque suma 4 y 8 y divide el resultado entre 2.",
+      "12, porque una función de promedio siempre devuelve la suma sin dividir.",
+      "4, porque retorna únicamente el primer parámetro recibido."
+     ],
+     "answer": 0,
+     "explanation": "La función suma los dos parámetros y divide entre 2: (4 + 8) / 2 = 6. No devuelve la suma sin dividir ni solo el primer valor."
+    },
+    {
+     "q": "Una lista llamada notas contiene los valores 3, 5 y 4, en ese orden. Si las posiciones empiezan en 0, ¿qué valor está en notas[1]?",
+     "options": [
+      "5, porque la posición 1 es el segundo elemento de la lista.",
+      "4, porque la posición 1 corresponde al último elemento.",
+      "3, porque la posición 1 corresponde siempre al primer elemento."
+     ],
+     "answer": 0,
+     "explanation": "Si el índice inicia en 0, notas[0] es 3, notas[1] es 5 y notas[2] es 4. La posición 1 no es el primer ni el último elemento en este caso."
+    },
+    {
+     "q": "Un docente quiere que los estudiantes reutilicen un procedimiento que calcula el área de un rectángulo para distintos datos. ¿Qué estructura de programación es más adecuada?",
+     "options": [
+      "Una sola variable sin operaciones, que guarda un texto y no puede reutilizarse con otros datos.",
+      "Una función con parámetros, que recibe la base y la altura y retorna el área calculada.",
+      "Un comentario en el código, porque los comentarios ejecutan el cálculo por sí mismos."
+     ],
+     "answer": 1,
+     "explanation": "Una función con parámetros permite repetir el mismo cálculo con distintos valores. Una variable aislada no realiza el procedimiento, y un comentario no se ejecuta como cálculo."
+    },
+    {
+     "q": "En una bicicleta, el plato y el piñón se conectan con una cadena. ¿Qué tipo de transmisión de movimiento se utiliza?",
+     "options": [
+      "Transmisión hidráulica, porque la cadena empuja un líquido dentro del cuadro.",
+      "Transmisión por poleas lisas sin elemento flexible, porque la cadena no participa en el movimiento.",
+      "Transmisión por cadena, que comunica el movimiento giratorio entre dos ruedas dentadas."
+     ],
+     "answer": 2,
+     "explanation": "La cadena transmite el movimiento entre el plato y el piñón. No es un sistema de poleas lisas ni un sistema hidráulico."
+    },
+    {
+     "q": "Dos engranajes están acoplados. Si el engranaje conductor tiene menos dientes que el conducido, ¿qué ocurre en general con la velocidad de giro?",
+     "options": [
+      "El engranaje conducido gira siempre más rápido, sin importar el número de dientes.",
+      "El engranaje conducido gira más despacio que el conductor, y puede aumentar el momento transmitido.",
+      "Ambos se detienen, porque los engranajes solo transmiten movimiento si tienen el mismo tamaño."
+     ],
+     "answer": 1,
+     "explanation": "Cuando el conducido tiene más dientes, gira a menor velocidad y puede aumentar el momento. No gira más rápido por esa relación, y los engranajes sí transmiten movimiento con tamaños distintos."
+    },
+    {
+     "q": "En un montaje, una polea fija cambia la dirección de la cuerda al levantar una carga. ¿Cuál es su función principal en ese caso?",
+     "options": [
+      "Cambiar la dirección de la fuerza aplicada, facilitando la maniobra sin que por sí sola multiplique la fuerza como un sistema de varias poleas móviles.",
+      "Convertir el movimiento en energía eléctrica, porque toda polea es un generador.",
+      "Aumentar la masa de la carga, porque la polea agrega peso al objeto levantado."
+     ],
+     "answer": 0,
+     "explanation": "Una polea fija se usa principalmente para cambiar la dirección de la fuerza. No aumenta la masa de la carga ni genera electricidad."
+    },
+    {
+     "q": "Un proyecto integra diseño, representación de datos y programación: los estudiantes diseñan un contador de pasos, guardan mediciones en una lista y calculan un promedio con una función. ¿Qué aprendizaje integra mejor la actividad?",
+     "options": [
+      "Resolver un problema tecnológico mediante diseño, organizar los datos y procesarlos con una función sobre una lista.",
+      "Usar la lista solo como adorno, porque los datos no pueden procesarse con funciones.",
+      "Evitar las pruebas del prototipo, porque programar reemplaza la evaluación de la solución."
+     ],
+     "answer": 0,
+     "explanation": "La actividad une diseño tecnológico, datos y programación. Las listas sí pueden procesarse con funciones, y programar no elimina la necesidad de probar la solución."
+    },
+    {
+     "q": "Al evaluar un mecanismo construido por un grupo, la docente pregunta si cumple su función, si es seguro y si puede mejorarse. ¿Qué está valorando?",
+     "options": [
+      "El desempeño de la solución tecnológica frente a criterios de funcionamiento, seguridad y mejora.",
+      "Únicamente el color del mecanismo, porque la función no hace parte de la evaluación en el área.",
+      "La cantidad de piezas, porque un mecanismo con más piezas siempre es mejor."
+     ],
+     "answer": 0,
+     "explanation": "Evaluar una solución tecnológica implica revisar si funciona, si es segura y cómo puede mejorarse. El color o el número de piezas no bastan para juzgar su calidad."
+    }
+   ]
+  },
+  {
+   "id": "repaso-s6-2",
+   "title": "Repaso semana 6: Leyes y conocimiento general del concurso",
+   "track": "Leyes y conocimiento general del concurso",
+   "questions": [
+    {
+     "q": "Un docente explica que en Colombia la Constitución es norma de normas. ¿Qué consecuencia tiene esa jerarquía?",
+     "options": [
+      "Un reglamento interno de un colegio puede dejar sin efecto un derecho constitucional.",
+      "Las demás normas deben respetar la Constitución; si una norma inferior la contradice, prevalece la Constitución.",
+      "Una ley ordinaria puede modificar la Constitución sin ningún procedimiento especial, porque está por encima de ella."
+     ],
+     "answer": 1,
+     "explanation": "La Constitución ocupa el lugar superior del ordenamiento. Las leyes y los reglamentos deben ajustarse a ella, y no pueden desplazarla."
+    },
+    {
+     "q": "En clase se dice que Colombia es un Estado social de derecho. ¿Qué idea recoge mejor esa expresión?",
+     "options": [
+      "Un Estado en el que las autoridades pueden actuar sin límites jurídicos, porque lo social reemplaza las normas.",
+      "Un Estado en el que solo cuentan las normas económicas, sin derechos fundamentales ni control.",
+      "Un Estado organizado por el derecho, que además busca garantizar derechos y condiciones de vida digna, con prevalencia del interés general."
+     ],
+     "answer": 2,
+     "explanation": "El Estado social de derecho somete el poder al derecho y orienta la acción estatal a la garantía de derechos. No autoriza actuar sin límites ni reduce el orden jurídico a lo económico."
+    },
+    {
+     "q": "Un estudiante afirma que un decreto reglamentario puede contradecir la ley que reglamenta. ¿Cuál es la corrección adecuada?",
+     "options": [
+      "El reglamento desarrolla la ley y no puede contradecirla; la ley, a su vez, debe respetar la Constitución.",
+      "El decreto reglamentario está por encima de la ley, por lo que puede modificarla libremente.",
+      "La jerarquía normativa no existe, y cualquier norma tiene el mismo valor aunque se contradigan."
+     ],
+     "answer": 0,
+     "explanation": "En la jerarquía normativa, el reglamento está subordinado a la ley y la ley a la Constitución. Un decreto reglamentario no puede contradecir la ley que desarrolla."
+    },
+    {
+     "q": "Según la Constitución, la educación es un derecho de la persona y un servicio público con función social. ¿Qué implica esto para el Estado?",
+     "options": [
+      "La educación deja de ser un derecho cuando se presta como servicio, y pasa a ser un favor.",
+      "El Estado debe regular, inspeccionar y vigilar la educación, y garantizar condiciones para el acceso y la calidad.",
+      "El Estado no tiene responsabilidad sobre la educación, porque es solo un asunto privado."
+     ],
+     "answer": 1,
+     "explanation": "El artículo 67 de la Constitución reconoce la educación como derecho y servicio público con función social, y asigna al Estado su regulación, inspección y vigilancia. No es solo un asunto privado ni un favor."
+    },
+    {
+     "q": "Una secretaría de educación orienta a los colegios de su territorio y el Ministerio define políticas nacionales. ¿Qué muestra esta distribución?",
+     "options": [
+      "Que las secretarías solo administran universidades privadas y no se relacionan con la educación básica.",
+      "Que el sector educativo tiene competencias en distintos niveles: nacional, territorial e institucional.",
+      "Que cada colegio reemplaza al Ministerio y no existe una estructura del sector educativo."
+     ],
+     "answer": 1,
+     "explanation": "El servicio educativo se organiza con responsabilidades nacionales, territoriales e institucionales. Los colegios no reemplazan al Ministerio, y las secretarías sí se relacionan con la educación preescolar, básica y media."
+    },
+    {
+     "q": "Una familia no logra un cupo y pregunta si la educación de los niños tiene protección especial. ¿Qué orientación constitucional es correcta?",
+     "options": [
+      "El derecho a la educación termina si hay dificultades de cupo, porque entonces deja de ser exigible.",
+      "La educación de los niños es opcional para el Estado, y solo la familia tiene algún deber al respecto.",
+      "La educación de los niños es un derecho fundamental, y la familia, la sociedad y el Estado deben protegerlo."
+     ],
+     "answer": 2,
+     "explanation": "La Constitución reconoce derechos fundamentales de los niños, entre ellos la educación, y compromete a la familia, la sociedad y el Estado. Las dificultades de cupo no eliminan ese derecho."
+    },
+    {
+     "q": "Según la Ley 115 de 1994, ¿cuáles son los niveles de la educación formal?",
+     "options": [
+      "Solo primaria y universidad.",
+      "Básica, tecnológica y posdoctoral, sin preescolar ni media.",
+      "Preescolar, básica y media."
+     ],
+     "answer": 2,
+     "explanation": "La educación formal comprende preescolar, básica y media. La educación superior es posterior, y la ley no define los niveles formales como primaria y universidad únicamente."
+    },
+    {
+     "q": "Un colegio revisa su Proyecto Educativo Institucional. ¿Qué papel cumple el PEI según la Ley 115?",
+     "options": [
+      "Es un documento externo que reemplaza la ley y puede contradecir las áreas obligatorias.",
+      "Expresa la identidad, los principios, los fines y la organización de la institución, y orienta su quehacer pedagógico.",
+      "Es un listado de compras, sin relación con los fines ni con el plan de estudios."
+     ],
+     "answer": 1,
+     "explanation": "El PEI concreta el horizonte y la organización de la institución. No es un listado de compras ni puede desconocer la ley."
+    },
+    {
+     "q": "Una institución quiere suprimir Ciencias Naturales y Educación Ambiental porque la considera poco importante. ¿Qué debe tener en cuenta según la Ley 115?",
+     "options": [
+      "Que las áreas obligatorias las escoge cada estudiante al inicio del año, sin un marco legal.",
+      "Que solo es obligatoria en la universidad, y en el colegio puede eliminarse libremente.",
+      "Que es una de las áreas obligatorias y fundamentales, por lo que hace parte del plan de estudios."
+     ],
+     "answer": 2,
+     "explanation": "El artículo 23 de la Ley 115 incluye ciencias naturales y educación ambiental entre las áreas obligatorias y fundamentales. No es exclusiva de la universidad ni depende de una elección individual sin marco legal."
+    },
+    {
+     "q": "Una persona se inscribe en el concurso docente y cree que con ese paso ya fue seleccionada. ¿Cuál es la precisión correcta?",
+     "options": [
+      "La inscripción se realiza después de la lista de elegibles, cuando el cargo ya fue asignado.",
+      "La inscripción equivale al nombramiento en periodo de prueba, sin necesidad de pruebas.",
+      "La inscripción es una etapa inicial; después vienen la verificación de requisitos, las pruebas y las demás etapas del proceso de selección."
+     ],
+     "answer": 2,
+     "explanation": "Inscribirse no significa ser seleccionado. El proceso continúa con la verificación de requisitos, las pruebas, los antecedentes y la lista de elegibles."
+    },
+    {
+     "q": "¿Para qué sirve principalmente SIMO en un concurso de la CNSC?",
+     "options": [
+      "Para gestionar la inscripción, el cargue de documentos y la consulta de información del proceso de selección.",
+      "Para reemplazar las pruebas, porque quien carga documentos queda eximido de presentarlas.",
+      "Para dictar las clases del periodo de prueba, porque SIMO es una plataforma de enseñanza escolar."
+     ],
+     "answer": 0,
+     "explanation": "SIMO es el sistema de apoyo para los procesos de selección, incluida la inscripción y los documentos. No es una plataforma de clases ni reemplaza las pruebas."
+    },
+    {
+     "q": "Un aspirante supera varias etapas y pregunta qué es la lista de elegibles. ¿Cuál es la explicación adecuada?",
+     "options": [
+      "Es la lista de estudiantes de un colegio, usada para decidir la promoción escolar.",
+      "Es la lista, en orden de mérito, de quienes pueden ser nombrados en los cargos ofertados, según las reglas del concurso.",
+      "Es un registro de asistencia a un curso, sin relación con el orden de mérito ni con los nombramientos."
+     ],
+     "answer": 1,
+     "explanation": "La lista de elegibles organiza por mérito a quienes pueden ser nombrados. No es un registro de asistencia ni una lista de estudiantes."
+    },
+    {
+     "q": "Un establecimiento adopta su sistema institucional de evaluación. ¿Qué debe permitir ese sistema, según el sentido del Decreto 1290 de 2009?",
+     "options": [
+      "Valorar el aprendizaje, hacer seguimiento, definir la promoción y establecer estrategias de apoyo para los estudiantes.",
+      "Reemplazar el Proyecto Educativo Institucional por una prueba única aplicada una sola vez.",
+      "Asignar notas sin criterios conocidos y sin informar a las familias."
+     ],
+     "answer": 0,
+     "explanation": "El SIEE organiza la evaluación del aprendizaje y la promoción, con criterios, seguimiento y apoyos. No autoriza notas sin criterios ni reemplaza el PEI."
+    },
+    {
+     "q": "En los informes aparece la escala nacional: desempeño superior, alto, básico y bajo. ¿Qué debe hacer la institución con su escala interna?",
+     "options": [
+      "Puede usar la escala nacional únicamente para los docentes, no para los estudiantes.",
+      "Puede tener una escala propia, pero debe expresar las valoraciones también en la escala nacional para facilitar la movilidad y la lectura común de los resultados.",
+      "Debe eliminar la escala nacional, porque cada colegio está obligado a usar solo números del 1 al 100."
+     ],
+     "answer": 1,
+     "explanation": "El Decreto 1290 permite una escala institucional y exige su equivalencia con la escala nacional. No obliga a usar solo una escala numérica ni reserva la escala nacional a los docentes."
+    },
+    {
+     "q": "Un estudiante presenta desempeños muy bajos al final del año. ¿Qué debe considerar la institución al decidir la promoción?",
+     "options": [
+      "Los criterios de promoción y reprobación establecidos en su sistema institucional de evaluación, junto con el proceso y los apoyos realizados.",
+      "Una cuota fija de estudiantes que deben reprobar, aunque sus desempeños cumplan los criterios.",
+      "La opinión de un compañero de clase, por encima de los criterios institucionales."
+     ],
+     "answer": 0,
+     "explanation": "La promoción se decide según los criterios del SIEE y el proceso del estudiante. No se basa en una cuota de reprobación ni en la opinión de un compañero."
+    },
+    {
+     "q": "El Decreto Ley 1278 de 2002 regula el estatuto de profesionalización docente. ¿A quiénes se aplica principalmente?",
+     "options": [
+      "A los estudiantes de básica primaria, porque el estatuto regula la promoción escolar.",
+      "A cualquier trabajador particular, aunque no tenga relación con la función docente estatal.",
+      "A los docentes y directivos docentes que ingresan al servicio educativo estatal a partir de su vigencia, según las reglas de ese estatuto."
+     ],
+     "answer": 2,
+     "explanation": "El Decreto Ley 1278 de 2002 es el estatuto de profesionalización docente para quienes se vinculan bajo sus reglas. No regula la promoción de estudiantes ni se aplica a cualquier trabajador particular."
+    },
+    {
+     "q": "Una docente es nombrada en periodo de prueba después del concurso. ¿Qué sentido tiene ese periodo?",
+     "options": [
+      "Verificar, mediante la evaluación correspondiente, su idoneidad para el cargo antes de la inscripción o actualización en el escalafón, según las reglas del estatuto.",
+      "Reemplazar el concurso, porque el periodo de prueba se cumple antes de presentar las pruebas de selección.",
+      "Permitir que la institución la retire sin ninguna evaluación, porque el periodo de prueba no tiene criterios."
+     ],
+     "answer": 0,
+     "explanation": "El periodo de prueba permite evaluar el desempeño de quien fue nombrado tras el concurso. No es un retiro sin evaluación ni ocurre antes de las pruebas de selección."
+    },
+    {
+     "q": "Un docente quiere ascender o reubicarse en el escalafón. ¿Qué criterio es coherente con el Decreto Ley 1278?",
+     "options": [
+      "Cumplir los requisitos de formación, experiencia y evaluación previstos para el ascenso o la reubicación.",
+      "Ascender automáticamente al terminar el primer mes de clases, sin evaluación ni requisitos.",
+      "Solicitar el ascenso solo por antigüedad informal, sin requisitos de formación ni evaluación."
+     ],
+     "answer": 0,
+     "explanation": "El ascenso y la reubicación en el escalafón dependen de requisitos establecidos, como formación, experiencia y evaluación. No ocurren por antigüedad informal ni de manera automática al primer mes."
+    },
+    {
+     "q": "Un docente relaciona la Constitución, la Ley 115 y la evaluación: reconoce la educación como derecho, organiza áreas obligatorias y evalúa para mejorar el aprendizaje. ¿Qué lectura es correcta?",
+     "options": [
+      "Las normas se articulan: la Constitución reconoce el derecho, la Ley 115 organiza el servicio educativo y la evaluación debe contribuir a la formación de los estudiantes.",
+      "Las normas se anulan entre sí, porque reconocer la educación como derecho impide evaluar a los estudiantes.",
+      "La evaluación escolar reemplaza la Constitución, porque las notas tienen mayor jerarquía que los derechos."
+     ],
+     "answer": 0,
+     "explanation": "El derecho a la educación, la organización del servicio y la evaluación formativa pueden articularse. Evaluar no anula el derecho, y las notas no están por encima de la Constitución."
+    },
+    {
+     "q": "En una institución, un manual de convivencia exige algo contrario a un derecho fundamental de los estudiantes. ¿Qué criterio de jerarquía normativa debe aplicarse?",
+     "options": [
+      "Cualquier norma interna puede suspender derechos fundamentales si fue aprobada por el rector.",
+      "El manual debe ajustarse a la Constitución y a la ley; no puede desconocer derechos fundamentales.",
+      "El manual prevalece sobre la Constitución, porque es la norma más cercana a la vida escolar."
+     ],
+     "answer": 1,
+     "explanation": "Las normas internas de la institución están subordinadas a la Constitución y a la ley. La cercanía a la vida escolar o la aprobación del rector no permiten desconocer derechos fundamentales."
+    }
+   ]
+  }
+ ]
+}
