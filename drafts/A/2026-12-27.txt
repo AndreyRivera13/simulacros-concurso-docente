@@ -1,0 +1,241 @@
+## didactica-de-las-ciencias-indagacion-trabajo-pra-v2
+Q: En sexto grado, la docente quiere iniciar una indagación sobre el crecimiento de las plantas. ¿Cuál de estas preguntas es investigable en el aula?
++ ¿Cómo cambia la altura de plántulas de fríjol cuando reciben distinta cantidad de horas de luz?
+- ¿Por qué las plantas son importantes para las personas y para el planeta?
+- ¿Cuál es la planta más bonita del jardín de la institución?
+E: Una pregunta investigable se puede responder con observaciones o mediciones, como la altura según las horas de luz. Las otras expresan valoraciones o preguntas demasiado amplias para contrastarlas con datos del aula.
+
+Q: Un grupo quiere saber si la temperatura del agua influye en el tiempo que tarda en disolverse una pastilla efervescente. ¿Cuál es la variable independiente?
++ La temperatura del agua, porque es la condición que el grupo modifica a propósito.
+- El tiempo de disolución, porque es lo que el grupo registra al final.
+- La marca de la pastilla, porque debe mantenerse igual en todos los ensayos.
+E: La variable independiente es la que se manipula, aquí la temperatura. El tiempo de disolución es la variable dependiente, y la marca debe controlarse para no mezclar efectos.
+
+Q: Para comparar el efecto del tipo de suelo en la germinación, un grupo cambia a la vez el suelo, la cantidad de agua y la luz de cada matera. ¿Qué problema tiene ese diseño?
++ No permite saber cuál de los cambios produjo la diferencia, porque se modificaron varias variables al mismo tiempo.
+- El diseño es adecuado, porque cuantas más condiciones cambien, más confiable es la conclusión.
+- El problema es solo que faltó una hipótesis escrita, aunque las variables sí quedaron controladas.
+E: Si cambian varias condiciones a la vez, los resultados se confunden. Hay que modificar la variable de interés y mantener constantes las demás.
+
+Q: Antes de estudiar la caída de los cuerpos, varios estudiantes dicen que los objetos pesados siempre caen más rápido. ¿Qué acción didáctica es más coherente con el cambio conceptual?
++ Hacer explícita esa idea previa, confrontarla con una experiencia y construir con ellos una explicación basada en la evidencia.
+- Corregir de inmediato la frase y pedir que memoricen la definición correcta, sin explorar lo que piensan.
+- Evitar el tema, porque las ideas previas impiden cualquier aprendizaje posterior.
+E: El cambio conceptual parte de reconocer las ideas previas y generar un conflicto cognitivo con evidencia. Memorizar sin explorarlas o evitar el tema no transforma esa comprensión.
+
+Q: Un laboratorio entrega una guía que indica paso a paso qué mezclar y cuál debe ser el resultado final, ya conocido. ¿Por qué esa actividad no equivale a una indagación abierta?
++ Porque los estudiantes siguen una receta y no formulan la pregunta, el diseño ni la interpretación de los datos.
+- Porque toda actividad práctica es indagación, siempre que se use bata y se trabaje en grupo.
+- Porque la indagación exige usar únicamente simuladores, sin materiales reales.
+E: El trabajo práctico aporta a la indagación cuando hay pregunta, decisiones sobre el procedimiento y reflexión sobre los datos. Una receta con resultado conocido limita esas decisiones, y usar bata no convierte la actividad en indagación.
+
+Q: Al preparar una dilución, un estudiante propone verter agua sobre ácido sulfúrico concentrado. ¿Cuál es la orientación de bioseguridad correcta?
++ Agregar el ácido al agua, lentamente y por las paredes del recipiente, nunca el agua sobre el ácido concentrado.
+- Verter el agua sobre el ácido, porque así la mezcla se enfría más rápido y no hay riesgo.
+- Mezclarlos en cualquier orden si se usan guantes, porque el orden no cambia la seguridad.
+E: Agregar agua al ácido concentrado puede provocar salpicaduras por el calor liberado. La práctica segura es añadir el ácido al agua, despacio, con los elementos de protección.
+
+Q: Durante una práctica, una estudiante aspira un líquido con la pipeta usando la boca porque no encuentra la pera. ¿Qué debe hacer el docente?
++ Detener la acción, conseguir una pera o un pipeteador y recordar que no se debe pipetear con la boca.
+- Permitirlo si el líquido parece agua, porque el riesgo solo existe con ácidos concentrados.
+- Pedirle que aspire más rápido para reducir el tiempo de contacto con el líquido.
+E: Pipetear con la boca expone a ingestión o inhalación de sustancias. Se usa un dispositivo de succión, y no basta con suponer que el líquido es inocuo.
+
+Q: En un frasco del laboratorio aparece un pictograma de llama. Según el Sistema Globalmente Armonizado, ¿qué indica principalmente?
++ Que la sustancia es inflamable y debe mantenerse lejos de fuentes de ignición.
+- Que la sustancia es corrosiva y puede dañar la piel o los metales.
+- Que la sustancia es radiactiva y solo puede abrirse fuera del colegio.
+E: El pictograma de llama advierte inflamabilidad. La corrosión se representa con otro símbolo, y ese pictograma no significa radiactividad.
+
+Q: Una docente organiza la secuencia así: primero despierta el interés con una situación cercana, luego deja explorar, después formaliza la explicación, propone aplicar lo aprendido y cierra evaluando. ¿Qué modelo describe esa secuencia?
++ El modelo 5E: enganchar, explorar, explicar, elaborar y evaluar.
+- El ciclo del agua, porque toda secuencia de ciencias debe repetir evaporación y condensación.
+- Una clase expositiva única, porque explicar al inicio reemplaza la exploración y la evaluación.
+E: Las cinco fases corresponden al modelo 5E de enseñanza por indagación. No se trata del ciclo del agua ni de una exposición sin exploración.
+
+Q: En un experimento sobre fertilizante y crecimiento de una planta, un grupo deja algunas materas sin fertilizante y con las mismas demás condiciones. ¿Qué papel cumplen esas materas?
++ Son el grupo control, que permite comparar el efecto del fertilizante frente a plantas que no lo recibieron.
+- Son un error de diseño, porque todas las materas deben recibir la misma dosis de fertilizante.
+- Son la variable dependiente, porque el control se define como lo que se mide al final.
+E: El grupo control se mantiene sin el tratamiento para servir de comparación. No es un error ni equivale a la variable que se mide.
+
+Q: Después de medir la germinación, los grupos solo anotan los números y guardan la hoja. ¿Qué falta para completar el ciclo de indagación?
++ Analizar los datos, sacar conclusiones relacionadas con la pregunta y comunicarlas para discutirlas con otros.
+- Repetir la misma medición sin mirar los datos, porque comunicar resultados no forma parte de la ciencia escolar.
+- Cambiar la pregunta inicial por otra más fácil, para no tener que interpretar lo registrado.
+E: El ciclo incluye analizar, concluir y comunicar. Guardar los datos sin interpretarlos deja incompleta la indagación.
+
+Q: Tras una práctica ilustrativa, la docente pregunta qué muestran los datos y si apoyan la hipótesis. ¿Por qué esa conversación es importante?
++ Porque el valor del trabajo práctico está también en reflexionar sobre la evidencia, no solo en manipular materiales.
+- Porque la reflexión sobra si el montaje salió bien y todos terminaron la guía.
+- Porque evaluar el trabajo práctico consiste únicamente en calificar la limpieza de la mesa.
+E: Las experiencias, los ejercicios y las investigaciones aportan cuando los estudiantes interpretan lo observado. Terminar el montaje o cuidar el orden no sustituye esa reflexión.
+
+Q: Al terminar una práctica quedan restos de reactivos y material contaminado. ¿Cuál es el manejo más adecuado?
++ Separar y disponer los residuos según las indicaciones de seguridad y el tipo de sustancia, sin verterlos sin control al desagüe.
+- Mezclar todos los residuos en un solo recipiente sin rótulo y botarlos con la basura común.
+- Guardar los restos en frascos de alimentos, para reutilizarlos otro día sin identificarlos.
+E: Los residuos de laboratorio se manejan según su naturaleza y las normas de seguridad. Mezclarlos sin rótulo o guardarlos en envases de alimentos aumenta el riesgo.
+
+Q: Un grupo observa que el pan con levadura sube más en un lugar tibio. Escribe: "Si la masa se deja en un lugar tibio, entonces subirá más que si se deja en un lugar frío". ¿Qué es esa frase?
++ Una hipótesis, porque anticipa una relación que puede ponerse a prueba con evidencia.
+- Una conclusión definitiva, porque ya demuestra la causa sin necesidad de experimentar.
+- Una variable controlada, porque nombra el lugar donde se guarda la masa.
+E: La hipótesis es una explicación provisional que se contrasta. No es una conclusión cerrada ni el nombre de una variable.
+
+Q: Para evaluar la indagación, la docente no solo revisa si el informe tiene el resultado esperado. ¿Qué evidencia es más pertinente?
++ Si los estudiantes formularon una pregunta clara, controlaron variables, interpretaron datos y justificaron la conclusión.
+- Si copiaron sin cambios el procedimiento del libro y obtuvieron exactamente el valor del ejemplo.
+- Si el informe tiene buena letra y muchos colores, aunque no relacione los datos con la pregunta.
+E: Evaluar la indagación mira el proceso científico escolar: pregunta, diseño, análisis y justificación. Copiar un resultado o cuidar la presentación no muestra ese aprendizaje.
+
+Q: Antes de calentar sustancias, la docente revisa que cada estudiante tenga gafas de seguridad. ¿Cuál es la razón principal?
++ Proteger los ojos de salpicaduras, vapores o fragmentos durante el trabajo práctico.
+- Mejorar la visión de los colores de los reactivos, que es el único propósito de las gafas.
+- Sustituir la bata y los guantes, porque las gafas bastan para cualquier riesgo del laboratorio.
+E: Las gafas protegen los ojos. No sirven solo para ver mejor los colores ni reemplazan los demás elementos de protección cuando estos son necesarios.
+
+Q: En una clase sobre estaciones, un estudiante afirma que en invierno la Tierra está más lejos del Sol. ¿Cómo conviene tratar esa idea previa?
++ Pedir que la explique, contrastarla con datos sobre la inclinación del eje y la duración del día, y reconstruir la explicación.
+- Decirle que está mal y pasar al siguiente tema, para no perder tiempo en ideas equivocadas.
+- Aceptarla como correcta, porque las ideas previas de los estudiantes no deben cuestionarse.
+E: Esa idea previa es frecuente. Se trabaja explicitándola y confrontándola con evidencia, no ignorándola ni dejándola sin revisión.
+
+Q: Los estudiantes quieren probar si la cantidad de sal cambia el tiempo de ebullición del agua. ¿Qué diseño permite concluir con mayor claridad?
++ Usar la misma cantidad de agua, el mismo recipiente y la misma fuente de calor, y variar solo la cantidad de sal.
+- Cambiar a la vez la cantidad de sal, el volumen de agua y la intensidad del fuego en cada ensayo.
+- Hervir una sola muestra con sal y comparar el resultado con lo que recuerdan de otra clase.
+E: Para atribuir el cambio a la sal, las demás condiciones deben mantenerse constantes. Cambiar varias variables o comparar con un recuerdo impide una conclusión clara.
+
+Q: Un estudiante con movilidad reducida participará en una práctica de laboratorio. ¿Qué decisión es más coherente con un trabajo práctico seguro e inclusivo?
++ Ajustar el puesto, los materiales y los apoyos para que pueda participar y cumplir las normas de bioseguridad.
+- Eximirlo de toda práctica y pedirle que copie el informe de un compañero.
+- Dejarlo observar de lejos, sin asignarle una tarea ni explicarle los riesgos.
+E: La seguridad y la participación pueden combinarse con ajustes razonables. Excluirlo o dejarlo solo como espectador limita su aprendizaje.
+
+Q: Al socializar, un grupo concluye más allá de lo que muestran sus datos: afirma que "todas las plantas del mundo" crecen igual con poca luz, aunque solo observó fríjol durante una semana. ¿Qué orientación es adecuada?
++ Pedir que ajusten la conclusión al alcance de la evidencia y señalen qué haría falta para generalizar.
+- Felicitar la generalización, porque en ciencias una sola observación basta para afirmar una ley universal.
+- Descartar los datos, porque una conclusión amplia invalida cualquier medición bien hecha.
+E: Las conclusiones deben corresponder a lo observado. Una muestra limitada no autoriza una generalización universal, pero los datos siguen siendo útiles si se interpretan con ese límite.
+
+## uso-pedagogico-de-las-tic-v2
+Q: Una docente publica videos cortos y una guía que los estudiantes pueden consultar desde el celular o el computador, en casa o en el colegio, y retomar cuando lo necesiten. ¿Qué idea de aprendizaje en entornos conectados y ubicuos describe mejor esta situación?
++ El aprendizaje puede continuar en distintos lugares y momentos, apoyado en recursos digitales accesibles, y no queda limitado al aula y al horario de clase.
+- El aprendizaje ubicuo exige que todos estén conectados al mismo tiempo en el salón, sin posibilidad de avanzar a otro ritmo.
+- Usar el celular convierte cualquier actividad en aprendizaje, aunque no haya propósito, acompañamiento ni relación con lo que se estudia.
+E: Los entornos conectados y ubicuos amplían dónde y cuándo se aprende, con acceso a recursos y continuidad. No se reducen a estar todos sincronizados ni a usar un dispositivo sin intención pedagógica.
+
+Q: Según las Competencias TIC para el desarrollo profesional docente del MEN (2013), ¿cuáles son las cinco competencias?
++ Tecnológica, comunicativa, pedagógica, de gestión e investigativa.
+- Tecnológica, comunicativa, evaluativa y disciplinaria.
+- Instrumental, memorística, administrativa y recreativa.
+E: El documento del MEN de 2013 define cinco competencias: tecnológica, comunicativa, pedagógica, de gestión e investigativa. Las otras listas no corresponden a ese marco.
+
+Q: Una docente elige una plataforma, revisa la licencia y usa la herramienta de forma pertinente y segura. ¿Qué competencia TIC está ejerciendo principalmente?
++ La competencia tecnológica, porque selecciona y usa herramientas comprendiendo su funcionamiento y las condiciones de uso.
+- La competencia investigativa, porque cualquier uso de una plataforma genera conocimiento nuevo.
+- La competencia comunicativa, porque elegir un programa equivale a dialogar con los estudiantes.
+E: La competencia tecnológica se refiere al uso pertinente, responsable y eficiente de las herramientas, incluidas sus licencias. Investigar o comunicarse son competencias distintas.
+
+Q: En un foro asincrónico, los estudiantes explican sus ideas, responden a compañeros y la docente modera el intercambio. ¿Qué competencia TIC se evidencia de manera principal en ese diálogo virtual?
++ La competencia comunicativa, porque se expresan y se relacionan en un espacio virtual de manera asincrónica.
+- La competencia de gestión, porque un foro solo sirve para registrar notas y asistencia.
+- La competencia tecnológica, porque escribir en un foro demuestra únicamente que se sabe encender el equipo.
+E: La competencia comunicativa abarca la expresión y el contacto en espacios virtuales, sincrónicos o asincrónicos. El foro puede apoyar otras tareas, pero aquí lo central es el intercambio.
+
+Q: Un colegio usa una hoja de cálculo compartida para planear periodos, registrar avances y organizar la evaluación. ¿Qué competencia TIC docente se relaciona más con ese uso?
++ La competencia de gestión, porque las TIC apoyan la planeación, la organización, la administración y la evaluación de procesos educativos.
+- La competencia pedagógica, porque registrar datos administrativos siempre transforma la manera de aprender un contenido.
+- La competencia investigativa, porque organizar una tabla equivale a producir una investigación.
+E: La competencia de gestión usa las TIC para planear, organizar, administrar y evaluar procesos. No todo registro es una transformación pedagógica ni una investigación.
+
+Q: Una docente usa bases de datos y herramientas digitales para analizar una pregunta sobre su práctica y producir un saber nuevo para su institución. ¿Qué competencia TIC se destaca?
++ La competencia investigativa, porque emplea las TIC para transformar el saber y generar nuevos conocimientos.
+- La competencia tecnológica, porque el valor está solo en conocer el nombre de los programas usados.
+- La competencia comunicativa, porque investigar consiste únicamente en publicar un mensaje en redes.
+E: La competencia investigativa se orienta a usar las TIC para generar conocimiento. Manejar un programa o publicar un mensaje no agota ese propósito.
+
+Q: Un docente ya reconoce algunas herramientas, luego las incorpora de manera intencional en sus clases y más adelante crea propuestas nuevas con ellas. ¿Qué momentos de desarrollo de las competencias TIC describe esa progresión?
++ Exploración, integración e innovación.
+- Sustitución, memorización y repetición.
+- Inicio, sanción y cierre administrativo.
+E: El MEN plantea tres momentos: exploración, integración e innovación. Las otras secuencias no son esos momentos.
+
+Q: Los estudiantes pasan un texto del cuaderno a un procesador y lo entregan igual, sin cambiar la tarea. Según el modelo SAMR, ¿en qué nivel está esa actividad?
++ En sustitución, porque la tecnología reemplaza el medio sin cambiar la función de la tarea.
+- En redefinición, porque cualquier uso del computador crea una tarea que antes era imposible.
+- En modificación, porque cambiar el papel por la pantalla transforma necesariamente el propósito de aprender.
+E: Escribir en el procesador lo mismo que se escribía a mano es sustitución. La redefinición implica tareas nuevas, y el cambio de soporte no basta para hablar de modificación.
+
+Q: Un grupo mide la calidad del aire del barrio, construye un mapa colaborativo en línea y lo comparte con la comunidad para proponer acciones. Según SAMR, ¿qué nivel se acerca más a esta tarea?
++ Redefinición, porque la tecnología permite una tarea colaborativa y pública que difícilmente se haría igual sin ella.
+- Sustitución, porque el mapa digital solo copia una cartelera sin cambiar nada de la tarea.
+- Exploración, porque SAMR clasifica el dominio técnico del docente y no el tipo de tarea.
+E: Crear y compartir un mapa colaborativo con datos propios redefine la tarea. No es una simple sustitución, y exploración es un momento de las competencias TIC, no un nivel de SAMR.
+
+Q: Al planear una clase con simulaciones, la docente articula qué van a aprender de ciencias, cómo lo van a aprender y qué aporta la herramienta. ¿Qué marco describe esa integración?
++ TPACK, porque relaciona el conocimiento tecnológico, el pedagógico y el del contenido.
+- SAMR, porque ese modelo solo enumera las cinco competencias TIC del MEN.
+- El manual de convivencia, porque regula el uso de equipos pero no articula contenido y pedagogía.
+E: TPACK integra conocimiento tecnológico, pedagógico y disciplinar. SAMR describe niveles de la tarea, y el manual de convivencia no es un marco de integración didáctica.
+
+Q: Una institución quiere usar recursos educativos abiertos. ¿Qué característica es propia de esos recursos?
++ Son materiales de enseñanza disponibles para usar, adaptar y compartir, con licencias que precisan esos permisos, como Creative Commons.
+- Son cualquier archivo descargado de internet, aunque prohíba copiarlo o modificarlo.
+- Son únicamente los libros impresos que la biblioteca presta por un día.
+E: Los recursos educativos abiertos se pueden usar y, según la licencia, adaptar y redistribuir. No todo material en línea es abierto, y no se limitan al libro impreso.
+
+Q: En la Resolución 003842 de 2022, el uso de recursos, incluidas las TIC, se vincula con el uso eficiente de recursos pedagógicos. ¿Qué práctica es coherente con esa idea?
++ Seleccionar y aprovechar recursos pertinentes para el aprendizaje, cuidando que estén disponibles y se usen con sentido pedagógico.
+- Usar la herramienta más nueva aunque no se relacione con el objetivo de aprendizaje.
+- Guardar los equipos sin usarlos, para evitar cualquier riesgo y cumplir así con la eficiencia.
+E: El uso eficiente busca pertinencia y aprovechamiento de los recursos para aprender. La novedad por sí sola o el no uso no cumplen ese criterio.
+
+Q: Una docente diseña una secuencia y decide en qué momento un recurso digital ayuda a explorar, practicar o recibir retroalimentación. ¿Cómo se relaciona esto con el diseño curricular y la didáctica?
++ El recurso se integra a los propósitos, las actividades y la evaluación de la secuencia, y no se añade al final como un adorno.
+- El recurso reemplaza la planeación, porque si hay tecnología no hace falta definir propósitos ni actividades.
+- El diseño curricular solo indica el horario de la sala de sistemas, sin relación con la metodología.
+E: En el diseño de una secuencia, las TIC se eligen según el propósito y la metodología. No sustituyen la planeación ni se reducen al horario de una sala.
+
+Q: Para evaluar un aprendizaje, la docente usa un cuestionario en línea que devuelve retroalimentación inmediata sobre los errores. ¿Qué uso es más formativo?
++ Revisar con los estudiantes en qué se equivocaron, explicar el criterio y proponer una nueva oportunidad de mejorar.
+- Asignar la nota automática y cerrar el tema, porque la plataforma ya cumplió la evaluación.
+- Usar el cuestionario solo para controlar quién se conectó, sin mirar las respuestas.
+E: La evaluación formativa usa la evidencia para retroalimentar y mejorar. La nota sola o el control de conexión no aprovechan ese potencial.
+
+Q: Algunos estudiantes no tienen internet estable en casa. La docente quiere mantener un entorno conectado sin excluirlos. ¿Qué decisión es más adecuada?
++ Combinar actividades en línea con materiales descargables o impresos y tiempos flexibles, para que puedan participar y aprender.
+- Exigir conexión permanente y calificar con cero a quien no pueda entrar en el momento indicado.
+- Suspender cualquier recurso digital para todo el grupo, aunque varios sí puedan aprovecharlo con apoyos.
+E: La inclusión en entornos conectados pide alternativas de acceso y flexibilidad. Castigar la falta de conexión o eliminar todo recurso sin analizar apoyos no resuelve la brecha.
+
+Q: En una actividad, los estudiantes deben buscar información, comparar fuentes y justificar cuál es confiable. ¿Qué aprendizaje se favorece además del manejo técnico de la herramienta?
++ La lectura crítica, porque analizan la intención, la confiabilidad y los argumentos de lo que encuentran.
+- La copia literal, porque buscar en internet consiste en reproducir el primer resultado.
+- La memorización de direcciones web, porque el criterio de calidad es recordar muchos enlaces.
+E: Buscar y contrastar fuentes desarrolla lectura crítica. Copiar el primer resultado o memorizar enlaces no implica valorar la información.
+
+Q: Una docente propone una tabla digital con datos de germinación y pide calcular promedios y comparar grupos. ¿Qué competencia se ejercita junto con el uso de la TIC?
++ El razonamiento cuantitativo, porque interpretan datos, calculan y comparan resultados para sacar conclusiones.
+- La psicotécnica de entrevista, porque una tabla digital evalúa solo rasgos de personalidad.
+- La ortografía, porque el único propósito de una tabla es revisar tildes.
+E: Organizar y comparar datos numéricos pone en juego el razonamiento cuantitativo. No se trata de una prueba de personalidad ni solo de ortografía.
+
+Q: Al incorporar una plataforma, la docente acuerda normas de respeto, cuidado de datos personales y uso de los tiempos de conexión. ¿Qué principio pedagógico se refuerza?
++ Un ambiente de aprendizaje seguro y respetuoso, donde la tecnología se usa con responsabilidad y sentido formativo.
+- La competencia entre estudiantes por quién publica más, sin reglas de convivencia.
+- La idea de que en internet no aplican el respeto ni el cuidado de la información personal.
+E: Los entornos conectados también requieren convivencia, cuidado de datos y propósito formativo. La competencia sin reglas o el descuido de la privacidad contradicen ese principio.
+
+Q: Respecto del proceso de aprendizaje, ¿qué aporte puede tener una herramienta digital bien integrada?
++ Permitir explorar, practicar, recibir retroalimentación y relacionar lo nuevo con lo que el estudiante ya sabe.
+- Garantizar el aprendizaje por el solo hecho de proyectar contenidos, sin actividad del estudiante.
+- Reemplazar la mediación docente, porque el programa decide solo qué debe aprender cada grupo.
+E: La tecnología apoya el proceso de aprendizaje cuando el estudiante actúa, relaciona y recibe retroalimentación. Proyectar contenidos o suprimir la mediación no lo garantiza.
+
+Q: Un docente revisa su práctica y nota que usa videos, pero los estudiantes solo los miran. Quiere avanzar hacia un uso más pedagógico. ¿Qué cambio es más pertinente?
++ Proponer preguntas, una producción de los estudiantes y una retroalimentación ligada al propósito de aprendizaje.
+- Aumentar la cantidad de videos, porque más tiempo de pantalla equivale a mayor integración pedagógica.
+- Dejar los videos como premio al final, sin relación con lo que se está aprendiendo.
+E: La competencia pedagógica TIC se ve cuando la herramienta fortalece el aprendizaje. Más pantalla o un uso recreativo desligado del propósito no logran esa integración.

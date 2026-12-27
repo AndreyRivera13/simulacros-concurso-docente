@@ -1,0 +1,423 @@
+{
+ "version": "B",
+ "date": "2026-12-27",
+ "n": 43,
+ "kind": "estudio",
+ "difficulty": "Intermedio-alto",
+ "topics": [
+  {
+   "id": "tecnologia-informatica-y-sociedad-impactos-etica-v2",
+   "title": "Tecnología, informática y sociedad: impactos, ética y sostenibilidad (2.ª vuelta)",
+   "track": "Disciplinar: Tecnología e Informática",
+   "questions": [
+    {
+     "q": "En clase se analiza el uso masivo del teléfono celular. ¿Qué enfoque permite mirar a la vez sus beneficios, sus impactos y la responsabilidad de quienes lo usan?",
+     "options": [
+      "Un enfoque que declara al celular bueno o malo en sí mismo, sin mirar el uso ni el contexto.",
+      "El enfoque de ciencia, tecnología y sociedad, que examina críticamente cómo la tecnología afecta la vida y pide tomar posición.",
+      "Un enfoque que solo enseña a encender el equipo, porque el impacto social no hace parte del área."
+     ],
+     "answer": 1,
+     "explanation": "El enfoque CTS analiza efectos sociales y favorece decisiones informadas. Reducir el tema al manejo técnico o juzgar la tecnología como buena o mala en sí misma deja fuera ese análisis."
+    },
+    {
+     "q": "Un grupo afirma que toda tecnología es neutral y que sus efectos dependen únicamente de la publicidad. ¿Cuál es la corrección más adecuada?",
+     "options": [
+      "Las tecnologías tienen impactos previstos e imprevistos, positivos y negativos, y esos efectos dependen también del diseño, el uso y el contexto.",
+      "Los impactos solo pueden ser positivos si el producto es reciente y costoso.",
+      "La tecnología siempre es neutral, porque los objetos no se relacionan con las personas ni con el ambiente."
+     ],
+     "answer": 0,
+     "explanation": "Ninguna tecnología es neutral en sus efectos. Hay impactos sociales, ambientales, económicos y culturales que dependen del contexto y del uso, no solo de la novedad o el precio."
+    },
+    {
+     "q": "Al estudiar el ciclo de vida de un computador, ¿qué secuencia describe mejor ese análisis?",
+     "options": [
+      "Solo la compra y el uso, porque lo que ocurre antes de venderlo o después de desecharlo no cuenta.",
+      "Extracción de materiales, producción, uso y disposición final, considerando los impactos de cada etapa.",
+      "Únicamente el precio de venta, porque el ciclo de vida es un cálculo comercial."
+     ],
+     "answer": 1,
+     "explanation": "El ciclo de vida incluye desde la extracción hasta la disposición final. Mirar solo la compra o el precio omite impactos ambientales y sociales relevantes."
+    },
+    {
+     "q": "En el colegio se acumulan cargadores, pilas y equipos dañados. ¿Qué son los RAEE y cuál es un manejo responsable?",
+     "options": [
+      "Son equipos nuevos en garantía, que se desechan solo si cambia el modelo de moda.",
+      "Son residuos de aparatos eléctricos y electrónicos, que deben separarse y entregarse a gestores autorizados, no mezclarse con la basura común.",
+      "Son residuos orgánicos de la cafetería, que pueden compostarse junto con los cargadores."
+     ],
+     "answer": 1,
+     "explanation": "RAEE designa residuos de aparatos eléctricos y electrónicos. Requieren manejo especial por sus materiales, y no son residuos orgánicos ni equipos nuevos."
+    },
+    {
+     "q": "Una empresa lanza cada año un modelo casi igual y dificulta la reparación del anterior. ¿Qué concepto ayuda a analizar esa práctica?",
+     "options": [
+      "La obsolescencia programada, cuando un producto se diseña o se promueve para que se reemplace antes de agotar su vida útil.",
+      "El desarrollo sostenible, porque cambiar de modelo cada año protege los recursos de las generaciones futuras.",
+      "La tecnología apropiada, porque dificultar la reparación adapta el producto a las necesidades de la comunidad."
+     ],
+     "answer": 0,
+     "explanation": "La obsolescencia programada acorta la vida útil y aumenta residuos. No equivale a sostenibilidad ni a tecnología apropiada."
+    },
+    {
+     "q": "En una zona rural hay menos acceso a internet, equipos y formación para usarlos que en una ciudad cercana. ¿Qué concepto describe esa desigualdad?",
+     "options": [
+      "La obsolescencia, porque la falta de internet significa que los equipos rurales ya cumplieron su vida útil.",
+      "La neutralidad tecnológica, porque las desigualdades de acceso no se consideran un impacto social.",
+      "La brecha digital, que incluye diferencias de acceso, uso y apropiación de las tecnologías."
+     ],
+     "answer": 2,
+     "explanation": "La brecha digital abarca acceso, uso y apropiación, y puede relacionarse con territorio, ingresos, edad o discapacidad. No es obsolescencia ni prueba de neutralidad."
+    },
+    {
+     "q": "Un proyecto propone construir un filtro de agua con materiales locales, fácil de mantener por la comunidad. ¿Qué idea se acerca más a esa decisión?",
+     "options": [
+      "La obsolescencia programada, porque un filtro local debe dañarse pronto para comprar otro.",
+      "La brecha digital, porque cualquier solución con materiales locales es un problema de internet.",
+      "La tecnología apropiada, porque responde al contexto, a los recursos y a las capacidades de quienes la van a usar."
+     ],
+     "answer": 2,
+     "explanation": "La tecnología apropiada se ajusta al contexto y a los recursos de la comunidad. No busca acortar la vida útil ni se define por la conectividad."
+    },
+    {
+     "q": "Los estudiantes debaten si instalar cámaras en todos los espacios del colegio. ¿Qué pregunta es más propia de una mirada ética?",
+     "options": [
+      "Cómo instalarlas sin avisar, porque informar a la comunidad impide el avance tecnológico.",
+      "Qué se gana en seguridad, qué se afecta en la privacidad y quién decide y responde por el uso de esas imágenes.",
+      "Cuál es la marca más barata, porque la ética se reduce al precio del equipo."
+     ],
+     "answer": 1,
+     "explanation": "La ética tecnológica considera privacidad, responsabilidad y participación. El precio o la instalación oculta no resuelven esas preguntas."
+    },
+    {
+     "q": "Según la idea de desarrollo sostenible, ¿qué criterio debe orientar una decisión tecnológica?",
+     "options": [
+      "Atender solo el beneficio económico inmediato de quien vende la tecnología.",
+      "Aumentar el consumo de productos nuevos, aunque se agoten recursos y se multipliquen los residuos.",
+      "Satisfacer necesidades presentes sin comprometer la posibilidad de que las generaciones futuras satisfagan las suyas."
+     ],
+     "answer": 2,
+     "explanation": "El desarrollo sostenible equilibra necesidades actuales y futuras. El consumo sin límite o el beneficio inmediato de un vendedor no cumplen ese criterio."
+    },
+    {
+     "q": "Un grupo analiza la extracción de minerales usados en baterías y celulares. ¿Qué impacto conviene incluir?",
+     "options": [
+      "Impactos ambientales y sociales en los lugares de extracción, además de los beneficios de comunicación que ofrecen esos aparatos.",
+      "Ninguno, porque los minerales de los aparatos electrónicos no se extraen de la naturaleza.",
+      "Solo el diseño de la pantalla, porque la extracción ocurre lejos y no forma parte del impacto."
+     ],
+     "answer": 0,
+     "explanation": "El análisis de impactos mira el ciclo completo, incluida la extracción. Los beneficios de uso no borran los efectos ambientales y sociales asociados."
+    },
+    {
+     "q": "En un debate, un estudiante dice que prohibir el celular en el colegio es la única forma de educar en tecnología y sociedad. ¿Qué respuesta es más completa?",
+     "options": [
+      "No hay que hablar del celular, porque cualquier análisis crítico frena la innovación.",
+      "La prohibición basta, porque este componente consiste solo en impedir el uso de dispositivos.",
+      "Además de acuerdos de uso, conviene analizar impactos, derechos, riesgos y alternativas, para que los estudiantes tomen decisiones informadas."
+     ],
+     "answer": 2,
+     "explanation": "El componente de tecnología y sociedad busca una mirada ética, crítica y participativa. Una prohibición aislada no desarrolla esa capacidad de decidir."
+    },
+    {
+     "q": "Una aplicación pide datos personales de estudiantes menores de edad para mostrar publicidad. ¿Qué orientación es coherente con la protección de datos?",
+     "options": [
+      "Publicar los datos en el grupo del curso, para que todos verifiquen la publicidad.",
+      "Informar, limitar la recolección a lo necesario y cuidar el consentimiento y la finalidad, conforme a la protección de datos personales.",
+      "Entregar todos los datos, porque si la aplicación es educativa no existe riesgo de uso indebido."
+     ],
+     "answer": 1,
+     "explanation": "La Ley 1581 de 2012 protege los datos personales. Recolectar sin necesidad, sin información o difundirlos sin cuidado vulnera esa protección."
+    },
+    {
+     "q": "Al evaluar un videojuego, la docente pide identificar efectos en la salud, las relaciones y el tiempo de estudio, no solo si \"gusta\". ¿Qué se está promoviendo?",
+     "options": [
+      "Una calificación técnica del procesador, porque el impacto social no se puede discutir en clase.",
+      "Una aceptación automática, porque si un producto es popular no tiene efectos negativos.",
+      "Una valoración crítica de impactos sociales, culturales y de salud, más allá del gusto o la novedad."
+     ],
+     "answer": 2,
+     "explanation": "Evaluar tecnología incluye efectos en las personas y la convivencia. El gusto o la popularidad no sustituyen ese análisis."
+    },
+    {
+     "q": "Una comunidad quiere decidir si adopta un sistema de riego automatizado. ¿Qué participación es coherente con la dimensión política de este componente?",
+     "options": [
+      "Dejar la decisión solo al proveedor, porque la comunidad no debe opinar sobre tecnología.",
+      "Escuchar a quienes usarán el sistema, revisar costos, agua disponible e impactos, y decidir con información.",
+      "Adoptarlo de inmediato si es moderno, sin revisar el contexto ni a las personas afectadas."
+     ],
+     "answer": 1,
+     "explanation": "La dimensión política implica participación en decisiones tecnológicas. Excluir a la comunidad o decidir solo por la novedad va en contra de esa mirada."
+    },
+    {
+     "q": "Después de una campaña, el colegio repara equipos, reutiliza piezas y organiza la entrega de lo que ya no sirve. ¿Qué aprendizaje integra mejor?",
+     "options": [
+      "La idea de botar todo junto, porque reparar impide conocer tecnología nueva.",
+      "La idea de que la sostenibilidad solo aplica a la siembra de árboles, no a los aparatos.",
+      "La responsabilidad sobre el ciclo de vida y los residuos electrónicos, orientada a reducir impactos."
+     ],
+     "answer": 2,
+     "explanation": "Reparar, reutilizar y disponer adecuadamente los RAEE son acciones frente al ciclo de vida. Desechar sin criterio o limitar la sostenibilidad a otros temas reduce el aprendizaje."
+    },
+    {
+     "q": "Un estudiante comparte una foto de un compañero sin permiso y dice que, como está en internet, ya es pública. ¿Qué criterio ético corresponde?",
+     "options": [
+      "El respeto por la privacidad y la imagen de las personas, que no desaparece porque el contenido circule en una red.",
+      "La obligación de difundir la foto, porque compartirla aumenta el aprendizaje del grupo.",
+      "La libertad de publicar cualquier dato ajeno, porque en internet no hay responsabilidad."
+     ],
+     "answer": 0,
+     "explanation": "El uso ético de la tecnología incluye privacidad, consentimiento y respeto. Que algo pueda circular no autoriza a difundirlo."
+    },
+    {
+     "q": "En una actividad se comparan impactos previstos, como facilitar trámites en línea, e imprevistos, como nuevas formas de fraude. ¿Qué conclusión es adecuada?",
+     "options": [
+      "Los impactos imprevistos demuestran que la tecnología no tiene relación con la sociedad.",
+      "Una misma tecnología puede traer beneficios y riesgos no anticipados, por eso conviene evaluarla de manera continua.",
+      "Si un beneficio fue previsto, los riesgos posteriores no deben analizarse."
+     ],
+     "answer": 1,
+     "explanation": "Los impactos pueden ser previstos o imprevistos. Evaluar la tecnología implica revisar ambos, porque sus efectos sociales no se agotan en el propósito inicial."
+    },
+    {
+     "q": "La Guía 30 y las orientaciones del área plantean formar para evaluar, usar y disponer productos tecnológicos con criterio. ¿Qué dimensiones se destacan en esa formación?",
+     "options": [
+      "Las dimensiones ética, crítica y política, orientadas a reducir impactos y favorecer el bienestar de las comunidades.",
+      "Solo la dimensión comercial, orientada a comprar el producto más reciente.",
+      "Solo la dimensión memorística, orientada a repetir nombres de aparatos sin valorarlos."
+     ],
+     "answer": 0,
+     "explanation": "Ese componente forma en una mirada ética, crítica y política sobre el uso y la disposición de la tecnología. No se reduce a comprar ni a memorizar nombres."
+    },
+    {
+     "q": "Un municipio entrega tabletas, pero no hay conectividad, acompañamiento docente ni contenidos pertinentes. ¿Qué análisis es más completo?",
+     "options": [
+      "Entregar equipos no cierra la brecha digital si faltan acceso real, uso con sentido y apropiación.",
+      "La brecha queda cerrada al entregar el aparato, porque el acceso se mide solo por la cantidad de equipos.",
+      "El problema es únicamente estético, porque las tabletas no cambian las condiciones de aprendizaje."
+     ],
+     "answer": 0,
+     "explanation": "La brecha digital incluye acceso, uso y apropiación. La entrega de dispositivos, sin conectividad ni mediación, no garantiza inclusión."
+    },
+    {
+     "q": "Al cerrar un proyecto, los estudiantes proponen acuerdos de uso responsable de redes, reparación de equipos y una consulta a la comunidad. ¿Qué muestran esas propuestas?",
+     "options": [
+      "Que pueden pasar del análisis de impactos a acciones y decisiones responsables frente a la tecnología.",
+      "Que el análisis CTS termina cuando se describe un aparato, sin llegar a proponer acciones.",
+      "Que la responsabilidad tecnológica corresponde solo a las empresas, nunca a la escuela ni a la comunidad."
+     ],
+     "answer": 0,
+     "explanation": "El enfoque busca comprender impactos y tomar posición mediante acciones. La escuela y la comunidad también pueden participar en esas decisiones."
+    }
+   ]
+  },
+  {
+   "id": "convivencia-escolar-ley-1620-de-2013-y-decreto-1-v2",
+   "title": "Convivencia escolar: Ley 1620 de 2013 y Decreto 1965 de 2013 (2.ª vuelta)",
+   "track": "Leyes y conocimiento general del concurso",
+   "questions": [
+    {
+     "q": "En una institución se revisa quién debe liderar el Comité Escolar de Convivencia. ¿Quién lo preside?",
+     "options": [
+      "El rector o director del establecimiento educativo.",
+      "El personero estudiantil, porque representa a los estudiantes.",
+      "El presidente del consejo de padres, porque convoca a las familias."
+     ],
+     "answer": 0,
+     "explanation": "El Comité Escolar de Convivencia es presidido por el rector o director. El personero y el presidente del consejo de padres pueden integrarlo, pero no lo presiden."
+    },
+    {
+     "q": "El orientador explica que la ruta de atención integral tiene componentes que no se reducen a sancionar. ¿Cuáles son esos componentes?",
+     "options": [
+      "Promoción, prevención, atención y seguimiento.",
+      "Diagnóstico, castigo, traslado y cierre.",
+      "Sanción, expulsión, matrícula y archivo."
+     ],
+     "answer": 0,
+     "explanation": "La Ruta de Atención Integral comprende promoción, prevención, atención y seguimiento. La sanción no es uno de sus componentes."
+    },
+    {
+     "q": "Durante una jornada de bienvenida se fortalecen el respeto, el cuidado mutuo y el ejercicio de los derechos, antes de que ocurra un conflicto. ¿Qué componente de la ruta se trabaja principalmente?",
+     "options": [
+      "La atención, porque toda actividad de bienvenida responde a un hecho de violencia ya ocurrido.",
+      "El seguimiento, porque promover la convivencia consiste en vigilar expedientes cerrados.",
+      "La promoción, porque fomenta un clima escolar favorable y el ejercicio de los derechos."
+     ],
+     "answer": 2,
+     "explanation": "La promoción busca fortalecer la convivencia y los derechos. No equivale a atender un caso ya ocurrido ni a hacer seguimiento de expedientes."
+    },
+    {
+     "q": "El comité identifica cursos donde se repiten burlas y organiza acciones para intervenir esos factores de riesgo. ¿Qué componente de la ruta corresponde?",
+     "options": [
+      "La promoción, porque prevenir y promover son exactamente el mismo componente y no se distinguen.",
+      "La prevención, porque actúa sobre factores de riesgo para evitar que las situaciones se presenten o se agraven.",
+      "La atención, porque prevenir significa sancionar después de que ocurre un presunto delito."
+     ],
+     "answer": 1,
+     "explanation": "La prevención interviene factores de riesgo. Se distingue de la promoción, que fortalece el clima y los derechos, y de la atención, que responde cuando la situación ocurre."
+    },
+    {
+     "q": "Dos estudiantes se gritan por un turno en la sala de sistemas. Es un hecho aislado y nadie resulta lesionado. ¿Cómo se clasifica, en principio?",
+     "options": [
+      "Como situación tipo III, porque cualquier grito en el colegio es un presunto delito.",
+      "Como situación tipo I, porque es un conflicto manejado de manera inadecuada, esporádico y sin daño al cuerpo o a la salud.",
+      "Como acoso escolar, porque una sola discusión aislada ya es bullying."
+     ],
+     "answer": 1,
+     "explanation": "Las situaciones tipo I son conflictos esporádicos que afectan el clima sin daño al cuerpo o a la salud. No son por sí mismas delito ni acoso, que requiere repetición y desequilibrio de poder."
+    },
+    {
+     "q": "Un grupo envía de manera repetida mensajes humillantes a un compañero por un chat del curso, sin que el hecho constituya delito. ¿Cómo se clasifica?",
+     "options": [
+      "Como ciberacoso y situación tipo II, porque es una agresión reiterada mediante tecnologías, que no constituye delito.",
+      "Como situación tipo I, porque lo que ocurre en un chat nunca afecta la convivencia escolar.",
+      "Como una falta que debe conciliarse en secreto, sin informar a las familias ni al comité."
+     ],
+     "answer": 0,
+     "explanation": "El ciberacoso usa tecnologías para agredir de forma deliberada. Si es reiterado y no es delito, se ubica en el tipo II, con atención, información a las familias y reporte según el protocolo."
+    },
+    {
+     "q": "Un estudiante es golpeado una vez y presenta un daño en el cuerpo que no genera incapacidad. No hay un delito que deba denunciarse como tal. ¿Qué tipo de situación es?",
+     "options": [
+      "Tipo I, porque cualquier golpe sin incapacidad se considera un conflicto menor sin daño.",
+      "Tipo II, porque hay daño al cuerpo o a la salud sin incapacidad y no se trata de un presunto delito.",
+      "Tipo III, porque todo golpe, aunque no sea delito ni cause incapacidad, se denuncia como tipo III."
+     ],
+     "answer": 1,
+     "explanation": "El tipo II incluye agresiones con daño al cuerpo o a la salud sin incapacidad, cuando no constituyen delito. El tipo I no incluye ese daño, y el tipo III corresponde a presuntos delitos."
+    },
+    {
+     "q": "Un docente conoce un presunto delito contra la libertad, integridad y formación sexual de un estudiante. ¿Qué debe hacer?",
+     "options": [
+      "Conciliar entre las partes dentro del salón y guardar reserva, sin informar a ninguna autoridad.",
+      "Activar el protocolo de situaciones tipo III e informar de inmediato a la autoridad competente, como la Policía de Infancia y Adolescencia.",
+      "Esperar a que el hecho se repita varias veces, porque un presunto delito solo se atiende si es reiterado."
+     ],
+     "answer": 1,
+     "explanation": "Las situaciones tipo III son presuntos delitos y no se concilian en el aula. Se informa de inmediato a la autoridad competente y se sigue el protocolo."
+    },
+    {
+     "q": "¿Cómo define la Ley 1620 de 2013 el acoso escolar?",
+     "options": [
+      "Como una estrategia pedagógica para corregir el bajo rendimiento académico.",
+      "Como cualquier desacuerdo ocasional entre estudiantes, aunque no haya intención ni repetición.",
+      "Como una conducta negativa, intencional, repetida y sistemática de agresión o intimidación, en una relación de desequilibrio de poder."
+     ],
+     "answer": 2,
+     "explanation": "El acoso escolar implica intención, repetición y desequilibrio de poder. Un desacuerdo aislado no es acoso, y no es una estrategia pedagógica."
+    },
+    {
+     "q": "El Decreto 1965 de 2013 cumple una función frente a la Ley 1620. ¿Cuál es?",
+     "options": [
+      "Derogar la Ley 1620 y reemplazarla por un manual interno de cada colegio.",
+      "Crear únicamente el concurso de méritos para docentes.",
+      "Reglamentar la Ley 1620 de 2013, precisando aspectos como los comités, la ruta y los protocolos."
+     ],
+     "answer": 2,
+     "explanation": "El Decreto 1965 de 2013 reglamenta la Ley 1620. No la deroga ni regula el concurso docente."
+    },
+    {
+     "q": "¿Con qué periodicidad mínima debe sesionar de manera ordinaria el Comité Escolar de Convivencia?",
+     "options": [
+      "Al menos una vez cada dos meses.",
+      "Solo una vez al año, al iniciar el calendario escolar.",
+      "Únicamente cuando ocurre una situación tipo III."
+     ],
+     "answer": 0,
+     "explanation": "El comité sesiona ordinariamente al menos una vez cada dos meses. No se limita a una reunión anual ni solo a los casos tipo III."
+    },
+    {
+     "q": "Además del rector, ¿quién hace parte del Comité Escolar de Convivencia?",
+     "options": [
+      "Únicamente los padres que lo soliciten por escrito, sin representación estudiantil.",
+      "El personero estudiantil, entre otros integrantes previstos por la norma.",
+      "Solo el docente de la asignatura en la que ocurrió el conflicto."
+     ],
+     "answer": 1,
+     "explanation": "El comité incluye, entre otros, al personero estudiantil, orientación, coordinación, representantes de padres y estudiantes y un docente que lidere la convivencia. No se reduce a quien pida asistir ni al docente del caso."
+    },
+    {
+     "q": "Una situación tipo II requiere atención. ¿Cuál es una actuación coherente con el protocolo?",
+     "options": [
+      "Publicar los nombres de los involucrados para que el curso decida la sanción.",
+      "Brindar atención inmediata si hay afectación, informar a las familias, adoptar medidas de protección y reportar al comité.",
+      "Dejar que los estudiantes lo resuelvan solos, porque el colegio no interviene en situaciones tipo II."
+     ],
+     "answer": 1,
+     "explanation": "En tipo II se atiende, se protege, se informa a las familias y se involucra al comité según el protocolo. No se abandona el caso ni se expone la identidad de los estudiantes."
+    },
+    {
+     "q": "En el manejo de un caso, un coordinador quiere contar los detalles en la sala de profesores, con nombres. ¿Qué principio debe orientar el manejo de esa información?",
+     "options": [
+      "La confidencialidad, para proteger la identidad y los datos de las personas involucradas.",
+      "La publicidad amplia, porque divulgar nombres previene mejor que reservar la información.",
+      "La indiferencia, porque los datos de convivencia no requieren ningún cuidado."
+     ],
+     "answer": 0,
+     "explanation": "La información de los casos se maneja con reserva y protección de datos. Divulgar nombres expone a los estudiantes."
+    },
+    {
+     "q": "El manual de convivencia debe actualizarse en relación con la Ley 1620. ¿Qué debe incorporar?",
+     "options": [
+      "Solo el listado de útiles escolares, sin reglas de convivencia.",
+      "Únicamente las sanciones económicas para las familias.",
+      "Las pautas y los protocolos de la ruta de atención integral y la clasificación de las situaciones."
+     ],
+     "answer": 2,
+     "explanation": "El manual de convivencia incorpora pautas, protocolos y el tratamiento de las situaciones. No se reduce a útiles ni a cobros."
+    },
+    {
+     "q": "Un docente presencia una situación tipo I. ¿Qué actuación es más adecuada al inicio?",
+     "options": [
+      "Mediar de forma pedagógica, escuchar a las partes y favorecer una reparación, sin tratar el hecho como un delito.",
+      "Ignorar el conflicto, porque las situaciones tipo I no requieren ninguna intervención.",
+      "Remitir de inmediato a la Policía de Infancia y Adolescencia, como si fuera tipo III."
+     ],
+     "answer": 0,
+     "explanation": "Las situaciones tipo I se atienden en el establecimiento con mediación y acciones pedagógicas. No se denuncian como tipo III ni se dejan sin atención."
+    },
+    {
+     "q": "Después de atender un caso, el comité revisa si las medidas funcionaron y si la situación se repite. ¿Qué componente de la ruta es ese?",
+     "options": [
+      "El seguimiento, porque verifica la evolución del caso y la efectividad de las acciones.",
+      "La promoción, porque revisar un caso ya atendido es lo mismo que una campaña inicial de derechos.",
+      "La matrícula, porque el seguimiento consiste solo en renovar el cupo."
+     ],
+     "answer": 0,
+     "explanation": "El seguimiento acompaña y verifica lo actuado. No es la promoción inicial ni un trámite de matrícula."
+    },
+    {
+     "q": "Un estudiante de 14 años relata maltrato en su casa. ¿Qué debe orientar la actuación del docente?",
+     "options": [
+      "Confrontar a la familia en público durante una formación, para exponer el caso.",
+      "Guardar el secreto y no informar, aunque haya riesgo para el estudiante.",
+      "Proteger al estudiante, informar a las instancias competentes y activar la ruta, de acuerdo con la protección de niños, niñas y adolescentes."
+     ],
+     "answer": 2,
+     "explanation": "Ante posible vulneración de derechos, prima la protección y la activación de las rutas e instancias competentes. El silencio o la exposición pública no protegen al estudiante."
+    },
+    {
+     "q": "En Tecnología e Informática, un grupo crea y difunde una imagen que ridiculiza a una compañera. ¿Cuál es la reacción docente más adecuada?",
+     "options": [
+      "Tratarlo solo como un ejercicio técnico de edición, sin considerar la afectación.",
+      "Detener la difusión, proteger a la estudiante, valorar si hay reiteración o daño y activar el protocolo de convivencia que corresponda.",
+      "Pedir que la imagen circule más, para que el grupo aprenda las consecuencias por su cuenta."
+     ],
+     "answer": 1,
+     "explanation": "La difusión que ridiculiza afecta la convivencia y puede ser ciberacoso. Corresponde proteger, detener la difusión y aplicar el protocolo, no ampliar el daño ni ignorarlo."
+    },
+    {
+     "q": "El Sistema Nacional de Convivencia Escolar se organiza en niveles. ¿Cuál es una descripción correcta?",
+     "options": [
+      "Lo conforma únicamente la Policía, sin participación de las instituciones educativas.",
+      "Existe solo dentro de cada salón, sin comités institucionales ni territoriales.",
+      "Incluye instancias nacionales, territoriales y el comité escolar de convivencia de cada establecimiento."
+     ],
+     "answer": 2,
+     "explanation": "El sistema tiene nivel nacional, niveles territoriales y el comité escolar de cada establecimiento. No se limita al salón ni excluye a las instituciones educativas."
+    }
+   ]
+  }
+ ]
+}
