@@ -1,0 +1,423 @@
+{
+ "version": "A",
+ "date": "2026-12-28",
+ "n": 44,
+ "kind": "estudio",
+ "difficulty": "Intermedio-alto",
+ "topics": [
+  {
+   "id": "ciencias-de-la-tierra-y-el-espacio",
+   "title": "Ciencias de la Tierra y el espacio",
+   "track": "Disciplinar: Ciencias Naturales y Ed. Ambiental",
+   "questions": [
+    {
+     "q": "En clase de sexto, un estudiante dice que en diciembre hace más calor porque la Tierra está más cerca del Sol. ¿Cuál es la explicación correcta de las estaciones?",
+     "options": [
+      "Las estaciones se deben a la inclinación del eje terrestre, que cambia el ángulo y la duración con que llega la luz solar a cada hemisferio.",
+      "Las estaciones se deben a que la órbita acerca y aleja la Tierra del Sol a lo largo del año.",
+      "Las estaciones se deben a que la Luna tapa parte de la luz solar en unos meses y no en otros."
+     ],
+     "answer": 0,
+     "explanation": "La inclinación del eje, de unos 23,5°, hace que un hemisferio reciba la luz más directa y durante más horas en su verano. La distancia al Sol varía poco y, además, la Tierra está más cerca del Sol a comienzos de enero, en pleno invierno del hemisferio norte. La Luna no produce las estaciones."
+    },
+    {
+     "q": "Una docente en Cúcuta pregunta por qué allí no se viven las cuatro estaciones como en países de latitudes medias. ¿Qué respuesta es más precisa?",
+     "options": [
+      "Cerca del ecuador la Tierra no rota, y por eso el clima permanece igual todos los meses.",
+      "Cerca del ecuador no llega la luz del Sol de forma inclinada en ningún momento, y por eso no hay cambios de temperatura.",
+      "Cerca del ecuador la inclinación del eje cambia poco el ángulo de incidencia solar a lo largo del año, así que predominan temporadas de lluvia y de sequía."
+     ],
+     "answer": 2,
+     "explanation": "En la zona ecuatorial la variación estacional de la insolación es menor, y el régimen climático se organiza sobre todo en periodos lluviosos y secos. La rotación ocurre en todo el planeta, y la luz sí puede llegar inclinada, pero su cambio anual es pequeño."
+    },
+    {
+     "q": "Al estudiar los pisos térmicos, un grupo compara la temperatura de un municipio de baja altitud con la de un páramo. ¿Qué relación deben reconocer?",
+     "options": [
+      "A mayor altitud, la temperatura media suele ser mayor, porque el aire está más cerca del Sol.",
+      "La altitud no influye en la temperatura; solo influye la latitud del lugar.",
+      "A mayor altitud, la temperatura media suele ser menor, por eso en Colombia hay pisos térmicos distintos en distancias cortas."
+     ],
+     "answer": 2,
+     "explanation": "En la troposfera la temperatura disminuye, en promedio, al aumentar la altitud. Por eso Colombia tiene pisos cálido, templado, frío y de páramo. Estar más alto no acerca de manera relevante al Sol, y la latitud no es el único factor."
+    },
+    {
+     "q": "Los estudiantes observan la Luna durante un mes y anotan que su parte iluminada cambia. ¿Cuál es la causa de las fases lunares?",
+     "options": [
+      "La posición relativa de la Luna, la Tierra y el Sol hace que desde la Tierra se vea una porción distinta de la cara iluminada de la Luna.",
+      "La Luna emite luz propia que aumenta y disminuye a lo largo del mes.",
+      "La sombra de la Tierra cubre cada noche una parte distinta de la Luna, y eso produce las fases."
+     ],
+     "answer": 0,
+     "explanation": "La Luna refleja la luz del Sol. Según su posición en la órbita, vemos más o menos de esa cara iluminada. La sombra de la Tierra sobre la Luna corresponde a un eclipse lunar, no a las fases, y la Luna no emite luz propia."
+    },
+    {
+     "q": "En un modelo de eclipse solar, ¿cómo deben ubicarse el Sol, la Luna y la Tierra?",
+     "options": [
+      "La Luna debe quedar entre el Sol y la Tierra, de modo que proyecte su sombra sobre una parte de la Tierra.",
+      "El Sol debe quedar entre la Tierra y la Luna, de modo que la Luna quede a oscuras por completo.",
+      "La Tierra debe quedar entre el Sol y la Luna, de modo que su sombra cubra la Luna."
+     ],
+     "answer": 0,
+     "explanation": "El eclipse solar ocurre cuando la Luna se interpone entre el Sol y la Tierra. Si la Tierra queda entre el Sol y la Luna, se produce un eclipse lunar. El Sol no puede quedar entre ambos cuerpos en esa alineación."
+    },
+    {
+     "q": "Una estudiante pregunta por qué el nivel del mar sube y baja de forma periódica en la costa. ¿Qué explicación es adecuada para el aula?",
+     "options": [
+      "Las mareas se deben al viento que empuja el agua hacia la playa durante el día y la retira en la noche.",
+      "Las mareas se deben principalmente a la atracción gravitacional de la Luna, con una contribución menor del Sol.",
+      "Las mareas se deben a que el agua del mar se dilata con el calor del mediodía y se contrae en la noche."
+     ],
+     "answer": 1,
+     "explanation": "La gravedad lunar deforma la masa de agua de los océanos y origina las mareas; el Sol también influye, aunque menos. El viento produce oleaje, no el ciclo regular de mareas, y la dilatación térmica no explica ese ciclo."
+    },
+    {
+     "q": "Al ordenar los planetas, un grupo discute si Plutón debe contarse como planeta. ¿Qué clasificación es la aceptada desde 2006?",
+     "options": [
+      "Plutón se clasifica como planeta enano, y el sistema solar tiene ocho planetas.",
+      "Plutón sigue siendo el noveno planeta, porque orbita al Sol igual que los demás.",
+      "Plutón se clasifica como satélite de Neptuno, porque su órbita está cerca de ese planeta."
+     ],
+     "answer": 0,
+     "explanation": "Desde 2006, la Unión Astronómica Internacional clasifica a Plutón como planeta enano. El sistema solar tiene ocho planetas. Orbitar al Sol no basta para ser planeta, y Plutón no es satélite de Neptuno."
+    },
+    {
+     "q": "¿Cuál es una diferencia correcta entre los planetas interiores y los exteriores del sistema solar?",
+     "options": [
+      "Mercurio, Venus, la Tierra y Marte son gaseosos; Júpiter, Saturno, Urano y Neptuno son rocosos.",
+      "Todos los planetas son rocosos y solo se diferencian por el tamaño y el color.",
+      "Mercurio, Venus, la Tierra y Marte son rocosos; Júpiter, Saturno, Urano y Neptuno son gigantes gaseosos o helados."
+     ],
+     "answer": 2,
+     "explanation": "Los cuatro planetas más cercanos al Sol son terrestres o rocosos. Los cuatro exteriores son gigantes, gaseosos o de hielos. No todos tienen la misma composición."
+    },
+    {
+     "q": "Un estudiante dice que un año luz es el tiempo que tarda la luz en dar una vuelta a la Tierra. ¿Qué corrección es adecuada?",
+     "options": [
+      "El año luz es una unidad de tiempo equivalente a 365 días luz.",
+      "El año luz es una unidad de distancia: la distancia que recorre la luz en un año.",
+      "El año luz mide la edad de una estrella desde que empezó a emitir luz."
+     ],
+     "answer": 1,
+     "explanation": "Aunque su nombre incluye la palabra año, el año luz mide distancia, no tiempo ni edad. Es la distancia recorrida por la luz durante un año."
+    },
+    {
+     "q": "Al comparar las capas internas de la Tierra, ¿qué descripción es correcta?",
+     "options": [
+      "El núcleo interno es líquido y el externo es sólido, y ambos están por encima del manto.",
+      "La corteza es la capa externa sólida; el manto está debajo; el núcleo externo es líquido y el núcleo interno es sólido.",
+      "La corteza es líquida; el manto es gaseoso; todo el núcleo es líquido."
+     ],
+     "answer": 1,
+     "explanation": "La estructura composicional distingue corteza, manto y núcleo. El núcleo externo es líquido y el interno es sólido. El núcleo está en el interior, no por encima del manto."
+    },
+    {
+     "q": "En un esquema de tectónica, la docente pide ubicar la litosfera y la astenosfera. ¿Cuál relación es correcta?",
+     "options": [
+      "La litosfera es rígida e incluye la corteza y la parte superior del manto; descansa sobre la astenosfera, que es más plástica.",
+      "La litosfera es la capa líquida del núcleo y la astenosfera es la atmósfera inferior.",
+      "La astenosfera es rígida y forma las placas, mientras la litosfera es el aire que las rodea."
+     ],
+     "answer": 0,
+     "explanation": "Las placas tectónicas forman parte de la litosfera rígida, que se desplaza sobre la astenosfera, de comportamiento más plástico. Ninguna de las dos es una capa de aire ni el núcleo líquido."
+    },
+    {
+     "q": "¿Por qué se mueven las placas tectónicas, según el modelo que se enseña en la educación básica?",
+     "options": [
+      "Porque la Luna empuja las placas cada vez que hay marea alta.",
+      "Porque los ríos erosionan los bordes y obligan a las placas a girar sobre sí mismas.",
+      "Por las corrientes de convección del manto, que transportan calor desde el interior hacia zonas más superficiales."
+     ],
+     "answer": 2,
+     "explanation": "El modelo escolar explica el movimiento de las placas por la convección del manto. Las mareas y la erosión fluvial no son el motor de ese movimiento."
+    },
+    {
+     "q": "Colombia tiene volcanes y sismos frecuentes en la cordillera de los Andes. ¿Qué proceso tectónico explica mejor esa actividad?",
+     "options": [
+      "La separación de dos placas en una dorsal ubicada en el centro de la cordillera Oriental.",
+      "La subducción de la placa de Nazca bajo la placa Sudamericana, en un límite convergente.",
+      "El deslizamiento horizontal de la Luna sobre la corteza continental colombiana."
+     ],
+     "answer": 1,
+     "explanation": "En el borde occidental de Suramérica, la placa de Nazca se introduce bajo la Sudamericana. Esa convergencia se relaciona con la formación de los Andes y con volcanes y sismos. No se trata de una dorsal en la cordillera ni de un efecto lunar."
+    },
+    {
+     "q": "En una dorsal oceánica, dos placas se alejan y asciende material del manto. ¿Qué tipo de límite es?",
+     "options": [
+      "Un límite convergente, donde una placa se hunde debajo de la otra.",
+      "Un límite divergente, donde las placas se separan y se forma nueva corteza oceánica.",
+      "Un límite transformante, donde las placas se deslizan lateralmente sin separarse."
+     ],
+     "answer": 1,
+     "explanation": "En los límites divergentes las placas se alejan y el magma que asciende forma corteza nueva, como en las dorsales. En los convergentes hay choque o subducción, y en los transformantes hay desplazamiento lateral."
+    },
+    {
+     "q": "Dos placas se desplazan una junto a la otra, en sentidos opuestos, sin crear ni destruir corteza de manera importante. ¿Qué límite describe esa situación?",
+     "options": [
+      "Un límite convergente, caracterizado por la subducción de una placa bajo otra.",
+      "Un límite transformante, caracterizado por el movimiento lateral entre las placas.",
+      "Un límite divergente, caracterizado por la separación y la formación de corteza nueva."
+     ],
+     "answer": 1,
+     "explanation": "El límite transformante es aquel en el que las placas se deslizan lateralmente. La separación corresponde al divergente y la subducción al convergente."
+    },
+    {
+     "q": "Después de un sismo, un estudiante confunde magnitud e intensidad. ¿Cuál distinción es correcta?",
+     "options": [
+      "La magnitud y la intensidad son sinónimos y se miden únicamente con el número de réplicas.",
+      "La magnitud estima la energía liberada en el foco; la intensidad describe los efectos observados en un lugar.",
+      "La magnitud describe los daños en cada ciudad; la intensidad es siempre igual en todo el planeta."
+     ],
+     "answer": 1,
+     "explanation": "La magnitud se asocia con la energía liberada y es una medida del sismo. La intensidad varía según el lugar y describe cómo se sintió y qué efectos produjo. No son sinónimos."
+    },
+    {
+     "q": "En el registro de un sismo se ubica el punto del interior donde se originó la ruptura y el punto de la superficie situado justo encima. ¿Cómo se llaman?",
+     "options": [
+      "El punto interior es el epicentro y el punto de la superficie es el hipocentro.",
+      "Ambos puntos se llaman epicentro, porque el sismo solo ocurre en la superficie.",
+      "El punto interior es el hipocentro y el punto de la superficie es el epicentro."
+     ],
+     "answer": 2,
+     "explanation": "El hipocentro o foco es el lugar interno donde se inicia la ruptura. El epicentro es su proyección sobre la superficie. No deben invertirse esos nombres."
+    },
+    {
+     "q": "Un grupo clasifica tres muestras: una formada por enfriamiento de magma, otra con capas y fósiles, y otra transformada por presión y temperatura sin fundirse del todo. ¿Cuál clasificación corresponde?",
+     "options": [
+      "Ígnea, sedimentaria y metamórfica, respectivamente.",
+      "Sedimentaria, ígnea y metamórfica, respectivamente.",
+      "Metamórfica, sedimentaria e ígnea, respectivamente."
+     ],
+     "answer": 0,
+     "explanation": "Las rocas ígneas se forman al enfriarse el magma o la lava. Las sedimentarias se acumulan en capas y pueden contener fósiles. Las metamórficas cambian por presión y temperatura. El orden del enunciado coincide con ígnea, sedimentaria y metamórfica."
+    },
+    {
+     "q": "¿En qué capa de la atmósfera se encuentra la mayor parte del ozono que filtra radiación ultravioleta?",
+     "options": [
+      "En la estratosfera.",
+      "En la troposfera, donde ocurren casi todos los fenómenos del tiempo.",
+      "En el núcleo externo de la Tierra, donde el material está fundido."
+     ],
+     "answer": 0,
+     "explanation": "La capa de ozono se ubica principalmente en la estratosfera y absorbe gran parte de la radiación ultravioleta. El tiempo meteorológico ocurre sobre todo en la troposfera. El núcleo no forma parte de la atmósfera."
+    },
+    {
+     "q": "Una docente quiere que los estudiantes expliquen el día y la noche y, aparte, la duración del año. ¿Qué movimientos deben asociar?",
+     "options": [
+      "Ambos fenómenos se explican solo por el movimiento de la Luna alrededor de la Tierra.",
+      "La traslación explica el día y la noche; la rotación explica el año y las estaciones.",
+      "La rotación, de aproximadamente 24 horas, explica el día y la noche; la traslación, de aproximadamente 365 días, explica el año."
+     ],
+     "answer": 2,
+     "explanation": "La rotación sobre el eje produce la sucesión de día y noche. La traslación alrededor del Sol define el año. La Luna no es la causa de esos dos ciclos."
+    }
+   ]
+  },
+  {
+   "id": "planeacion-de-clase-y-secuencias-didacticas-v2",
+   "title": "Planeación de clase y secuencias didácticas (2.ª vuelta)",
+   "track": "Conocimiento general del concurso",
+   "questions": [
+    {
+     "q": "Al planear una secuencia sobre ecosistemas, una docente copia las actividades del libro y al final busca un objetivo que encaje. ¿Qué principio de planeación está descuidando?",
+     "options": [
+      "Evitar los referentes curriculares, porque limitan la creatividad y deben usarse solo en la evaluación final.",
+      "Planear primero las actividades vistosas, porque el objetivo puede definirse cuando ya se conocen los resultados.",
+      "Partir del aprendizaje esperado y alinear con él las actividades y la evaluación, en lugar de planear solo desde el contenido del libro."
+     ],
+     "answer": 2,
+     "explanation": "La planeación coherente parte del aprendizaje que se quiere lograr y alinea actividades y evaluación con ese propósito. Empezar por el libro o por actividades vistosas suele romper esa alineación. Los referentes orientan, no sustituyen, la decisión didáctica."
+    },
+    {
+     "q": "Una docente quiere saber qué debe aprender un estudiante de quinto en un grado específico, y qué se espera de un grupo de grados como cuarto y quinto. ¿Qué referentes distingue mejor?",
+     "options": [
+      "Los DBA y los Estándares son el mismo documento y solo cambian de nombre según el área.",
+      "Los DBA se formulan por grupos de grados y los Estándares corresponden a un solo grado.",
+      "Los DBA orientan aprendizajes estructurantes de un grado; los Estándares Básicos de Competencias se formulan por grupos de grados."
+     ],
+     "answer": 2,
+     "explanation": "Los Derechos Básicos de Aprendizaje se organizan por grado y señalan aprendizajes estructurantes. Los Estándares Básicos de Competencias se presentan por conjuntos de grados. No son el mismo referente."
+    },
+    {
+     "q": "En el inicio de una secuencia sobre mezclas, la docente pregunta: «¿Por qué el agua de la quebrada se ve turbia después de la lluvia?». ¿Qué función cumple ese momento?",
+     "options": [
+      "Explorar saberes previos y plantear una pregunta problematizadora que dé sentido al trabajo posterior.",
+      "Cerrar la secuencia, porque las preguntas solo se usan cuando el tema ya fue explicado.",
+      "Reemplazar la evaluación, porque una pregunta inicial demuestra que todos ya comprendieron el tema."
+     ],
+     "answer": 0,
+     "explanation": "El inicio o exploración activa lo que los estudiantes saben y plantea un problema que orienta la secuencia. No es el cierre ni sustituye la evaluación de lo aprendido."
+    },
+    {
+     "q": "Durante el desarrollo de una secuencia, ¿qué tipo de actividad es más coherente con la estructuración del aprendizaje?",
+     "options": [
+      "Actividades en las que los estudiantes construyen el concepto, practican con guía y contrastan explicaciones.",
+      "Actividades que solo copian la definición del tablero, sin discusión ni aplicación.",
+      "Actividades libres sin relación con el propósito, para que cada estudiante elija cualquier tema."
+     ],
+     "answer": 0,
+     "explanation": "En el desarrollo se construye y se practica el aprendizaje con acompañamiento. La copia sin elaboración y las actividades desconectadas del propósito no estructuran ese aprendizaje."
+    },
+    {
+     "q": "Al cerrar una secuencia sobre el suelo, la docente pide aplicar lo aprendido a un problema del huerto escolar y explicar la solución. ¿Qué momento de la secuencia está trabajando?",
+     "options": [
+      "Una actividad extracurricular que no forma parte de la secuencia didáctica.",
+      "El inicio, porque toda aplicación debe hacerse antes de estudiar el concepto.",
+      "El cierre o transferencia, en el que se aplica, se sintetiza y se recogen evidencias del aprendizaje."
+     ],
+     "answer": 2,
+     "explanation": "El cierre permite transferir lo aprendido, sintetizar y evaluar. La aplicación posterior al estudio del concepto corresponde a ese momento, no al inicio, y sí puede formar parte de la secuencia."
+    },
+    {
+     "q": "Una clase tiene un experimento llamativo, pero la evaluación pide memorizar una lista que no se trabajó en la actividad. ¿Qué falla de planeación se evidencia?",
+     "options": [
+      "Exceso de alineación, porque la evaluación nunca debe parecerse a la actividad.",
+      "Un problema de horario, porque la alineación solo depende de la duración de la clase.",
+      "Falta de alineación entre el objetivo, la actividad y la evaluación."
+     ],
+     "answer": 2,
+     "explanation": "La alineación constructiva exige que objetivo, actividad y evaluación apunten al mismo aprendizaje. Si la prueba evalúa algo distinto de lo trabajado, esa coherencia se pierde."
+    },
+    {
+     "q": "Según la Ley 115 de 1994, ¿qué idea de currículo debe orientar la planeación de clase?",
+     "options": [
+      "El currículo es el conjunto de criterios, planes de estudio, programas, metodologías y procesos que contribuyen a la formación integral.",
+      "El currículo es solo el horario semanal y la intensidad horaria de cada área.",
+      "El currículo es únicamente el listado de temas del libro de texto de cada asignatura."
+     ],
+     "answer": 0,
+     "explanation": "La Ley 115 entiende el currículo de manera amplia, como criterios, planes, programas, metodologías y procesos para la formación integral. No se reduce al libro ni al horario."
+    },
+    {
+     "q": "Una docente formula este propósito: «Explicar la función de la célula como unidad de los seres vivos». Luego pide un modelo y una explicación oral. ¿Qué está definiendo con ese propósito?",
+     "options": [
+      "El aprendizaje esperado, que orienta la secuencia y permite definir qué evidencia mostrará que se logró.",
+      "La norma disciplinaria del salón, independiente del aprendizaje de Ciencias Naturales.",
+      "El nombre de la actividad lúdica, que no necesita relación con lo que se evaluará."
+     ],
+     "answer": 0,
+     "explanation": "El propósito expresa el aprendizaje esperado. A partir de él se diseñan actividades y evidencias, como el modelo y la explicación. No es una norma de disciplina ni una actividad sin relación con la evaluación."
+    },
+    {
+     "q": "¿Qué es una secuencia didáctica?",
+     "options": [
+      "Un conjunto articulado de actividades de aprendizaje y de evaluación, con un propósito, desarrollado en una o varias sesiones.",
+      "Una prueba escrita única que se aplica al final del año para asignar la nota.",
+      "Una lista de contenidos del periodo, sin actividades ni criterios de evaluación."
+     ],
+     "answer": 0,
+     "explanation": "La secuencia didáctica articula actividades y evaluación alrededor de un propósito y puede abarcar varias sesiones. No es solo un listado de temas ni una prueba final aislada."
+    },
+    {
+     "q": "En una planeación, la docente escribe: «El estudiante elabora un modelo de la célula y explica la función de sus partes». ¿Qué está describiendo?",
+     "options": [
+      "Un estándar de grupo de grados, porque cualquier frase con un verbo es un estándar.",
+      "Un desempeño o evidencia observable que permite valorar si se alcanzó el aprendizaje.",
+      "Un distractor de evaluación, porque los modelos no pueden usarse como evidencia."
+     ],
+     "answer": 1,
+     "explanation": "Un desempeño o evidencia es lo observable que muestra el logro del aprendizaje. Elaborar y explicar un modelo puede ser esa evidencia. No toda frase con verbo es un estándar."
+    },
+    {
+     "q": "Una docente planea una secuencia en un entorno virtual donde los estudiantes consultan simulaciones desde distintos lugares y momentos. ¿Qué cuidado pedagógico es prioritario?",
+     "options": [
+      "Mantener un propósito claro, acompañar el proceso de aprendizaje y recoger evidencias, aunque el trabajo ocurra fuera del aula y del horario fijo.",
+      "Dejar que la plataforma asigne actividades al azar, porque en entornos conectados no hace falta planear.",
+      "Usar el entorno digital solo para publicar el mismo taller del cuaderno, sin interacción ni retroalimentación."
+     ],
+     "answer": 0,
+     "explanation": "El aprendizaje en entornos conectados y ubicuos sigue necesitando propósito, acompañamiento y evidencias. La conexión no reemplaza la planeación ni convierte el recurso digital en una copia sin mediación."
+    },
+    {
+     "q": "Al diseñar una secuencia, la docente parte de lo que los estudiantes ya saben sobre las plantas y luego propone una experiencia que contradice una idea equivocada. ¿Qué principio del proceso de aprendizaje está aplicando?",
+     "options": [
+      "Ignorar lo que saben, porque el aprendizaje empieza solo cuando el docente dicta la definición.",
+      "Repetir la idea equivocada hasta que se memorice, sin contrastarla con evidencia.",
+      "Reconocer los saberes previos y generar una situación que permita reorganizar la comprensión."
+     ],
+     "answer": 2,
+     "explanation": "El proceso de aprendizaje se apoya en los saberes previos. Confrontarlos con evidencia favorece su reorganización. Ignorarlos o memorizar el error no cumple ese principio."
+    },
+    {
+     "q": "Una secuencia incluye trabajo individual, discusión en parejas y una puesta en común con apoyo del docente. ¿Qué idea sobre el aprendizaje sustenta mejor esa organización?",
+     "options": [
+      "El aprendizaje solo ocurre en silencio e individualmente, por lo que la discusión distrae del objetivo.",
+      "La interacción reemplaza el propósito, así que no importa qué se discuta si hay trabajo en grupo.",
+      "El aprendizaje se construye en interacción con otros y con mediación, no solo mediante la recepción individual de información."
+     ],
+     "answer": 2,
+     "explanation": "Las teorías que destacan la interacción y la mediación justifican combinar trabajo personal y diálogo con otros. La discusión debe estar orientada al propósito; no es un fin sin contenido."
+    },
+    {
+     "q": "La docente quiere que la evaluación de la secuencia ayude a mejorar durante el proceso, no solo a calificar al final. ¿Qué decisión de planeación es más coherente?",
+     "options": [
+      "Dejar una sola nota al final, porque evaluar durante la secuencia interrumpe el aprendizaje.",
+      "Incluir momentos de evaluación formativa, con criterios conocidos y retroalimentación, articulados con el propósito de la secuencia.",
+      "Evaluar únicamente la asistencia, porque la participación garantiza que se logró el objetivo."
+     ],
+     "answer": 1,
+     "explanation": "La evaluación educativa formativa acompaña el proceso y orienta la mejora. Planearla dentro de la secuencia, con criterios y retroalimentación, es más coherente que una nota final aislada o que evaluar solo la asistencia."
+    },
+    {
+     "q": "Al revisar el plan de estudios del área, ¿qué debe organizar ese plan?",
+     "options": [
+      "Solo las fechas de las izadas de bandera y de las reuniones de padres.",
+      "Las áreas y asignaturas, su intensidad, los desempeños o logros y los criterios de evaluación, en coherencia con el currículo.",
+      "Únicamente los nombres de los docentes y el inventario de materiales del laboratorio."
+     ],
+     "answer": 1,
+     "explanation": "El plan de estudios organiza el área: asignaturas, intensidad, aprendizajes esperados y criterios de evaluación. No se reduce a inventarios ni al calendario de actos institucionales."
+    },
+    {
+     "q": "Una docente diseña objetivos, pero las actividades trabajan otro contenido y la rúbrica valora la presentación del cuaderno. ¿Qué ajuste mejora la secuencia?",
+     "options": [
+      "Cambiar solo la portada de la planeación, porque la coherencia interna no afecta el aprendizaje.",
+      "Revisar objetivo, actividades y rúbrica para que los tres se refieran al mismo aprendizaje.",
+      "Aumentar la cantidad de actividades, aunque sigan sin relación con el objetivo."
+     ],
+     "answer": 1,
+     "explanation": "Si objetivo, actividades y evaluación no coinciden, hay que realinearlos. Más actividades o un cambio formal no corrigen la falta de coherencia."
+    },
+    {
+     "q": "En el marco de la planeación, ¿qué relación tienen los lineamientos o las orientaciones curriculares del área con la clase?",
+     "options": [
+      "Solo sirven para asignar la nota final y no orientan objetivos ni actividades.",
+      "Aportan el enfoque del área y ayudan a decidir qué enseñar y cómo, junto con estándares, DBA y el contexto.",
+      "Reemplazan por completo la planeación del docente, porque ya traen cada clase escrita."
+     ],
+     "answer": 1,
+     "explanation": "Los lineamientos y orientaciones presentan el enfoque del área. Se usan junto con estándares, DBA y el contexto para planear. No sustituyen la planeación ni se limitan a la calificación."
+    },
+    {
+     "q": "Una estudiante con discapacidad participa en la misma secuencia de Ciencias, con apoyos para observar y comunicar sus hallazgos. ¿Qué decisión de planeación es más inclusiva?",
+     "options": [
+      "Excluirla de la evaluación, porque los apoyos impiden saber si aprendió.",
+      "Mantener el propósito de aprendizaje y ajustar los apoyos, los materiales y la forma de evidenciar lo aprendido.",
+      "Asignarle una actividad distinta y sin relación con el tema, para no modificar la planeación del grupo."
+     ],
+     "answer": 1,
+     "explanation": "La planeación inclusiva conserva el aprendizaje esperado y diversifica apoyos y formas de evidencia. Separarla del propósito o no evaluarla no garantiza su participación."
+    },
+    {
+     "q": "La docente formula la pregunta problematizadora, organiza la práctica guiada y define cómo sabrá si hubo aprendizaje. ¿Qué está asegurando?",
+     "options": [
+      "La coherencia entre los momentos de la secuencia y las evidencias con las que valorará el aprendizaje.",
+      "Que la evaluación quede por fuera de la secuencia, porque se aplica en otro periodo.",
+      "Que la clase dependa solo de la improvisación, porque planear los momentos limita la participación."
+     ],
+     "answer": 0,
+     "explanation": "Planear inicio, desarrollo, cierre y evidencias da coherencia a la secuencia. Eso no impide la participación ni deja la evaluación por fuera."
+    },
+    {
+     "q": "Al preparar el diseño curricular de una unidad, la docente relaciona el contexto del territorio, el aprendizaje esperado y una secuencia con inicio, desarrollo y cierre. ¿Qué está haciendo?",
+     "options": [
+      "Sustituyendo los referentes de calidad por opiniones, ya que el diseño curricular no necesita criterios comunes.",
+      "Articulando contexto, propósito y metodología para que la enseñanza y la evaluación respondan a lo que se quiere lograr.",
+      "Cumpliendo un requisito formal, porque el contexto no debe influir en la planeación de Ciencias Naturales."
+     ],
+     "answer": 1,
+     "explanation": "El diseño curricular y la planeación articulan referentes, contexto, propósito, metodología y evaluación. El contexto sí orienta la enseñanza, y los referentes comunes siguen siendo necesarios."
+    }
+   ]
+  }
+ ]
+}

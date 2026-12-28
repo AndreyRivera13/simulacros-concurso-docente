@@ -1,0 +1,423 @@
+{
+ "version": "B",
+ "date": "2026-12-28",
+ "n": 44,
+ "kind": "estudio",
+ "difficulty": "Intermedio-alto",
+ "topics": [
+  {
+   "id": "materiales-herramientas-procesos-de-produccion-y-v2",
+   "title": "Materiales, herramientas, procesos de producción y normas de seguridad (2.ª vuelta)",
+   "track": "Disciplinar: Tecnología e Informática",
+   "questions": [
+    {
+     "q": "En un taller, un grupo debe elegir el material de una regla escolar que no se raye con facilidad al usarla sobre el papel. ¿Qué propiedad conviene priorizar?",
+     "options": [
+      "La dureza, porque indica la resistencia del material a ser rayado o penetrado en su superficie.",
+      "La conductividad eléctrica, porque una regla debe conducir la corriente para no rayarse.",
+      "La tenacidad, porque indica únicamente el color y el brillo del material."
+     ],
+     "answer": 0,
+     "explanation": "La dureza se relaciona con la resistencia a ser rayado. La tenacidad se relaciona con la resistencia a romperse por impacto, y la conductividad no determina si la superficie se raya."
+    },
+    {
+     "q": "Un estudiante afirma que el vidrio es tenaz porque es duro. ¿Cuál corrección es adecuada?",
+     "options": [
+      "El vidrio es tenaz siempre que sea transparente, porque la transparencia aumenta la resistencia al impacto.",
+      "El vidrio puede ser duro y, aun así, frágil: resiste el rayado mejor de lo que resiste un golpe.",
+      "Dureza y tenacidad son la misma propiedad, así que si un material es duro nunca se rompe."
+     ],
+     "answer": 1,
+     "explanation": "Dureza y tenacidad no son equivalentes. Un material duro puede fracturarse con facilidad ante un impacto, como ocurre con el vidrio."
+    },
+    {
+     "q": "Para fabricar un cable que debe conducir electricidad y doblarse sin romperse, ¿qué material es más adecuado?",
+     "options": [
+      "La madera seca, porque conduce mejor la electricidad que los metales.",
+      "El cobre, un metal no ferroso buen conductor y relativamente dúctil.",
+      "El vidrio, porque es aislante y se dobla con facilidad sin fracturarse."
+     ],
+     "answer": 1,
+     "explanation": "El cobre conduce bien la electricidad y puede conformarse en alambres. El vidrio es aislante y frágil, y la madera seca no es un buen conductor para un cable."
+    },
+    {
+     "q": "Un grupo quiere una pieza que pueda fundirse y volver a moldearse varias veces para reciclarla en el taller. ¿Qué tipo de plástico conviene?",
+     "options": [
+      "Un cerámico, porque todos los cerámicos se funden a baja temperatura y se reciclan como plástico.",
+      "Un termoestable, porque después de endurecerse se funde de nuevo sin cambiar su estructura.",
+      "Un termoplástico, porque se ablanda con el calor y puede remoldearse."
+     ],
+     "answer": 2,
+     "explanation": "Los termoplásticos pueden ablandarse y remoldearse. Los termoestables no se funden de nuevo de esa manera una vez curados. Los cerámicos no son plásticos."
+    },
+    {
+     "q": "Al clasificar materiales del taller, ¿cuál es un ejemplo de metal ferroso?",
+     "options": [
+      "El acero, porque es una aleación cuyo componente principal es el hierro.",
+      "El aluminio, porque cualquier metal liviano se clasifica como ferroso.",
+      "El cobre, porque se usa en cables y eso lo convierte en ferroso."
+     ],
+     "answer": 0,
+     "explanation": "Los metales ferrosos contienen hierro como componente principal, como el acero. El aluminio y el cobre son metales no ferrosos."
+    },
+    {
+     "q": "Antes de construir una caja, el docente pide distinguir materia prima, material y producto. ¿Cuál secuencia es correcta?",
+     "options": [
+      "La caja terminada es la materia prima; el árbol es el producto; las tablas son un residuo sin uso.",
+      "Las tablas son la materia prima natural sin procesar, y el árbol es el producto final del taller.",
+      "El árbol aporta madera como materia prima; las tablas son el material procesado; la caja terminada es el producto."
+     ],
+     "answer": 2,
+     "explanation": "La materia prima es de origen natural, como la madera del árbol. Al procesarla se obtiene un material, como las tablas, y con ese material se fabrica el producto."
+    },
+    {
+     "q": "Para medir con mayor precisión el espesor de una lámina delgada, ¿qué herramienta es más adecuada?",
+     "options": [
+      "La lija, porque al desgastar la lámina se conoce su medida inicial.",
+      "El martillo, porque al golpear la lámina se estima su espesor por el sonido.",
+      "El calibrador o pie de rey, porque permite medir espesores con más precisión que una regla común."
+     ],
+     "answer": 2,
+     "explanation": "El calibrador sirve para medir dimensiones pequeñas con mayor precisión. El martillo es de golpe y la lija es de acabado; ninguno mide el espesor."
+    },
+    {
+     "q": "Un estudiante va a cortar una tabla y dirige el serrucho hacia su cuerpo. ¿Qué orientación de seguridad es correcta?",
+     "options": [
+      "Cortar en dirección contraria al cuerpo, con la pieza sujeta y usando los elementos de protección indicados.",
+      "Cortar hacia el cuerpo si se hace despacio, porque la lentitud elimina el riesgo de corte.",
+      "Sostener la tabla con la mano libre delante de la hoja, para guiar el corte con más fuerza."
+     ],
+     "answer": 0,
+     "explanation": "El corte no debe dirigirse hacia el cuerpo. La pieza debe estar sujeta y deben usarse los elementos de protección. Ir despacio o poner la mano delante de la hoja no hace segura esa práctica."
+    },
+    {
+     "q": "¿Cuál herramienta corresponde a una función de sujeción?",
+     "options": [
+      "La segueta, porque su función principal es sujetar y no cortar.",
+      "La lima, porque sujeta la pieza mientras le da el acabado.",
+      "El tornillo de banco o prensa, porque mantiene fija la pieza mientras se trabaja."
+     ],
+     "answer": 2,
+     "explanation": "La prensa o tornillo de banco sujeta la pieza. La segueta corta y la lima se usa para acabado o ajuste."
+    },
+    {
+     "q": "Para unir dos piezas de madera de modo que la caja pueda desarmarse y repararse, ¿qué unión es más conveniente?",
+     "options": [
+      "Soldadura de las fibras, porque la madera se suelda igual que el acero y queda desarmable.",
+      "Pegante permanente, porque facilita separar las piezas cuando haya que repararlas.",
+      "Tornillos, porque permiten desarmar la unión y volver a armarla."
+     ],
+     "answer": 2,
+     "explanation": "Los tornillos permiten una unión desarmable. Un pegante permanente dificulta separar las piezas, y la madera no se suelda como el acero."
+    },
+    {
+     "q": "Un grupo necesita dar acabado a una pieza de madera después de cortarla. ¿Qué herramienta corresponde a esa etapa?",
+     "options": [
+      "El serrucho, porque el acabado consiste en seguir cortando la pieza.",
+      "La lija, porque alisa la superficie y mejora el acabado.",
+      "El calibrador, porque medir la pieza equivale a dejarla lisa."
+     ],
+     "answer": 1,
+     "explanation": "Lijar es un proceso de acabado. Cortar con serrucho transforma la pieza por arranque, y el calibrador mide, no alisa."
+    },
+    {
+     "q": "En una producción se fabrican muchas unidades iguales, con puestos sucesivos y tareas repetidas. ¿Qué tipo de proceso describe mejor esa organización?",
+     "options": [
+      "Manufactura en serie o en línea, orientada a producir muchas unidades semejantes.",
+      "Producción artesanal, porque toda fabricación escolar se hace a mano y en una sola unidad.",
+      "Un proceso que no transforma materiales, porque la serie solo organiza el almacenamiento."
+     ],
+     "answer": 0,
+     "explanation": "La producción en serie o en línea organiza tareas sucesivas para obtener muchas unidades iguales. La artesanal suele ser manual y de pocas unidades. La serie sí implica transformación."
+    },
+    {
+     "q": "Un artesano elabora pocas piezas, cada una con variaciones, y trabaja principalmente a mano. ¿Qué proceso es?",
+     "options": [
+      "Un proceso artesanal, de baja cantidad y con intervención manual directa.",
+      "Un proceso industrial automatizado, porque cualquier uso de herramienta manual ya es automatización.",
+      "Un proceso de control de calidad, porque revisar una pieza elimina la transformación."
+     ],
+     "answer": 0,
+     "explanation": "La producción artesanal se caracteriza por el trabajo manual y pocas unidades. Usar herramientas manuales no equivale a automatizar, y el control de calidad no define por sí solo el tipo de producción."
+    },
+    {
+     "q": "Al tornear o taladrar una pieza se retira parte del material para darle forma. ¿Qué tipo de proceso de transformación es?",
+     "options": [
+      "Un proceso de unión, porque taladrar siempre pega dos piezas.",
+      "Un proceso de acabado superficial únicamente, porque no cambia la forma de la pieza.",
+      "Un proceso de arranque de material, porque se elimina material para obtener la forma."
+     ],
+     "answer": 2,
+     "explanation": "El torneado y el taladrado quitan material, por eso son procesos de arranque. No son uniones, y pueden modificar la forma, no solo el acabado."
+    },
+    {
+     "q": "¿Cuál es un ejemplo de proceso de conformado?",
+     "options": [
+      "La pintura, porque el acabado cambia la forma interna del material.",
+      "El moldeo, porque da forma al material sin que el objetivo principal sea cortarlo o unirlo.",
+      "El atornillado, porque unir con tornillos es la forma principal de moldear."
+     ],
+     "answer": 1,
+     "explanation": "El moldeo y la forja son procesos de conformado: dan forma al material. Atornillar es unión y pintar es acabado."
+    },
+    {
+     "q": "Al seleccionar el material de un soporte para el aula, ¿qué criterio conjunto es más adecuado?",
+     "options": [
+      "Solo el material más caro, porque el precio alto asegura siempre la mejor función.",
+      "La función que debe cumplir, junto con la resistencia, el costo, la disponibilidad y el impacto ambiental.",
+      "Solo el color, porque la apariencia garantiza que el soporte resista el uso."
+     ],
+     "answer": 1,
+     "explanation": "La selección de materiales considera la función y también resistencia, costo, disponibilidad y sostenibilidad. El color o el precio, por sí solos, no garantizan que el material sea adecuado."
+    },
+    {
+     "q": "En el taller hay viruta en el piso, herramientas cruzadas y un cable suelto junto a la zona de corte. ¿Qué medida de seguridad es prioritaria?",
+     "options": [
+      "Cubrir la viruta con papel, para que no se vea, y dejar el cable en el mismo lugar.",
+      "Ordenar el área, recoger la viruta y retirar el riesgo del cable antes de continuar el trabajo.",
+      "Continuar, porque el desorden solo afecta la estética y no la seguridad."
+     ],
+     "answer": 1,
+     "explanation": "Un área ordenada reduce tropiezos, cortes y otros riesgos. El desorden sí afecta la seguridad, y ocultar la viruta no elimina el peligro."
+    },
+    {
+     "q": "¿Qué elementos de protección personal son pertinentes al cortar o lijar materiales que desprenden partículas?",
+     "options": [
+      "Gafas de seguridad y, según el riesgo, guantes adecuados y protección respiratoria.",
+      "Ninguno, si la actividad dura pocos minutos y el estudiante tiene experiencia.",
+      "Audífonos de música, porque aíslan del ruido y reemplazan la protección de los ojos."
+     ],
+     "answer": 0,
+     "explanation": "Las partículas pueden lesionar los ojos o irritar las vías respiratorias, por eso se usan gafas y, cuando corresponde, otros elementos de protección. Los audífonos de música no protegen los ojos, y la corta duración no elimina el riesgo."
+    },
+    {
+     "q": "Un grupo compara fabricar una pieza con impresión 3D o con corte manual. ¿Qué caracteriza a la impresión 3D en este contexto?",
+     "options": [
+      "Es una forma de fabricación digital que construye la pieza por adición de material, a partir de un modelo digital.",
+      "Es un proceso artesanal que no usa información digital y solo sirve para cortar láminas.",
+      "Es un método de unión con tornillos, porque la impresora ensambla piezas ya terminadas."
+     ],
+     "answer": 0,
+     "explanation": "La impresión 3D pertenece a la fabricación digital y suele añadir material capa por capa según un modelo. No es corte de láminas ni unión con tornillos."
+    },
+    {
+     "q": "Después de fabricar varias piezas, el docente pide revisar si cumplen las medidas y si tienen defectos antes de entregarlas. ¿Qué etapa se está realizando?",
+     "options": [
+      "La extracción de la materia prima, que ocurre después de entregar el producto.",
+      "El control de calidad, que verifica si el producto cumple los requisitos definidos.",
+      "El trazado inicial, que solo sirve para dibujar la pieza antes de cortarla."
+     ],
+     "answer": 1,
+     "explanation": "El control de calidad comprueba medidas, funcionamiento y defectos frente a los requisitos. No es el trazado previo ni la extracción de la materia prima."
+    }
+   ]
+  },
+  {
+   "id": "lectura-critica-tesis-argumentos-e-inferencias-v2",
+   "title": "Lectura crítica: tesis, argumentos e inferencias (2.ª vuelta)",
+   "track": "Leyes y conocimiento general del concurso",
+   "questions": [
+    {
+     "q": "Lea el texto: «Conviene abrir la biblioteca también en la tarde. Muchos estudiantes de la mañana no alcanzan a usarla, y en la tarde el espacio permanece vacío». ¿Cuál es la tesis?",
+     "options": [
+      "Conviene abrir la biblioteca también en la tarde.",
+      "Muchos estudiantes de la mañana no alcanzan a usarla.",
+      "En la tarde el espacio permanece vacío."
+     ],
+     "answer": 0,
+     "explanation": "La tesis es la postura que el texto defiende: abrir la biblioteca también en la tarde. Las otras dos oraciones son razones que apoyan esa postura."
+    },
+    {
+     "q": "En el texto anterior, ¿qué función cumplen las oraciones sobre los estudiantes de la mañana y el espacio vacío?",
+     "options": [
+      "Son argumentos que sustentan la propuesta de abrir la biblioteca en la tarde.",
+      "Son la tesis, porque cualquier dato del texto es la postura principal.",
+      "Son contraargumentos, porque contradicen la idea de abrir la biblioteca."
+     ],
+     "answer": 0,
+     "explanation": "Esas oraciones dan razones a favor de la propuesta, así que funcionan como argumentos. No son la tesis ni contradicen la propuesta."
+    },
+    {
+     "q": "Lea: «El huerto escolar debe mantenerse durante las vacaciones. Si nadie lo riega, las plantas se secan y se pierde el trabajo del año». ¿Qué relación hay entre la primera oración y las siguientes?",
+     "options": [
+      "La primera expresa la tesis y las siguientes aportan la razón que la sostiene.",
+      "La primera es un ejemplo y las siguientes son el título del texto.",
+      "Todas expresan la misma tesis, sin diferencia entre postura y argumento."
+     ],
+     "answer": 0,
+     "explanation": "«El huerto escolar debe mantenerse» es la postura defendida. La consecuencia de no regarlo funciona como argumento. No son un título ni cumplen la misma función."
+    },
+    {
+     "q": "Lea: «Sara dejó el paraguas junto a la puerta, se quitó los zapatos mojados y buscó una toalla». ¿Qué inferencia está respaldada por el texto?",
+     "options": [
+      "Sara nunca ha usado paraguas, porque lo dejó junto a la puerta.",
+      "Sara va a salir de inmediato, porque buscar una toalla indica que se prepara para viajar.",
+      "Sara venía de un lugar donde estaba lloviendo o había agua, porque llega mojada."
+     ],
+     "answer": 2,
+     "explanation": "Los zapatos mojados y el paraguas permiten inferir que venía de la lluvia o de un lugar húmedo. Dejar el paraguas no significa que nunca lo haya usado, y buscar una toalla no indica un viaje."
+    },
+    {
+     "q": "¿Qué es un supuesto o premisa implícita?",
+     "options": [
+      "Una idea que el texto da por cierta sin decirla y que hace falta para que el argumento se sostenga.",
+      "Una idea escrita de forma explícita que contradice la tesis del autor.",
+      "El título del texto, siempre que resuma el tema en pocas palabras."
+     ],
+     "answer": 0,
+     "explanation": "El supuesto no está dicho, pero es necesario para que el razonamiento funcione. No es una contradicción explícita ni el título."
+    },
+    {
+     "q": "Lea: «Si instalamos puntos de reciclaje en cada piso, la comunidad separará mejor los residuos». ¿Cuál es un supuesto de ese razonamiento?",
+     "options": [
+      "Que la comunidad ya separa perfectamente los residuos y no necesita ningún cambio.",
+      "Que los puntos de reciclaje impedirán cualquier otro uso de los pisos.",
+      "Que las personas usarán los puntos de reciclaje cuando estén disponibles."
+     ],
+     "answer": 2,
+     "explanation": "El argumento supone que la disponibilidad de los puntos llevará a usarlos. Si ya se separara perfectamente, no habría mejora que justificar, y el texto no supone que se impidan otros usos."
+    },
+    {
+     "q": "Lea: «Algunos docentes proponen prohibir todo trabajo en grupo. Sin embargo, el trabajo colaborativo permite contrastar ideas y aprender a argumentar». ¿Qué función cumple «sin embargo»?",
+     "options": [
+      "Introduce un contraste con la propuesta mencionada antes.",
+      "Introduce una causa, porque anuncia la razón de prohibir el trabajo en grupo.",
+      "Cierra el texto sin relacionar las dos ideas."
+     ],
+     "answer": 0,
+     "explanation": "«Sin embargo» marca oposición o contraste. No presenta la causa de la prohibición ni deja las ideas sin relación."
+    },
+    {
+     "q": "Lea: «La salida pedagógica se canceló porque el transporte no fue confirmado». ¿Qué tipo de relación establece «porque»?",
+     "options": [
+      "Una relación de ejemplo, porque el transporte ilustra un caso de salida pedagógica.",
+      "Una relación de causa: la falta de confirmación del transporte explica la cancelación.",
+      "Una relación de contraste, porque las dos partes se oponen."
+     ],
+     "answer": 1,
+     "explanation": "«Porque» introduce la causa de la cancelación. No marca contraste ni presenta un ejemplo."
+    },
+    {
+     "q": "Un texto dice: «El laboratorio recibió 12 microscopios nuevos». Otro dice: «Los microscopios nuevos son la mejor inversión que ha hecho el colegio». ¿Cuál diferencia es correcta?",
+     "options": [
+      "Las dos son opiniones, porque cualquier frase sobre el colegio es subjetiva.",
+      "La primera oración presenta un hecho verificable; la segunda expresa una valoración u opinión.",
+      "Las dos son hechos, porque mencionan microscopios."
+     ],
+     "answer": 1,
+     "explanation": "Contar los microscopios recibidos puede verificarse. Decir que son la mejor inversión es una valoración. Mencionar un objeto no convierte una opinión en hecho."
+    },
+    {
+     "q": "Lea: «Todos los estudiantes que faltaron el viernes sacaron baja nota el lunes; por lo tanto, faltar el viernes causa las bajas notas». ¿Cuál es el problema principal del razonamiento?",
+     "options": [
+      "El problema es que menciona estudiantes, y un argumento no puede referirse a personas.",
+      "Concluye una causa a partir de una coincidencia, sin descartar otras explicaciones.",
+      "No tiene problema, porque si dos hechos ocurren en días cercanos uno siempre causa el otro."
+     ],
+     "answer": 1,
+     "explanation": "Que dos hechos coincidan no demuestra que uno cause el otro. Pueden existir otras razones para las bajas notas. La cercanía temporal no prueba causalidad."
+    },
+    {
+     "q": "Un autor defiende el uso de huertas escolares y cita a una investigadora que ha estudiado ese tema durante años. ¿Qué tipo de argumento emplea?",
+     "options": [
+      "Una inferencia del lector, porque la cita no forma parte del texto.",
+      "Un argumento de autoridad, porque apoya la tesis en el conocimiento de una especialista.",
+      "Un argumento que no apoya nada, porque citar a otra persona invalida la tesis."
+     ],
+     "answer": 1,
+     "explanation": "Apoyarse en una especialista es un argumento de autoridad. La cita sí forma parte del texto y puede respaldar la tesis, aunque conviene revisar su pertinencia."
+    },
+    {
+     "q": "Lea: «Reducir el ruido en el aula mejora la atención. Por ejemplo, en el grupo de séptimo, al acordar turnos de palabra, disminuyeron las interrupciones y aumentó la participación». ¿Qué función cumple el ejemplo?",
+     "options": [
+      "Reemplaza la tesis, porque un ejemplo siempre es la postura principal.",
+      "Ilustra y apoya la idea de que reducir el ruido favorece la atención y la participación.",
+      "Contradice la tesis, porque hablar de séptimo cambia el tema del texto."
+     ],
+     "answer": 1,
+     "explanation": "El caso de séptimo concreta y apoya la afirmación general. No la contradice ni se convierte automáticamente en la tesis."
+    },
+    {
+     "q": "Un estudiante dice: «El autor pide eliminar los proyectos». El texto dice: «Conviene ajustar los proyectos para que no se acumulen en la misma semana». ¿Qué error de lectura cometió?",
+     "options": [
+      "Leyó de manera literal y respetó el alcance de la propuesta.",
+      "Confundió un dato numérico, aunque el texto no propone ningún ajuste.",
+      "Atribuyó al autor una postura más fuerte y distinta de la que el texto sostiene."
+     ],
+     "answer": 2,
+     "explanation": "El texto propone ajustar los proyectos, no eliminarlos. El estudiante generalizó o exageró la postura. No respetó el alcance de lo dicho."
+    },
+    {
+     "q": "Lea: «Si dejamos que los estudiantes consulten fuentes en internet, dejarán de leer y terminarán sin ninguna capacidad de comprensión». ¿Qué falla argumentativa se observa?",
+     "options": [
+      "Es un argumento sólido, porque toda consulta en internet elimina la comprensión.",
+      "Presenta una consecuencia extrema como si fuera inevitable, sin sustentar ese encadenamiento.",
+      "Es una definición de lectura, y las definiciones no pueden evaluarse."
+     ],
+     "answer": 1,
+     "explanation": "El razonamiento exagera la consecuencia y la presenta como inevitable. Consultar fuentes en internet no implica necesariamente dejar de leer ni perder la comprensión."
+    },
+    {
+     "q": "¿Cuál es la mejor estrategia para identificar la idea principal de un párrafo?",
+     "options": [
+      "Elegir el detalle más llamativo, aunque no represente lo que el párrafo sostiene.",
+      "Elegir la primera palabra, porque siempre nombra la idea principal.",
+      "Reconocer de qué trata el párrafo y qué es lo más importante que se afirma sobre ese tema."
+     ],
+     "answer": 2,
+     "explanation": "La idea principal es lo más importante que se dice del tema. No coincide necesariamente con la primera palabra ni con el detalle más llamativo."
+    },
+    {
+     "q": "Lea: «El patio tiene bancas rotas, charcos permanentes y poca sombra. Por eso, los estudiantes casi no lo usan en el descanso». ¿Cuál es la idea principal?",
+     "options": [
+      "Los estudiantes prefieren el descanso en el patio por su sombra abundante.",
+      "Las malas condiciones del patio hacen que los estudiantes casi no lo usen en el descanso.",
+      "El patio tiene bancas, y eso es lo único que el texto quiere destacar."
+     ],
+     "answer": 1,
+     "explanation": "El texto relaciona las condiciones del patio con el poco uso durante el descanso. No se limita a mencionar las bancas, y no dice que haya sombra abundante."
+    },
+    {
+     "q": "Un texto presenta ventajas y desventajas de las clases virtuales y concluye que la decisión debe considerar el acceso a internet de cada comunidad. ¿Qué rasgo tiene esa conclusión?",
+     "options": [
+      "Niega ambas posturas y afirma que el tema no puede discutirse.",
+      "Repite solo las ventajas y oculta que el texto mencionó desventajas.",
+      "Integra las posturas y condiciona la decisión al contexto, en lugar de imponer una sola opción absoluta."
+     ],
+     "answer": 2,
+     "explanation": "La conclusión no elige de forma absoluta una postura: pide considerar el acceso de cada comunidad. No niega la discusión ni se reduce a las ventajas."
+    },
+    {
+     "q": "Para evaluar si un texto que afirma «las tareas en casa siempre perjudican» está bien argumentado, ¿qué debe revisar el lector?",
+     "options": [
+      "Si las razones apoyan esa afirmación, si hay evidencia pertinente y si la palabra «siempre» exagera el alcance.",
+      "Solo si el texto es largo, porque la extensión demuestra que el argumento es sólido.",
+      "Solo si está de acuerdo con su opinión previa, porque la lectura crítica consiste en confirmar lo que ya se piensa."
+     ],
+     "answer": 0,
+     "explanation": "Un lector crítico revisa la relación entre razones y tesis, la calidad de la evidencia y si hay generalizaciones excesivas. La longitud o la coincidencia con una opinión previa no bastan."
+    },
+    {
+     "q": "Lea: «Varios cuadernos estaban abiertos en la página del experimento, había batas sobre las mesas y el tablero mostraba el dibujo de un montaje». ¿Qué se puede inferir?",
+     "options": [
+      "El salón estaba vacío desde el inicio del año y nadie había trabajado allí.",
+      "Los estudiantes estaban en una clase de educación física en el patio.",
+      "El grupo estaba realizando o acababa de realizar una actividad de laboratorio."
+     ],
+     "answer": 2,
+     "explanation": "Los cuadernos del experimento, las batas y el montaje en el tablero permiten inferir una actividad de laboratorio. No respaldan que el salón estuviera abandonado ni que la clase fuera en el patio."
+    },
+    {
+     "q": "Un autor escribe: «La biblioteca debe ampliar su horario. Un estudio del colegio muestra que el 60 % de las consultas ocurre después de las 3 de la tarde». ¿Qué tipo de argumento usa para apoyar la tesis?",
+     "options": [
+      "Un argumento basado en datos, porque usa un resultado del estudio para sostener la ampliación del horario.",
+      "Un contraargumento, porque el dato contradice la propuesta de ampliar el horario.",
+      "Un argumento de analogía, porque compara la biblioteca con otro lugar sin presentar datos."
+     ],
+     "answer": 0,
+     "explanation": "El porcentaje del estudio funciona como evidencia a favor de ampliar el horario. No es una analogía, y el dato apoya la tesis en lugar de contradecirla."
+    }
+   ]
+  }
+ ]
+}

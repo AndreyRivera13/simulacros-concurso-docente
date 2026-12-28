@@ -1,0 +1,241 @@
+## materiales-herramientas-procesos-de-produccion-y-v2
+Q: En un taller, un grupo debe elegir el material de una regla escolar que no se raye con facilidad al usarla sobre el papel. ¿Qué propiedad conviene priorizar?
++ La dureza, porque indica la resistencia del material a ser rayado o penetrado en su superficie.
+- La tenacidad, porque indica únicamente el color y el brillo del material.
+- La conductividad eléctrica, porque una regla debe conducir la corriente para no rayarse.
+E: La dureza se relaciona con la resistencia a ser rayado. La tenacidad se relaciona con la resistencia a romperse por impacto, y la conductividad no determina si la superficie se raya.
+
+Q: Un estudiante afirma que el vidrio es tenaz porque es duro. ¿Cuál corrección es adecuada?
++ El vidrio puede ser duro y, aun así, frágil: resiste el rayado mejor de lo que resiste un golpe.
+- El vidrio es tenaz siempre que sea transparente, porque la transparencia aumenta la resistencia al impacto.
+- Dureza y tenacidad son la misma propiedad, así que si un material es duro nunca se rompe.
+E: Dureza y tenacidad no son equivalentes. Un material duro puede fracturarse con facilidad ante un impacto, como ocurre con el vidrio.
+
+Q: Para fabricar un cable que debe conducir electricidad y doblarse sin romperse, ¿qué material es más adecuado?
++ El cobre, un metal no ferroso buen conductor y relativamente dúctil.
+- El vidrio, porque es aislante y se dobla con facilidad sin fracturarse.
+- La madera seca, porque conduce mejor la electricidad que los metales.
+E: El cobre conduce bien la electricidad y puede conformarse en alambres. El vidrio es aislante y frágil, y la madera seca no es un buen conductor para un cable.
+
+Q: Un grupo quiere una pieza que pueda fundirse y volver a moldearse varias veces para reciclarla en el taller. ¿Qué tipo de plástico conviene?
++ Un termoplástico, porque se ablanda con el calor y puede remoldearse.
+- Un termoestable, porque después de endurecerse se funde de nuevo sin cambiar su estructura.
+- Un cerámico, porque todos los cerámicos se funden a baja temperatura y se reciclan como plástico.
+E: Los termoplásticos pueden ablandarse y remoldearse. Los termoestables no se funden de nuevo de esa manera una vez curados. Los cerámicos no son plásticos.
+
+Q: Al clasificar materiales del taller, ¿cuál es un ejemplo de metal ferroso?
++ El acero, porque es una aleación cuyo componente principal es el hierro.
+- El aluminio, porque cualquier metal liviano se clasifica como ferroso.
+- El cobre, porque se usa en cables y eso lo convierte en ferroso.
+E: Los metales ferrosos contienen hierro como componente principal, como el acero. El aluminio y el cobre son metales no ferrosos.
+
+Q: Antes de construir una caja, el docente pide distinguir materia prima, material y producto. ¿Cuál secuencia es correcta?
++ El árbol aporta madera como materia prima; las tablas son el material procesado; la caja terminada es el producto.
+- La caja terminada es la materia prima; el árbol es el producto; las tablas son un residuo sin uso.
+- Las tablas son la materia prima natural sin procesar, y el árbol es el producto final del taller.
+E: La materia prima es de origen natural, como la madera del árbol. Al procesarla se obtiene un material, como las tablas, y con ese material se fabrica el producto.
+
+Q: Para medir con mayor precisión el espesor de una lámina delgada, ¿qué herramienta es más adecuada?
++ El calibrador o pie de rey, porque permite medir espesores con más precisión que una regla común.
+- El martillo, porque al golpear la lámina se estima su espesor por el sonido.
+- La lija, porque al desgastar la lámina se conoce su medida inicial.
+E: El calibrador sirve para medir dimensiones pequeñas con mayor precisión. El martillo es de golpe y la lija es de acabado; ninguno mide el espesor.
+
+Q: Un estudiante va a cortar una tabla y dirige el serrucho hacia su cuerpo. ¿Qué orientación de seguridad es correcta?
++ Cortar en dirección contraria al cuerpo, con la pieza sujeta y usando los elementos de protección indicados.
+- Cortar hacia el cuerpo si se hace despacio, porque la lentitud elimina el riesgo de corte.
+- Sostener la tabla con la mano libre delante de la hoja, para guiar el corte con más fuerza.
+E: El corte no debe dirigirse hacia el cuerpo. La pieza debe estar sujeta y deben usarse los elementos de protección. Ir despacio o poner la mano delante de la hoja no hace segura esa práctica.
+
+Q: ¿Cuál herramienta corresponde a una función de sujeción?
++ El tornillo de banco o prensa, porque mantiene fija la pieza mientras se trabaja.
+- La segueta, porque su función principal es sujetar y no cortar.
+- La lima, porque sujeta la pieza mientras le da el acabado.
+E: La prensa o tornillo de banco sujeta la pieza. La segueta corta y la lima se usa para acabado o ajuste.
+
+Q: Para unir dos piezas de madera de modo que la caja pueda desarmarse y repararse, ¿qué unión es más conveniente?
++ Tornillos, porque permiten desarmar la unión y volver a armarla.
+- Pegante permanente, porque facilita separar las piezas cuando haya que repararlas.
+- Soldadura de las fibras, porque la madera se suelda igual que el acero y queda desarmable.
+E: Los tornillos permiten una unión desarmable. Un pegante permanente dificulta separar las piezas, y la madera no se suelda como el acero.
+
+Q: Un grupo necesita dar acabado a una pieza de madera después de cortarla. ¿Qué herramienta corresponde a esa etapa?
++ La lija, porque alisa la superficie y mejora el acabado.
+- El serrucho, porque el acabado consiste en seguir cortando la pieza.
+- El calibrador, porque medir la pieza equivale a dejarla lisa.
+E: Lijar es un proceso de acabado. Cortar con serrucho transforma la pieza por arranque, y el calibrador mide, no alisa.
+
+Q: En una producción se fabrican muchas unidades iguales, con puestos sucesivos y tareas repetidas. ¿Qué tipo de proceso describe mejor esa organización?
++ Manufactura en serie o en línea, orientada a producir muchas unidades semejantes.
+- Producción artesanal, porque toda fabricación escolar se hace a mano y en una sola unidad.
+- Un proceso que no transforma materiales, porque la serie solo organiza el almacenamiento.
+E: La producción en serie o en línea organiza tareas sucesivas para obtener muchas unidades iguales. La artesanal suele ser manual y de pocas unidades. La serie sí implica transformación.
+
+Q: Un artesano elabora pocas piezas, cada una con variaciones, y trabaja principalmente a mano. ¿Qué proceso es?
++ Un proceso artesanal, de baja cantidad y con intervención manual directa.
+- Un proceso industrial automatizado, porque cualquier uso de herramienta manual ya es automatización.
+- Un proceso de control de calidad, porque revisar una pieza elimina la transformación.
+E: La producción artesanal se caracteriza por el trabajo manual y pocas unidades. Usar herramientas manuales no equivale a automatizar, y el control de calidad no define por sí solo el tipo de producción.
+
+Q: Al tornear o taladrar una pieza se retira parte del material para darle forma. ¿Qué tipo de proceso de transformación es?
++ Un proceso de arranque de material, porque se elimina material para obtener la forma.
+- Un proceso de unión, porque taladrar siempre pega dos piezas.
+- Un proceso de acabado superficial únicamente, porque no cambia la forma de la pieza.
+E: El torneado y el taladrado quitan material, por eso son procesos de arranque. No son uniones, y pueden modificar la forma, no solo el acabado.
+
+Q: ¿Cuál es un ejemplo de proceso de conformado?
++ El moldeo, porque da forma al material sin que el objetivo principal sea cortarlo o unirlo.
+- El atornillado, porque unir con tornillos es la forma principal de moldear.
+- La pintura, porque el acabado cambia la forma interna del material.
+E: El moldeo y la forja son procesos de conformado: dan forma al material. Atornillar es unión y pintar es acabado.
+
+Q: Al seleccionar el material de un soporte para el aula, ¿qué criterio conjunto es más adecuado?
++ La función que debe cumplir, junto con la resistencia, el costo, la disponibilidad y el impacto ambiental.
+- Solo el color, porque la apariencia garantiza que el soporte resista el uso.
+- Solo el material más caro, porque el precio alto asegura siempre la mejor función.
+E: La selección de materiales considera la función y también resistencia, costo, disponibilidad y sostenibilidad. El color o el precio, por sí solos, no garantizan que el material sea adecuado.
+
+Q: En el taller hay viruta en el piso, herramientas cruzadas y un cable suelto junto a la zona de corte. ¿Qué medida de seguridad es prioritaria?
++ Ordenar el área, recoger la viruta y retirar el riesgo del cable antes de continuar el trabajo.
+- Continuar, porque el desorden solo afecta la estética y no la seguridad.
+- Cubrir la viruta con papel, para que no se vea, y dejar el cable en el mismo lugar.
+E: Un área ordenada reduce tropiezos, cortes y otros riesgos. El desorden sí afecta la seguridad, y ocultar la viruta no elimina el peligro.
+
+Q: ¿Qué elementos de protección personal son pertinentes al cortar o lijar materiales que desprenden partículas?
++ Gafas de seguridad y, según el riesgo, guantes adecuados y protección respiratoria.
+- Audífonos de música, porque aíslan del ruido y reemplazan la protección de los ojos.
+- Ninguno, si la actividad dura pocos minutos y el estudiante tiene experiencia.
+E: Las partículas pueden lesionar los ojos o irritar las vías respiratorias, por eso se usan gafas y, cuando corresponde, otros elementos de protección. Los audífonos de música no protegen los ojos, y la corta duración no elimina el riesgo.
+
+Q: Un grupo compara fabricar una pieza con impresión 3D o con corte manual. ¿Qué caracteriza a la impresión 3D en este contexto?
++ Es una forma de fabricación digital que construye la pieza por adición de material, a partir de un modelo digital.
+- Es un proceso artesanal que no usa información digital y solo sirve para cortar láminas.
+- Es un método de unión con tornillos, porque la impresora ensambla piezas ya terminadas.
+E: La impresión 3D pertenece a la fabricación digital y suele añadir material capa por capa según un modelo. No es corte de láminas ni unión con tornillos.
+
+Q: Después de fabricar varias piezas, el docente pide revisar si cumplen las medidas y si tienen defectos antes de entregarlas. ¿Qué etapa se está realizando?
++ El control de calidad, que verifica si el producto cumple los requisitos definidos.
+- El trazado inicial, que solo sirve para dibujar la pieza antes de cortarla.
+- La extracción de la materia prima, que ocurre después de entregar el producto.
+E: El control de calidad comprueba medidas, funcionamiento y defectos frente a los requisitos. No es el trazado previo ni la extracción de la materia prima.
+
+## lectura-critica-tesis-argumentos-e-inferencias-v2
+Q: Lea el texto: «Conviene abrir la biblioteca también en la tarde. Muchos estudiantes de la mañana no alcanzan a usarla, y en la tarde el espacio permanece vacío». ¿Cuál es la tesis?
++ Conviene abrir la biblioteca también en la tarde.
+- Muchos estudiantes de la mañana no alcanzan a usarla.
+- En la tarde el espacio permanece vacío.
+E: La tesis es la postura que el texto defiende: abrir la biblioteca también en la tarde. Las otras dos oraciones son razones que apoyan esa postura.
+
+Q: En el texto anterior, ¿qué función cumplen las oraciones sobre los estudiantes de la mañana y el espacio vacío?
++ Son argumentos que sustentan la propuesta de abrir la biblioteca en la tarde.
+- Son la tesis, porque cualquier dato del texto es la postura principal.
+- Son contraargumentos, porque contradicen la idea de abrir la biblioteca.
+E: Esas oraciones dan razones a favor de la propuesta, así que funcionan como argumentos. No son la tesis ni contradicen la propuesta.
+
+Q: Lea: «El huerto escolar debe mantenerse durante las vacaciones. Si nadie lo riega, las plantas se secan y se pierde el trabajo del año». ¿Qué relación hay entre la primera oración y las siguientes?
++ La primera expresa la tesis y las siguientes aportan la razón que la sostiene.
+- La primera es un ejemplo y las siguientes son el título del texto.
+- Todas expresan la misma tesis, sin diferencia entre postura y argumento.
+E: «El huerto escolar debe mantenerse» es la postura defendida. La consecuencia de no regarlo funciona como argumento. No son un título ni cumplen la misma función.
+
+Q: Lea: «Sara dejó el paraguas junto a la puerta, se quitó los zapatos mojados y buscó una toalla». ¿Qué inferencia está respaldada por el texto?
++ Sara venía de un lugar donde estaba lloviendo o había agua, porque llega mojada.
+- Sara nunca ha usado paraguas, porque lo dejó junto a la puerta.
+- Sara va a salir de inmediato, porque buscar una toalla indica que se prepara para viajar.
+E: Los zapatos mojados y el paraguas permiten inferir que venía de la lluvia o de un lugar húmedo. Dejar el paraguas no significa que nunca lo haya usado, y buscar una toalla no indica un viaje.
+
+Q: ¿Qué es un supuesto o premisa implícita?
++ Una idea que el texto da por cierta sin decirla y que hace falta para que el argumento se sostenga.
+- Una idea escrita de forma explícita que contradice la tesis del autor.
+- El título del texto, siempre que resuma el tema en pocas palabras.
+E: El supuesto no está dicho, pero es necesario para que el razonamiento funcione. No es una contradicción explícita ni el título.
+
+Q: Lea: «Si instalamos puntos de reciclaje en cada piso, la comunidad separará mejor los residuos». ¿Cuál es un supuesto de ese razonamiento?
++ Que las personas usarán los puntos de reciclaje cuando estén disponibles.
+- Que la comunidad ya separa perfectamente los residuos y no necesita ningún cambio.
+- Que los puntos de reciclaje impedirán cualquier otro uso de los pisos.
+E: El argumento supone que la disponibilidad de los puntos llevará a usarlos. Si ya se separara perfectamente, no habría mejora que justificar, y el texto no supone que se impidan otros usos.
+
+Q: Lea: «Algunos docentes proponen prohibir todo trabajo en grupo. Sin embargo, el trabajo colaborativo permite contrastar ideas y aprender a argumentar». ¿Qué función cumple «sin embargo»?
++ Introduce un contraste con la propuesta mencionada antes.
+- Introduce una causa, porque anuncia la razón de prohibir el trabajo en grupo.
+- Cierra el texto sin relacionar las dos ideas.
+E: «Sin embargo» marca oposición o contraste. No presenta la causa de la prohibición ni deja las ideas sin relación.
+
+Q: Lea: «La salida pedagógica se canceló porque el transporte no fue confirmado». ¿Qué tipo de relación establece «porque»?
++ Una relación de causa: la falta de confirmación del transporte explica la cancelación.
+- Una relación de contraste, porque las dos partes se oponen.
+- Una relación de ejemplo, porque el transporte ilustra un caso de salida pedagógica.
+E: «Porque» introduce la causa de la cancelación. No marca contraste ni presenta un ejemplo.
+
+Q: Un texto dice: «El laboratorio recibió 12 microscopios nuevos». Otro dice: «Los microscopios nuevos son la mejor inversión que ha hecho el colegio». ¿Cuál diferencia es correcta?
++ La primera oración presenta un hecho verificable; la segunda expresa una valoración u opinión.
+- Las dos son opiniones, porque cualquier frase sobre el colegio es subjetiva.
+- Las dos son hechos, porque mencionan microscopios.
+E: Contar los microscopios recibidos puede verificarse. Decir que son la mejor inversión es una valoración. Mencionar un objeto no convierte una opinión en hecho.
+
+Q: Lea: «Todos los estudiantes que faltaron el viernes sacaron baja nota el lunes; por lo tanto, faltar el viernes causa las bajas notas». ¿Cuál es el problema principal del razonamiento?
++ Concluye una causa a partir de una coincidencia, sin descartar otras explicaciones.
+- No tiene problema, porque si dos hechos ocurren en días cercanos uno siempre causa el otro.
+- El problema es que menciona estudiantes, y un argumento no puede referirse a personas.
+E: Que dos hechos coincidan no demuestra que uno cause el otro. Pueden existir otras razones para las bajas notas. La cercanía temporal no prueba causalidad.
+
+Q: Un autor defiende el uso de huertas escolares y cita a una investigadora que ha estudiado ese tema durante años. ¿Qué tipo de argumento emplea?
++ Un argumento de autoridad, porque apoya la tesis en el conocimiento de una especialista.
+- Un argumento que no apoya nada, porque citar a otra persona invalida la tesis.
+- Una inferencia del lector, porque la cita no forma parte del texto.
+E: Apoyarse en una especialista es un argumento de autoridad. La cita sí forma parte del texto y puede respaldar la tesis, aunque conviene revisar su pertinencia.
+
+Q: Lea: «Reducir el ruido en el aula mejora la atención. Por ejemplo, en el grupo de séptimo, al acordar turnos de palabra, disminuyeron las interrupciones y aumentó la participación». ¿Qué función cumple el ejemplo?
++ Ilustra y apoya la idea de que reducir el ruido favorece la atención y la participación.
+- Contradice la tesis, porque hablar de séptimo cambia el tema del texto.
+- Reemplaza la tesis, porque un ejemplo siempre es la postura principal.
+E: El caso de séptimo concreta y apoya la afirmación general. No la contradice ni se convierte automáticamente en la tesis.
+
+Q: Un estudiante dice: «El autor pide eliminar los proyectos». El texto dice: «Conviene ajustar los proyectos para que no se acumulen en la misma semana». ¿Qué error de lectura cometió?
++ Atribuyó al autor una postura más fuerte y distinta de la que el texto sostiene.
+- Leyó de manera literal y respetó el alcance de la propuesta.
+- Confundió un dato numérico, aunque el texto no propone ningún ajuste.
+E: El texto propone ajustar los proyectos, no eliminarlos. El estudiante generalizó o exageró la postura. No respetó el alcance de lo dicho.
+
+Q: Lea: «Si dejamos que los estudiantes consulten fuentes en internet, dejarán de leer y terminarán sin ninguna capacidad de comprensión». ¿Qué falla argumentativa se observa?
++ Presenta una consecuencia extrema como si fuera inevitable, sin sustentar ese encadenamiento.
+- Es un argumento sólido, porque toda consulta en internet elimina la comprensión.
+- Es una definición de lectura, y las definiciones no pueden evaluarse.
+E: El razonamiento exagera la consecuencia y la presenta como inevitable. Consultar fuentes en internet no implica necesariamente dejar de leer ni perder la comprensión.
+
+Q: ¿Cuál es la mejor estrategia para identificar la idea principal de un párrafo?
++ Reconocer de qué trata el párrafo y qué es lo más importante que se afirma sobre ese tema.
+- Elegir la primera palabra, porque siempre nombra la idea principal.
+- Elegir el detalle más llamativo, aunque no represente lo que el párrafo sostiene.
+E: La idea principal es lo más importante que se dice del tema. No coincide necesariamente con la primera palabra ni con el detalle más llamativo.
+
+Q: Lea: «El patio tiene bancas rotas, charcos permanentes y poca sombra. Por eso, los estudiantes casi no lo usan en el descanso». ¿Cuál es la idea principal?
++ Las malas condiciones del patio hacen que los estudiantes casi no lo usen en el descanso.
+- El patio tiene bancas, y eso es lo único que el texto quiere destacar.
+- Los estudiantes prefieren el descanso en el patio por su sombra abundante.
+E: El texto relaciona las condiciones del patio con el poco uso durante el descanso. No se limita a mencionar las bancas, y no dice que haya sombra abundante.
+
+Q: Un texto presenta ventajas y desventajas de las clases virtuales y concluye que la decisión debe considerar el acceso a internet de cada comunidad. ¿Qué rasgo tiene esa conclusión?
++ Integra las posturas y condiciona la decisión al contexto, en lugar de imponer una sola opción absoluta.
+- Niega ambas posturas y afirma que el tema no puede discutirse.
+- Repite solo las ventajas y oculta que el texto mencionó desventajas.
+E: La conclusión no elige de forma absoluta una postura: pide considerar el acceso de cada comunidad. No niega la discusión ni se reduce a las ventajas.
+
+Q: Para evaluar si un texto que afirma «las tareas en casa siempre perjudican» está bien argumentado, ¿qué debe revisar el lector?
++ Si las razones apoyan esa afirmación, si hay evidencia pertinente y si la palabra «siempre» exagera el alcance.
+- Solo si el texto es largo, porque la extensión demuestra que el argumento es sólido.
+- Solo si está de acuerdo con su opinión previa, porque la lectura crítica consiste en confirmar lo que ya se piensa.
+E: Un lector crítico revisa la relación entre razones y tesis, la calidad de la evidencia y si hay generalizaciones excesivas. La longitud o la coincidencia con una opinión previa no bastan.
+
+Q: Lea: «Varios cuadernos estaban abiertos en la página del experimento, había batas sobre las mesas y el tablero mostraba el dibujo de un montaje». ¿Qué se puede inferir?
++ El grupo estaba realizando o acababa de realizar una actividad de laboratorio.
+- El salón estaba vacío desde el inicio del año y nadie había trabajado allí.
+- Los estudiantes estaban en una clase de educación física en el patio.
+E: Los cuadernos del experimento, las batas y el montaje en el tablero permiten inferir una actividad de laboratorio. No respaldan que el salón estuviera abandonado ni que la clase fuera en el patio.
+
+Q: Un autor escribe: «La biblioteca debe ampliar su horario. Un estudio del colegio muestra que el 60 % de las consultas ocurre después de las 3 de la tarde». ¿Qué tipo de argumento usa para apoyar la tesis?
++ Un argumento basado en datos, porque usa un resultado del estudio para sostener la ampliación del horario.
+- Un argumento de analogía, porque compara la biblioteca con otro lugar sin presentar datos.
+- Un contraargumento, porque el dato contradice la propuesta de ampliar el horario.
+E: El porcentaje del estudio funciona como evidencia a favor de ampliar el horario. No es una analogía, y el dato apoya la tesis en lugar de contradecirla.
