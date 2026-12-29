@@ -1,0 +1,243 @@
+## sistemas-de-control-y-robotica-educativa-v2
+
+Q: En un taller, los estudiantes comparan una tostadora con temporizador y una nevera con termostato. ¿Cuál clasificación es correcta?
++ La tostadora con temporizador es de lazo abierto, porque no mide el resultado para corregirlo; la nevera con termostato es de lazo cerrado, porque realimenta la temperatura.
+- Ambas son de lazo cerrado, porque cualquier aparato que funcione solo usa realimentación.
+- La tostadora es de lazo cerrado y la nevera es de lazo abierto, porque el temporizador mide la temperatura del pan.
+E: Un temporizador que no comprueba la salida corresponde a lazo abierto. El termostato mide la temperatura y corrige el funcionamiento, lo que caracteriza el lazo cerrado.
+
+Q: Un sistema de riego escolar usa un sensor de humedad, un microcontrolador y una bomba. ¿Qué papel cumple cada elemento?
++ El sensor es la entrada, el microcontrolador procesa la información y la bomba es el actuador de salida.
+- El sensor es la salida, la bomba es la entrada y el microcontrolador solo almacena agua.
+- La bomba es el sensor, el suelo es el actuador y el microcontrolador es una fuente de agua.
+E: En un sistema de control, el sensor entrega la entrada, el controlador decide y el actuador ejecuta la salida. La bomba actúa; no mide la humedad.
+
+Q: Los estudiantes construyen un semáforo que cambia de color cada cierto tiempo, sin detectar vehículos ni peatones. ¿Por qué se considera de lazo abierto?
++ Porque la secuencia depende del tiempo programado y la salida no se mide para ajustar el control.
+- Porque todo semáforo es de lazo cerrado, aunque no tenga sensores.
+- Porque el cambio de color es una realimentación que corrige el tráfico.
+E: Si el sistema no mide el efecto de su salida para corregir la acción, opera en lazo abierto. Cambiar de color por tiempo no es realimentación.
+
+Q: ¿Cuál ejemplo escolar corresponde a un sistema de lazo cerrado?
++ Un tanque cuyo flotador detecta el nivel y cierra el paso del agua cuando se alcanza el nivel deseado.
+- Una lámpara que se enciende con un interruptor manual y permanece así hasta que alguien la apaga.
+- Un timbre que suena durante un tiempo fijo, sin comprobar si alguien lo escuchó.
+E: El flotador mide el nivel y modifica la entrada de agua, así que hay realimentación. El interruptor manual y el temporizador fijo no corrigen la salida a partir de una medición.
+
+Q: En una placa Arduino, un pulsador entrega solo dos estados y un potenciómetro entrega un rango de valores. ¿Cómo se clasifican esas entradas?
++ El pulsador es una entrada digital; el potenciómetro es una entrada analógica.
+- El pulsador es una entrada analógica; el potenciómetro es una entrada digital.
+- Ambos son actuadores, porque producen movimiento en el circuito.
+E: Una entrada digital distingue estados como 0 y 1. Una entrada analógica puede tomar un rango de valores. El pulsador y el potenciómetro son entradas, no actuadores.
+
+Q: Un grupo quiere regular el brillo de un LED y la velocidad de un motor DC, no solo encenderlos o apagarlos. ¿Qué técnica es adecuada?
++ Usar PWM, que varía el tiempo en que la señal permanece activa para regular la potencia entregada.
+- Usar únicamente una entrada digital fija en alto, porque eso produce todos los niveles intermedios.
+- Conectar el LED y el motor como sensores de luz, sin controlar la salida.
+E: La modulación por ancho de pulso permite regular intensidad o velocidad. Una salida digital fija solo enciende o apaga, y esos componentes son actuadores, no sensores.
+
+Q: ¿Cuál diferencia entre un servomotor y un motor DC es útil en robótica educativa?
++ El servomotor se usa para llevar un eje a una posición; el motor DC se usa habitualmente para giro continuo.
+- El servomotor solo mide temperatura; el motor DC solo mide distancia.
+- Ambos son sensores de entrada y no pueden mover ninguna pieza.
+E: El servomotor permite controlar posición angular. El motor DC se emplea para giro continuo, por ejemplo en ruedas. Son actuadores, no sensores.
+
+Q: Un robot seguidor de línea debe corregir su trayectoria cuando se desvía. ¿Qué secuencia describe mejor el control?
++ Los sensores leen la línea, el controlador compara esa lectura con la trayectoria deseada y los motores corrigen el movimiento.
+- Los motores deciden la ruta sin información, y los sensores solo decoran el chasis.
+- El controlador apaga los sensores para que el robot avance siempre en línea recta.
+E: En lazo cerrado, la medición de los sensores permite al controlador ajustar los actuadores. Sin esa lectura, el robot no corrige la desviación.
+
+Q: Durante la clase se habla de sistemas de control eléctrico, electrónico, hidráulico y neumático. ¿Qué tienen en común como sistemas?
++ Reciben entradas, realizan un proceso de control y producen salidas, aunque cambie el medio que transmite la energía o la señal.
+- Solo los sistemas eléctricos tienen entradas; los demás funcionan sin proceso ni salida.
+- Los sistemas hidráulicos y neumáticos no pueden automatizarse porque usan fluidos.
+E: Todo sistema de control puede describirse como entradas, proceso y salidas. El medio puede ser eléctrico, electrónico, hidráulico o neumático, y cualquiera puede automatizarse.
+
+Q: Un estudiante conecta un LED directamente a un pin y lo llama sensor de luz. ¿Qué corrección es adecuada?
++ El LED es un actuador de salida: emite luz cuando recibe la señal. Para medir luz se usa un sensor, como una LDR.
+- El LED es un sensor, porque cualquier componente que se ilumina mide la luz del ambiente.
+- El LED es un microcontrolador, porque ejecuta el programa del robot.
+E: El LED actúa sobre el entorno emitiendo luz. La LDR es un ejemplo de sensor de luz. El microcontrolador es el dispositivo que ejecuta el control.
+
+Q: En el riego automático, el programa enciende la bomba si la humedad está por debajo de un umbral y la apaga si no lo está. ¿Por qué es un lazo cerrado?
++ Porque la decisión depende de la medición del sensor y esa medición cambia según el efecto del riego.
+- Porque la bomba se enciende un tiempo fijo, sin leer la humedad del suelo.
+- Porque el umbral se escribe en el cuaderno y no interviene ninguna medición.
+E: El sensor informa el estado del suelo y el controlador actúa según esa información. Un tiempo fijo sin medición sería lazo abierto.
+
+Q: ¿Qué ventaja pedagógica tiene la robótica educativa en Tecnología e Informática?
++ Integra mecánica, electrónica y programación, y favorece el trabajo por proyectos, el ensayo y error y el pensamiento computacional.
+- Impide relacionar el área con otras ciencias, porque la robótica solo evalúa memoria de definiciones.
+- Sustituye la necesidad de plantear problemas, porque el robot resuelve cualquier tarea sin diseño.
+E: La robótica educativa articula varios saberes y permite diseñar, probar y corregir soluciones. No elimina el planteamiento de problemas ni se reduce a memorizar definiciones.
+
+Q: Un micro:bit lee la inclinación y muestra una flecha en su matriz de LED. ¿Cuál identificación es correcta?
++ El sensor de inclinación es una entrada; la matriz de LED es una salida; el programa del micro:bit procesa la lectura.
+- La matriz de LED es el sensor de inclinación y el programa es un actuador mecánico.
+- La inclinación es una salida del programa y la matriz es la fuente de energía del sensor.
+E: La inclinación se mide con un sensor, el programa procesa y la matriz muestra el resultado. La matriz es salida, no sensor.
+
+Q: El docente pide distinguir automatización y realimentación. ¿Cuál afirmación es correcta?
++ Un sistema puede ser automático y, aun así, de lazo abierto, si opera sin intervención constante pero no mide su salida para corregirla.
+- Todo sistema automático es de lazo cerrado, porque automático y realimentado significan lo mismo.
+- La realimentación exige que una persona mueva cada pieza, por lo que no existe en sistemas automáticos.
+E: La automatización indica operación sin intervención humana constante. La realimentación indica que la salida o su efecto se mide para corregir. Un temporizador automático puede ser de lazo abierto.
+
+Q: En un proyecto, el motor debe girar solo cuando un pulsador está presionado. ¿Qué estructura debe incluir el programa?
++ Una condición que lea el estado del pulsador y active o detenga el motor según ese estado.
+- Un ciclo que ignore el pulsador y mantenga el motor encendido siempre.
+- Una instrucción que convierta el motor en sensor y el pulsador en fuente de energía.
+E: El pulsador es una entrada digital. El programa debe condicionar la salida del motor al estado leído. Ignorar la entrada no cumple el comportamiento pedido.
+
+Q: Los estudiantes comparan un relé y un sensor de distancia. ¿Cuál descripción es correcta?
++ El relé puede actuar como interruptor controlado para activar una carga; el sensor de distancia entrega una medición de entrada.
+- El relé mide distancias y el sensor de distancia enciende motores sin circuito de control.
+- Ambos son únicamente elementos decorativos y no participan en entradas ni salidas.
+E: El relé se usa para conmutar una carga, por ejemplo una bomba, a partir de una señal de control. El sensor de distancia es una entrada.
+
+Q: Un aire acondicionado mantiene la temperatura cercana a un valor elegido. ¿Qué elemento hace posible esa corrección?
++ Un sensor de temperatura que informa al controlador, el cual activa o detiene el equipo según la diferencia con el valor deseado.
+- Un temporizador que apaga el equipo cada hora, sin medir la temperatura.
+- Una salida que no se compara con ningún valor, porque mantener temperatura no requiere medición.
+E: Mantener una temperatura implica medirla y corregir. Esa realimentación caracteriza el lazo cerrado. Un apagado por tiempo fijo no regula según la temperatura.
+
+Q: Al evaluar un prototipo, el grupo nota que el robot sigue avanzando aunque el sensor detecta un obstáculo. ¿Cuál causa de control es más probable?
++ El programa no usa la lectura del sensor para detener o desviar los motores, así que la salida no se corrige con la entrada.
+- El sensor funciona demasiado bien, y por eso los motores ignoran cualquier obstáculo.
+- Los actuadores solo pueden moverse si se desconectan todos los sensores.
+E: Si el robot no reacciona al obstáculo, la lectura no está gobernando los actuadores. El fallo está en el uso de la entrada por el control, no en que el sensor mida bien.
+
+Q: ¿Qué papel cumple el microcontrolador en un robot educativo?
++ Ejecuta el programa, lee las entradas de los sensores y ordena las acciones de los actuadores.
+- Almacena únicamente piezas mecánicas y no procesa señales.
+- Reemplaza a los sensores y a los actuadores, porque mide y mueve sin conectarse a ellos.
+E: El microcontrolador es el controlador: procesa entradas y comanda salidas. No sustituye físicamente a sensores y actuadores, aunque se conecte a ellos.
+
+Q: Una docente propone evaluar el proyecto de robótica por el proceso de diseño y las pruebas, no solo por si el robot se mueve. ¿Qué aprendizaje se valora mejor así?
++ La capacidad de identificar el problema, relacionar sensores, control y actuadores, probar y corregir la solución.
+- La memorización del color de los cables, sin analizar el funcionamiento del sistema.
+- La velocidad para copiar un programa ajeno, sin explicar entradas ni salidas.
+E: En robótica educativa interesa comprender y mejorar el sistema: entradas, control, salidas y pruebas. Memorizar colores o copiar sin explicar no evidencia ese aprendizaje.
+
+## razonamiento-cuantitativo-porcentajes-proporcion-v2
+
+Q: En un grupo de 25 estudiantes, 18 entregaron el proyecto a tiempo. ¿Qué porcentaje lo entregó a tiempo?
++ 72 %
+- 18 %
+- 43 %
+E: 18/25 = 0,72, es decir, 72 %. El 18 % confunde la cantidad con el porcentaje, y 43 % no corresponde a esa razón.
+
+Q: Un kit de robótica cuesta $80 000 y tiene un descuento del 25 %. ¿Cuánto se paga?
++ $60 000
+- $20 000
+- $75 000
+E: El 25 % de 80 000 es 20 000, y 80 000 − 20 000 = 60 000. $20 000 es solo el descuento, y $75 000 correspondería a un descuento mucho menor.
+
+Q: El precio de un material sube 10 % y luego sube otro 10 %. ¿Cuál es el aumento total respecto al precio inicial?
++ 21 %
+- 20 %
+- 11 %
+E: Los aumentos sucesivos se multiplican: 1,10 × 1,10 = 1,21, es decir, un aumento del 21 %. Sumar 10 % + 10 % ignora que el segundo aumento se calcula sobre el precio ya aumentado.
+
+Q: Si 4 sensores cuestan $36 000, ¿cuánto cuestan 7 sensores al mismo precio unitario?
++ $63 000
+- $48 000
+- $28 000
+E: Cada sensor cuesta 36 000 / 4 = 9 000, y 7 × 9 000 = 63 000. Es una proporción directa.
+
+Q: Las notas de un estudiante son 3,2; 4,0; 3,8 y 4,6. ¿Cuál es el promedio?
++ 3,9
+- 4,0
+- 3,6
+E: La suma es 15,6 y 15,6 / 4 = 3,9. Ni 4,0 ni 3,6 son el cociente de esa suma entre cuatro.
+
+Q: ¿Cuál es la mediana de 11, 4, 7, 9 y 6?
++ 7
+- 9
+- 6
+E: Ordenados: 4, 6, 7, 9, 11. El valor central es 7. El 9 y el 6 no ocupan la posición central.
+
+Q: ¿Cuál es la moda de 3, 5, 5, 7, 8, 8, 8, 9?
++ 8
+- 5
+- 3
+E: El 8 aparece tres veces, más que cualquier otro valor. El 5 aparece dos veces y el 3 una vez.
+
+Q: Un colegio tenía 500 estudiantes y ahora tiene 575. ¿En qué porcentaje aumentó la matrícula?
++ 15 %
+- 75 %
+- 13 %
+E: El aumento es 75 estudiantes. 75/500 = 0,15, es decir, 15 %. El 75 % confunde el aumento absoluto con el porcentaje, y 13 % resulta de usar una base incorrecta.
+
+Q: Cuatro docentes revisan un conjunto de trabajos en 6 horas, al mismo ritmo. ¿Cuántas horas tardarán 3 docentes en revisar el mismo conjunto?
++ 8 horas
+- 4,5 horas
+- 6 horas
+E: Es proporción inversa: 4 × 6 = 24 horas-docente, y 24 / 3 = 8 horas. Menos docentes requieren más tiempo, no menos.
+
+Q: El 40 % de un número es 18. ¿Cuál es el número?
++ 45
+- 7,2
+- 58
+E: Si 0,40 × n = 18, entonces n = 18 / 0,40 = 45. El 7,2 es el 40 % de 18, y 58 no cumple la relación.
+
+Q: Una tabla registra: en 6.º hay 80 estudiantes y 12 no entregaron la actividad; en 7.º hay 50 estudiantes y 10 no la entregaron. ¿Qué grado tiene mayor porcentaje de no entrega?
++ 7.º, con 20 %, frente a 15 % en 6.º.
+- 6.º, porque 12 es mayor que 10.
+- Ambos tienen el mismo porcentaje, porque la diferencia de estudiantes no importa.
+E: 12/80 = 15 % y 10/50 = 20 %. Comparar solo las cantidades absolutas no indica el porcentaje.
+
+Q: Un precio baja 20 % y luego baja 10 % sobre el nuevo precio. ¿Qué porcentaje del precio inicial se paga al final?
++ 72 %
+- 70 %
+- 30 %
+E: 0,80 × 0,90 = 0,72, así que se paga el 72 % del precio inicial. Restar 20 + 10 = 30 y descontarlo da 70 %, que no es el resultado de descuentos sucesivos.
+
+Q: En una encuesta, la aprobación pasó de 40 % a 50 %. ¿Cuál afirmación es correcta?
++ Aumentó 10 puntos porcentuales, lo que equivale a un aumento del 25 % respecto al 40 % inicial.
+- Aumentó 10 %, porque pasar de 40 % a 50 % siempre es un aumento del 10 %.
+- Aumentó 50 puntos porcentuales, porque el valor final es 50 %.
+E: La diferencia 50 − 40 = 10 puntos porcentuales. El aumento relativo es 10/40 = 25 %. No debe confundirse el punto porcentual con el porcentaje de variación.
+
+Q: Si x/15 = 4/5, ¿cuánto vale x?
++ 12
+- 3
+- 20
+E: x = 15 × 4 / 5 = 12. El producto cruzado da 5x = 60.
+
+Q: El promedio de 8 estudiantes es 3,5. Si se agrega un estudiante con nota 4,4, ¿cuál es el nuevo promedio?
++ 3,6
+- 3,95
+- 4,4
+E: La suma inicial es 8 × 3,5 = 28. Con la nueva nota, la suma es 32,4 y 32,4 / 9 = 3,6. Promediar 3,5 y 4,4 sin ponderar da 3,95, que no corresponde.
+
+Q: En una mezcla, la razón de agua a colorante es 5:2. Si se usan 6 partes de colorante, ¿cuántas partes de agua se necesitan?
++ 15
+- 12
+- 8
+E: 5/2 = x/6, entonces x = 15. La razón se conserva: por cada 2 de colorante hay 5 de agua.
+
+Q: De 30 equipos, el 70 % terminó el prototipo. ¿Cuántos equipos no lo terminaron?
++ 9
+- 21
+- 7
+E: El 70 % de 30 es 21, que son los que terminaron. No terminaron el 30 %, es decir, 9. El 21 cuenta a quienes sí terminaron.
+
+Q: ¿Cuál medida de tendencia central conviene más si hay un valor extremo muy alto?
++ La mediana, porque no se desplaza tanto como la media ante un valor extremo.
+- La media, porque siempre ignora los valores extremos.
+- La moda, porque siempre coincide con el valor extremo.
+E: La media es sensible a valores extremos. La mediana, al ser el valor central ordenado, es más robusta. La moda es el valor más frecuente, no el extremo.
+
+Q: Un mapa del colegio tiene escala 1:200. Si un pasillo mide 6 cm en el mapa, ¿cuál es su longitud real?
++ 12 m
+- 1,2 m
+- 120 m
+E: 6 cm × 200 = 1 200 cm = 12 m. Confundir la conversión de centímetros a metros produce 1,2 m o 120 m.
+
+Q: En un curso, 16 de 40 estudiantes prefieren trabajar con kits de robótica. ¿Qué porcentaje no los prefiere, si cada estudiante eligió una de esas dos opciones?
++ 60 %
+- 40 %
+- 16 %
+E: 16/40 = 40 % los prefiere, así que el 60 % no los prefiere. El 40 % es el porcentaje que sí los prefiere.

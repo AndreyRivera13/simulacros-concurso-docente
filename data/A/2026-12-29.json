@@ -1,0 +1,423 @@
+{
+ "version": "A",
+ "date": "2026-12-29",
+ "n": 45,
+ "kind": "estudio",
+ "difficulty": "Intermedio-alto",
+ "topics": [
+  {
+   "id": "gestion-del-riesgo-en-la-escuela",
+   "title": "Gestión del riesgo en la escuela",
+   "track": "Disciplinar: Ciencias Naturales y Ed. Ambiental",
+   "questions": [
+    {
+     "q": "En una sede ubicada junto a una quebrada, la docente pide distinguir la amenaza de la vulnerabilidad. ¿Cuál descripción es correcta?",
+     "options": [
+      "La amenaza es la posible avenida torrencial; la vulnerabilidad es la fragilidad de la sede y de la comunidad frente a ese evento.",
+      "La amenaza y la vulnerabilidad son sinónimos: ambas nombran el desastre después de que ocurre.",
+      "La amenaza es el daño ya ocurrido en las aulas; la vulnerabilidad es únicamente la cantidad de lluvia caída en un día."
+     ],
+     "answer": 0,
+     "explanation": "La amenaza es el peligro latente de un evento dañino. La vulnerabilidad es la susceptibilidad de personas, bienes o ecosistemas a sufrir daños. No son lo mismo ni equivalen al desastre ya ocurrido."
+    },
+    {
+     "q": "Un grupo afirma que «el riesgo es exactamente la amenaza». ¿Qué corrección debe hacer la docente?",
+     "options": [
+      "El riesgo depende de la amenaza y de la vulnerabilidad: puede reducirse si se disminuye la vulnerabilidad, aunque la amenaza siga presente.",
+      "El riesgo aparece únicamente después del desastre, cuando ya se conocen las pérdidas.",
+      "El riesgo es solo la amenaza, porque la vulnerabilidad no influye en los daños posibles."
+     ],
+     "answer": 0,
+     "explanation": "En la gestión del riesgo, el riesgo resulta de la relación entre amenaza y vulnerabilidad. Actuar sobre la vulnerabilidad reduce el riesgo aunque el fenómeno amenazante no cambie."
+    },
+    {
+     "q": "Tras un sismo, una comunidad escolar sufre daños graves, interrumpe las clases y necesita ayuda externa para responder. ¿Qué concepto describe mejor esa situación?",
+     "options": [
+      "Un desastre: un evento que altera gravemente las condiciones de la comunidad y exige una respuesta que supera su capacidad ordinaria.",
+      "Una amenaza: un peligro que todavía no se ha manifestado y que no produce efectos.",
+      "Una vulnerabilidad nula: la ausencia de daños porque la comunidad estaba preparada."
+     ],
+     "answer": 0,
+     "explanation": "El desastre es el resultado de un evento que altera gravemente a la comunidad y demanda respuesta. La amenaza es el peligro latente, y aquí sí hubo daños, así que no cabe hablar de vulnerabilidad nula."
+    },
+    {
+     "q": "La Ley 1523 de 2012 organiza la gestión del riesgo como un proceso social. ¿Cuáles son sus tres procesos?",
+     "options": [
+      "Conocimiento del riesgo, reducción del riesgo y manejo de desastres.",
+      "Diagnóstico médico, atención hospitalaria y rehabilitación individual.",
+      "Construcción de obras, cobro de seguros y sanción de responsables."
+     ],
+     "answer": 0,
+     "explanation": "La Ley 1523 de 2012 define la gestión del riesgo mediante el conocimiento del riesgo, la reducción del riesgo y el manejo de desastres. No se reduce a obras, seguros ni atención clínica."
+    },
+    {
+     "q": "Una institución estudia las inundaciones de su entorno, registra antecedentes y elabora un mapa con los estudiantes antes de definir acciones. ¿A qué proceso de la gestión del riesgo corresponde principalmente?",
+     "options": [
+      "Al manejo de desastres, porque cualquier estudio posterior a una lluvia equivale a atender una emergencia.",
+      "Al conocimiento del riesgo, porque identifica y analiza la amenaza, la vulnerabilidad y el riesgo antes de intervenir.",
+      "A la recuperación, porque mapear el entorno reconstruye de inmediato la infraestructura dañada."
+     ],
+     "answer": 1,
+     "explanation": "Conocer el riesgo implica identificar amenazas y vulnerabilidades para comprender el riesgo. El manejo de desastres y la recuperación corresponden a la preparación y atención de emergencias y a la vuelta a condiciones adecuadas, no al estudio previo."
+    },
+    {
+     "q": "El colegio refuerza muros, despeja rutas de evacuación y reubica materiales que podrían caer. ¿Qué busca principalmente esta intervención?",
+     "options": [
+      "Atender únicamente a las personas heridas después de una emergencia ya declarada.",
+      "Eliminar por completo la amenaza sísmica, porque las obras impiden que ocurran sismos.",
+      "Reducir el riesgo existente al disminuir la vulnerabilidad de la sede frente a eventos posibles."
+     ],
+     "answer": 2,
+     "explanation": "La reducción del riesgo actúa sobre condiciones existentes de amenaza o, con frecuencia, de vulnerabilidad. Reforzar y despejar rutas no impide que ocurra un sismo ni es, por sí solo, la atención de heridos."
+    },
+    {
+     "q": "En un lote nuevo, la institución evita construir aulas en una zona de deslizamiento identificada. ¿Qué acción de gestión del riesgo ilustra mejor esa decisión?",
+     "options": [
+      "Recuperación, porque no construir en ese lote repara los daños de un deslizamiento anterior.",
+      "Prevención, porque evita que se cree un riesgo nuevo al no exponer la sede a esa amenaza.",
+      "Respuesta, porque decidir dónde no construir equivale a atender a los afectados."
+     ],
+     "answer": 1,
+     "explanation": "La prevención busca evitar riesgos nuevos. No construir en una zona amenazada evita generar exposición. La respuesta y la recuperación se refieren a la emergencia y a lo posterior al evento."
+    },
+    {
+     "q": "¿Cuál diferencia entre mitigación y preparación es adecuada para el aula?",
+     "options": [
+      "La mitigación y la preparación son lo mismo: ambas significan evacuar durante el evento.",
+      "La mitigación reduce el riesgo existente; la preparación organiza capacidades, planes y recursos para responder si ocurre el evento.",
+      "La mitigación ocurre solo después del desastre; la preparación consiste en reconstruir la sede."
+     ],
+     "answer": 1,
+     "explanation": "Mitigar es disminuir condiciones de riesgo ya existentes. Prepararse es disponer de organización, conocimiento y recursos para una respuesta oportuna. Ninguna de las dos se reduce a evacuar ni a reconstruir."
+    },
+    {
+     "q": "El consejo académico pregunta qué debe contener el plan escolar de gestión del riesgo. ¿Cuál conjunto es pertinente?",
+     "options": [
+      "Identificación de amenazas, valoración de la vulnerabilidad de la sede, brigadas, rutas de evacuación, puntos de encuentro y simulacros.",
+      "Solo un inventario de notas, porque la gestión del riesgo no se relaciona con la seguridad de la sede.",
+      "Únicamente el horario de clases y la lista de útiles, porque el plan escolar es el mismo plan de estudios."
+     ],
+     "answer": 0,
+     "explanation": "El plan escolar de gestión del riesgo reconoce amenazas y vulnerabilidades y organiza la preparación: brigadas, rutas, puntos de encuentro y simulacros. No se confunde con el plan de estudios ni con el registro de calificaciones."
+    },
+    {
+     "q": "Durante un simulacro de sismo, algunos estudiantes corren hacia las escaleras mientras todavía tiembla. ¿Qué orientación es la adecuada?",
+     "options": [
+      "Mientras tiembla, agacharse, cubrirse y sostenerse; evacuar después, por la ruta señalada, sin usar ascensores.",
+      "Salir de inmediato por las escaleras o el ascensor, aunque el movimiento continúe.",
+      "Permanecer junto a las ventanas para observar el exterior hasta que termine el simulacro."
+     ],
+     "answer": 0,
+     "explanation": "Durante el sismo la prioridad es protegerse: agacharse, cubrirse y sostenerse. La evacuación se hace después, por la ruta señalada. Las escaleras en movimiento, los ascensores y las ventanas aumentan el peligro."
+    },
+    {
+     "q": "Una docente dice que los desastres son siempre «naturales» y que la escuela no puede hacer nada. ¿Qué precisión conviene hacer?",
+     "options": [
+      "Los fenómenos naturales no existen; solo hay decisiones humanas, así que estudiar la amenaza es innecesario.",
+      "Hay fenómenos naturales que se convierten en desastre cuando la vulnerabilidad es alta; la escuela puede reducir esa vulnerabilidad y prepararse.",
+      "Todo desastre es natural, y por eso ningún plan escolar modifica sus consecuencias."
+     ],
+     "answer": 1,
+     "explanation": "Un fenómeno natural no es, por sí mismo, un desastre. El desastre se configura cuando hay exposición y vulnerabilidad. La escuela puede conocer el riesgo, reducir vulnerabilidad y prepararse."
+    },
+    {
+     "q": "La sede rural está cerca de una ladera inestable. ¿Cuál medida articula mejor conocimiento, reducción y preparación?",
+     "options": [
+      "Esperar a que ocurra un deslizamiento y entonces decidir, sin registro previo, hacia dónde salir.",
+      "Elaborar con los estudiantes un mapa de la ladera, señalizar rutas hacia zonas seguras y practicar simulacros de evacuación.",
+      "Prohibir que se hable de deslizamientos, para no generar preocupación en las familias."
+     ],
+     "answer": 1,
+     "explanation": "El mapa permite conocer el riesgo; las rutas reducen la exposición y organizan la salida; los simulacros preparan la respuesta. Ocultar el riesgo o improvisar después del evento no gestiona el riesgo."
+    },
+    {
+     "q": "¿Quiénes tienen responsabilidad en la gestión del riesgo, según el sentido de la Ley 1523 de 2012?",
+     "options": [
+      "Solo los organismos de socorro, porque la escuela no tiene ningún deber de conocer ni reducir riesgos.",
+      "Solo las familias, porque la institución educativa queda excluida de cualquier plan de gestión del riesgo.",
+      "Las autoridades y también los habitantes, incluida la comunidad educativa, porque es una responsabilidad compartida."
+     ],
+     "answer": 2,
+     "explanation": "La Ley 1523 de 2012 plantea la gestión del riesgo como responsabilidad de todas las autoridades y de los habitantes. La comunidad educativa participa en conocer, reducir y prepararse."
+    },
+    {
+     "q": "En clase de Ciencias Naturales se estudia El Niño y La Niña y se relacionan con sequías, lluvias intensas y posibles afectaciones locales. ¿Qué aporte tiene esa actividad a la gestión del riesgo escolar?",
+     "options": [
+      "No tiene relación con el riesgo, porque esos fenómenos solo interesan a la meteorología y no a la escuela.",
+      "Sustituye el plan escolar de gestión del riesgo, porque estudiar el clima elimina las amenazas.",
+      "Ayuda a conocer amenazas asociadas al clima y a comprender por qué conviene prepararse y reducir vulnerabilidades."
+     ],
+     "answer": 2,
+     "explanation": "Estudiar fenómenos climáticos contribuye al conocimiento del riesgo y puede conectarse con el PRAE y el plan escolar. No elimina las amenazas ni es ajeno a la preparación de la comunidad educativa."
+    },
+    {
+     "q": "El comité escolar organiza brigadas. ¿Cuál distribución de funciones es coherente con un plan escolar de gestión del riesgo?",
+     "options": [
+      "Brigadas que se conforman solo después del desastre, sin haber practicado rutas ni puntos de encuentro.",
+      "Una sola brigada encargada de calificar trabajos, sin funciones de evacuación ni de primeros auxilios.",
+      "Brigadas de evacuación, de primeros auxilios y contra incendios, con funciones conocidas y practicadas antes de una emergencia."
+     ],
+     "answer": 2,
+     "explanation": "Las brigadas escolares se preparan con anticipación para evacuación, primeros auxilios y control inicial de incendios. No son equipos de calificación y no deben improvisarse únicamente cuando ya ocurrió la emergencia."
+    },
+    {
+     "q": "Después de una inundación, la institución evalúa daños, restablece clases en condiciones seguras y acompaña a la comunidad. ¿A qué momento corresponde principalmente?",
+     "options": [
+      "A la prevención de un riesgo nuevo, porque recuperar significa impedir que la lluvia vuelva a caer.",
+      "Al conocimiento inicial del riesgo, porque evaluar daños solo sirve si todavía no ha ocurrido el evento.",
+      "A la recuperación, posterior al manejo de la emergencia, orientada a restablecer condiciones adecuadas."
+     ],
+     "answer": 2,
+     "explanation": "La recuperación busca restablecer condiciones después del evento. No impide el fenómeno climático ni equivale al estudio previo del riesgo."
+    },
+    {
+     "q": "Una docente propone que el plan escolar de gestión del riesgo se articule con el PRAE. ¿Cuál razón es la más sólida?",
+     "options": [
+      "Porque el PRAE reemplaza la Ley 1523 y hace innecesarias las rutas de evacuación y los simulacros.",
+      "Porque ambos pueden trabajar el conocimiento del entorno, la protección de la vida y la participación de la comunidad educativa frente a problemas ambientales y de riesgo.",
+      "Porque el PRAE solo trata de reciclaje y no puede relacionarse con amenazas del territorio."
+     ],
+     "answer": 1,
+     "explanation": "El PRAE y la gestión del riesgo escolar pueden articularse en el estudio del territorio y la participación. Esa articulación no elimina las obligaciones de preparación, rutas y simulacros, ni reduce la educación ambiental al reciclaje."
+    },
+    {
+     "q": "En el punto de encuentro, el docente nota que nadie sabe quién verifica la asistencia del grupo. ¿Qué debilidad del plan revela esa situación?",
+     "options": [
+      "Falta definir y practicar responsabilidades de las brigadas y del personal durante la evacuación.",
+      "Falta aumentar la amenaza, porque un plan solo funciona si el evento es más intenso.",
+      "Falta eliminar los simulacros, porque practicarlos impide asignar responsabilidades."
+     ],
+     "answer": 0,
+     "explanation": "Un plan escolar debe asignar funciones claras, incluida la verificación de las personas evacuadas, y practicarlas en simulacros. La intensidad de la amenaza no corrige esa falta de organización."
+    },
+    {
+     "q": "Un estudiante dice que la vulnerabilidad de la escuela depende solo de que exista un volcán cercano. ¿Qué aclaración es correcta?",
+     "options": [
+      "La vulnerabilidad no puede cambiar, porque depende únicamente de la distancia al volcán.",
+      "La cercanía del volcán describe la amenaza; la vulnerabilidad depende de la fragilidad de las personas, la construcción, la organización y los recursos para afrontarla.",
+      "La vulnerabilidad es el volcán mismo, y la amenaza es la falta de simulacros."
+     ],
+     "answer": 1,
+     "explanation": "El volcán es una amenaza. La vulnerabilidad es la susceptibilidad a sufrir daños y puede reducirse con mejores condiciones físicas, organizativas y de preparación."
+    },
+    {
+     "q": "Al cierre de un proyecto, los estudiantes proponen acciones para una sede junto a una quebrada. ¿Cuál propuesta reduce mejor el riesgo?",
+     "options": [
+      "Construir más aulas en la orilla, porque acercarse a la quebrada facilita observarla.",
+      "Guardar el plan en rectoría sin socializarlo, para que los estudiantes no se alarmen.",
+      "Instalar alertas tempranas acordadas con la comunidad, definir rutas hacia zonas altas y practicar simulacros periódicos."
+     ],
+     "answer": 2,
+     "explanation": "Alertas, rutas hacia zonas altas y simulacros reducen vulnerabilidad y mejoran la preparación. Construir en la orilla aumenta la exposición, y un plan no socializado no prepara a la comunidad."
+    }
+   ]
+  },
+  {
+   "id": "ley-115-de-1994-fines-objetivos-y-areas-obligato-v3",
+   "title": "Ley 115 de 1994: fines, objetivos y áreas obligatorias (3.ª vuelta)",
+   "track": "Conocimiento general del concurso",
+   "questions": [
+    {
+     "q": "En una jornada pedagógica, una docente relaciona el trabajo de Ciencias Naturales con un fin de la educación. ¿Cuál formulación corresponde a un fin del artículo 5 de la Ley 115 de 1994?",
+     "options": [
+      "La adquisición de una conciencia para la conservación, protección y mejoramiento del medio ambiente, de la calidad de la vida y del uso racional de los recursos naturales.",
+      "La autorización para que cada docente elimine los fines de la educación si el grupo tiene bajo rendimiento.",
+      "La obligación de convertir la educación ambiental en una asignatura aislada, separada de las demás áreas."
+     ],
+     "answer": 0,
+     "explanation": "Entre los fines del artículo 5 está formar una conciencia para la conservación, protección y mejoramiento del ambiente. Ese fin no exige una asignatura aislada ni puede suprimirse por el rendimiento del grupo."
+    },
+    {
+     "q": "El consejo académico revisa los objetivos comunes de todos los niveles, previstos en el artículo 13 de la Ley 115. ¿Cuál corresponde a esos objetivos?",
+     "options": [
+      "Fijar únicamente el número de horas de cada área en la educación media técnica.",
+      "Definir el listado de textos escolares que debe comprar cada familia.",
+      "Formar la personalidad y la capacidad de asumir con responsabilidad y autonomía los derechos y deberes."
+     ],
+     "answer": 2,
+     "explanation": "El artículo 13 establece objetivos comunes de todos los niveles, entre ellos formar la personalidad y la capacidad de asumir con responsabilidad y autonomía derechos y deberes. No se ocupa del listado de textos ni se reduce a la intensidad horaria de la media técnica."
+    },
+    {
+     "q": "Una institución trabaja la educación sexual y la protección del ambiente mediante proyectos, sin crear una asignatura nueva para cada tema. ¿Cómo se entiende esa decisión frente al artículo 14 de la Ley 115?",
+     "options": [
+      "Es incorrecta, porque el artículo 14 obliga a crear una asignatura separada y calificable para cada enseñanza obligatoria.",
+      "Es coherente, porque esas enseñanzas son obligatorias, pero la ley no exige que se organicen necesariamente como asignaturas independientes.",
+      "Es opcional, porque el artículo 14 solo aplica a la educación informal y no a los establecimientos escolares."
+     ],
+     "answer": 1,
+     "explanation": "El artículo 14 establece enseñanzas obligatorias, como la educación sexual y la protección del ambiente, que pueden desarrollarse de manera transversal. No impone que cada una sea una asignatura, y aplica en los establecimientos de educación formal."
+    },
+    {
+     "q": "Un colegio de básica quiere dedicar casi todo el plan de estudios a talleres optativos y dejar las áreas obligatorias en una proporción mínima. ¿Qué límite señala el artículo 23 de la Ley 115?",
+     "options": [
+      "Las áreas obligatorias solo son exigibles en la educación media y no en la básica.",
+      "Las áreas obligatorias y fundamentales deben comprender como mínimo el 80 % del plan de estudios de la educación básica.",
+      "Las áreas obligatorias pueden ocupar cualquier porcentaje, siempre que exista al menos una optativa."
+     ],
+     "answer": 1,
+     "explanation": "El artículo 23 dispone que las áreas obligatorias y fundamentales comprenden un mínimo del 80 % del plan de estudios de la básica. No pueden reducirse libremente ni quedan reservadas solo a la media."
+    },
+    {
+     "q": "¿Cuál conjunto corresponde a niveles de la educación formal según la Ley 115?",
+     "options": [
+      "Educación informal, cursos libres y educación superior, sin preescolar ni básica.",
+      "Solo primaria y universidad.",
+      "Preescolar, básica y media."
+     ],
+     "answer": 2,
+     "explanation": "La educación formal se organiza en los niveles de preescolar, básica y media. La educación superior tiene regulación propia, y la informal no es un nivel de la educación formal."
+    },
+    {
+     "q": "Una familia pregunta cómo se compone la educación básica. ¿Cuál respuesta es correcta?",
+     "options": [
+      "La básica tiene seis grados: tres de primaria y tres de secundaria.",
+      "La básica tiene once grados y termina con el título de bachiller.",
+      "La básica tiene nueve grados: cinco de primaria y cuatro de secundaria."
+     ],
+     "answer": 2,
+     "explanation": "La educación básica comprende nueve grados, de primero a quinto de primaria y de sexto a noveno de secundaria. El título de bachiller corresponde a la culminación de la media."
+    },
+    {
+     "q": "Al planear el ciclo de primaria, la docente consulta los objetivos específicos del artículo 21 de la Ley 115. ¿Cuál propósito se relaciona con ese ciclo?",
+     "options": [
+      "La preparación exclusiva para el ingreso a la educación superior, propia de la culminación de la media.",
+      "La formación laboral especializada que reemplaza todas las áreas de la primaria.",
+      "El desarrollo de habilidades comunicativas básicas para leer, comprender, escribir, escuchar, hablar y expresarse correctamente."
+     ],
+     "answer": 2,
+     "explanation": "Los objetivos específicos de primaria incluyen el desarrollo de las habilidades comunicativas básicas. La preparación para la educación superior se asocia a la media, y la primaria no se reduce a formación laboral especializada."
+    },
+    {
+     "q": "En secundaria, un docente de Ciencias Naturales busca un objetivo específico del artículo 22. ¿Cuál es pertinente?",
+     "options": [
+      "El avance en el conocimiento científico de los fenómenos físicos, químicos y biológicos, mediante la comprensión de leyes y relaciones.",
+      "La sustitución de las ciencias por una sola actividad recreativa sin contenidos.",
+      "La eliminación de la capacidad crítica, para que los estudiantes memoricen sin preguntar."
+     ],
+     "answer": 0,
+     "explanation": "El artículo 22 incluye, entre los objetivos de la secundaria, el avance en el conocimiento científico de los fenómenos físicos, químicos y biológicos. No propone eliminar contenidos ni la capacidad crítica."
+    },
+    {
+     "q": "Una institución afirma que Tecnología e Informática no es área obligatoria y puede desaparecer de toda la básica. ¿Qué establece el artículo 23?",
+     "options": [
+      "Tecnología e informática es solo una actividad extracurricular, ajena a las áreas obligatorias.",
+      "Tecnología e informática es una de las áreas obligatorias y fundamentales de la educación básica.",
+      "Tecnología e informática reemplaza a Ciencias Naturales y por eso una de las dos debe eliminarse."
+     ],
+     "answer": 1,
+     "explanation": "El artículo 23 incluye tecnología e informática entre las nueve áreas obligatorias y fundamentales, junto con ciencias naturales y educación ambiental. No es extracurricular ni sustituye a otra área obligatoria."
+    },
+    {
+     "q": "El equipo docente compara los artículos 14 y 23 de la Ley 115. ¿Cuál diferencia es correcta?",
+     "options": [
+      "El artículo 14 enumera las áreas obligatorias y el artículo 23 prohíbe los proyectos transversales.",
+      "Ambos artículos enumeran exactamente las mismas nueve áreas y exigen que cada una sea una asignatura.",
+      "El artículo 14 se refiere a enseñanzas obligatorias que pueden ser transversales; el artículo 23 enumera las áreas obligatorias y fundamentales."
+     ],
+     "answer": 2,
+     "explanation": "La enseñanza obligatoria del artículo 14 no equivale a las áreas obligatorias y fundamentales del artículo 23. Los temas del artículo 14 pueden trabajarse de forma transversal."
+    },
+    {
+     "q": "Una sede ofrece solo el grado de transición y pregunta si ese grado hace parte del preescolar obligatorio. ¿Qué indica la Ley 115?",
+     "options": [
+      "Transición es el último grado de la básica secundaria.",
+      "El preescolar comprende, como mínimo, un grado obligatorio, que corresponde a transición.",
+      "El preescolar no tiene ningún grado obligatorio y transición pertenece a la educación media."
+     ],
+     "answer": 1,
+     "explanation": "La Ley 115 establece que el nivel preescolar tendrá como mínimo un grado obligatorio. Ese grado es transición. No pertenece a la media ni a la secundaria."
+    },
+    {
+     "q": "La educación media de un colegio se organiza en modalidad académica o técnica. ¿Qué tienen en común esas modalidades al culminar?",
+     "options": [
+      "Solo la modalidad académica otorga título; la técnica termina sin certificación.",
+      "Ambas corresponden a los grados décimo y undécimo y culminan con el título de bachiller.",
+      "La media comprende los grados sexto a noveno y no otorga título de bachiller."
+     ],
+     "answer": 1,
+     "explanation": "La educación media comprende dos grados, décimo y undécimo, y puede ser académica o técnica. Culmina con el título de bachiller. Los grados sexto a noveno corresponden a la secundaria."
+    },
+    {
+     "q": "En clase se discute un fin de la educación vinculado con la participación. ¿Cuál formulación es coherente con el artículo 5 de la Ley 115?",
+     "options": [
+      "La formación para facilitar la participación de todos en las decisiones que los afectan en la vida económica, política, administrativa y cultural de la Nación.",
+      "La formación para delegar todas las decisiones escolares únicamente en agentes externos, sin participación de la comunidad.",
+      "La formación para impedir que los estudiantes opinen sobre asuntos que afectan a su comunidad."
+     ],
+     "answer": 0,
+     "explanation": "Uno de los fines del artículo 5 es la formación para facilitar la participación en las decisiones que afectan la vida económica, política, administrativa y cultural de la Nación. No se orienta a impedir la participación."
+    },
+    {
+     "q": "Una docente quiere fortalecer la capacidad crítica y el avance científico como parte de los fines educativos. ¿Dónde se ubica ese propósito?",
+     "options": [
+      "En los fines de la educación del artículo 5 de la Ley 115, que incluyen el desarrollo de la capacidad crítica, reflexiva y analítica.",
+      "En una norma que prohíbe la reflexión y exige solo la copia de definiciones.",
+      "En el reglamento interno de compras, ajeno a los fines de la educación."
+     ],
+     "answer": 0,
+     "explanation": "El artículo 5 incluye el desarrollo de la capacidad crítica, reflexiva y analítica que fortalezca el avance científico y tecnológico nacional. No se trata de prohibir la reflexión."
+    },
+    {
+     "q": "El área de Ciencias Naturales y Educación Ambiental aparece en el plan de estudios de básica. ¿Cómo la ubica el artículo 23?",
+     "options": [
+      "Como una de las áreas obligatorias y fundamentales.",
+      "Como un proyecto optativo que la institución puede suprimir sin reemplazo.",
+      "Como una enseñanza exclusiva de la educación informal."
+     ],
+     "answer": 0,
+     "explanation": "Ciencias naturales y educación ambiental es una de las áreas obligatorias y fundamentales del artículo 23. No es una optativa suprimible ni pertenece solo a la educación informal."
+    },
+    {
+     "q": "Una docente diseña una secuencia para que los estudiantes comprendan deberes y derechos y practiquen la convivencia. ¿Con qué objetivo común del artículo 13 puede relacionar esa secuencia?",
+     "options": [
+      "Con proporcionar una sólida formación ética y moral y fomentar el respeto a los derechos humanos.",
+      "Con eliminar la formación ética, porque el artículo 13 solo trata de infraestructura.",
+      "Con limitar la convivencia a la educación superior, fuera de la escuela."
+     ],
+     "answer": 0,
+     "explanation": "Entre los objetivos comunes del artículo 13 está proporcionar una sólida formación ética y moral y fomentar la práctica del respeto a los derechos humanos. Ese objetivo aplica a los niveles de la educación y no se limita a la infraestructura."
+    },
+    {
+     "q": "Un colegio incluye el estudio de la Constitución y la instrucción cívica en proyectos de varios grados. ¿Qué disposición de la Ley 115 respalda esa enseñanza obligatoria?",
+     "options": [
+      "El artículo 14, que incluye el estudio, la comprensión y la práctica de la Constitución y la instrucción cívica.",
+      "El artículo 23, que convierte la Constitución en un área optativa de la media técnica.",
+      "Ninguna, porque la Constitución solo puede estudiarse en la universidad."
+     ],
+     "answer": 0,
+     "explanation": "El artículo 14 establece como enseñanza obligatoria el estudio, la comprensión y la práctica de la Constitución y la instrucción cívica. No es una optativa exclusiva de la media técnica ni de la universidad."
+    },
+    {
+     "q": "Al revisar objetivos generales de la educación básica, el artículo 20, una coordinadora busca el sentido de ese nivel. ¿Cuál lectura es adecuada?",
+     "options": [
+      "Los objetivos generales de la básica se refieren únicamente a la educación media técnica.",
+      "Los objetivos generales de la básica orientan la formación integral de ese nivel, y se concretan luego en objetivos específicos de primaria y de secundaria.",
+      "Los objetivos generales de la básica reemplazan los fines del artículo 5 y solo aplican a la educación informal."
+     ],
+     "answer": 1,
+     "explanation": "El artículo 20 formula objetivos generales de la educación básica. Los artículos 21 y 22 precisan objetivos específicos de primaria y de secundaria. No reemplazan los fines ni se limitan a la media técnica."
+    },
+    {
+     "q": "Una institución quiere promover la salud y la higiene desde el currículo. ¿Cuál relación con la Ley 115 es correcta?",
+     "options": [
+      "La salud y la higiene solo pueden enseñarse como área obligatoria adicional, distinta de las nueve del artículo 23, y nunca de forma transversal.",
+      "La salud y la higiene están excluidas de los fines y solo pueden tratarse fuera del servicio educativo.",
+      "La promoción y preservación de la salud y la higiene hace parte de los fines de la educación del artículo 5."
+     ],
+     "answer": 2,
+     "explanation": "Entre los fines del artículo 5 está la formación para la promoción y preservación de la salud y la higiene. Puede articularse con el currículo y con proyectos, sin exigir por ello una décima área obligatoria."
+    },
+    {
+     "q": "En la tercera revisión del tema, una docente debe distinguir fines, enseñanzas obligatorias y áreas. ¿Cuál organización es correcta?",
+     "options": [
+      "Los fines están en el artículo 23; las áreas obligatorias, en el artículo 5; y el artículo 14 elimina ambos.",
+      "Los fines están en el artículo 5; las enseñanzas obligatorias, en el artículo 14; las áreas obligatorias y fundamentales de la básica, en el artículo 23.",
+      "Los tres asuntos están regulados solo por el manual de convivencia de cada colegio, sin relación con la Ley 115."
+     ],
+     "answer": 1,
+     "explanation": "En la Ley 115, el artículo 5 trata los fines, el artículo 14 las enseñanzas obligatorias y el artículo 23 las áreas obligatorias y fundamentales. El manual de convivencia no sustituye esa organización legal."
+    }
+   ]
+  }
+ ]
+}
