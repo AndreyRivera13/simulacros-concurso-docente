@@ -1,0 +1,423 @@
+{
+ "version": "B",
+ "date": "2026-12-30",
+ "n": 46,
+ "kind": "estudio",
+ "difficulty": "Intermedio-alto",
+ "topics": [
+  {
+   "id": "ciudadania-digital-seguridad-informatica-y-derec-v2",
+   "title": "Ciudadanía digital, seguridad informática y derechos digitales (2.ª vuelta)",
+   "track": "Disciplinar: Tecnología e Informática",
+   "questions": [
+    {
+     "q": "En clase de Tecnología, un estudiante usa la misma contraseña corta en el correo, la plataforma escolar y las redes sociales. ¿Qué recomendación es más adecuada?",
+     "options": [
+      "Mantener la misma contraseña corta, porque así es más fácil recordarla y eso la hace más segura.",
+      "Escribir la contraseña en el perfil público, para recuperarla cuando se olvide.",
+      "Usar contraseñas largas y distintas para cada servicio, y apoyarse en un gestor de contraseñas si hace falta recordarlas."
+     ],
+     "answer": 2,
+     "explanation": "Las contraseñas largas y únicas reducen el riesgo de que, si una se filtra, se comprometan las demás cuentas. Reutilizar una clave corta o publicarla aumenta la exposición."
+    },
+    {
+     "q": "La docente propone activar un segundo factor además de la contraseña en las cuentas institucionales. ¿Qué aporta esa medida?",
+     "options": [
+      "Una barrera adicional: aunque alguien conozca la contraseña, necesita otro factor para ingresar.",
+      "La publicación automática de la cuenta, porque el segundo factor hace visibles los datos.",
+      "La eliminación de la contraseña, porque el segundo factor la reemplaza por completo."
+     ],
+     "answer": 0,
+     "explanation": "La autenticación de doble factor añade una verificación extra. No elimina la necesidad de proteger la contraseña ni publica la cuenta."
+    },
+    {
+     "q": "Un estudiante recibe un correo que imita a la plataforma escolar, pide usuario y clave, y enlaza a una página parecida pero con una dirección extraña. ¿Qué situación describe mejor este caso?",
+     "options": [
+      "Una actualización legítima, porque todo correo que menciona la plataforma es oficial.",
+      "Un intento de phishing, es decir, una suplantación para engañar y robar datos.",
+      "Un respaldo automático, porque pedir la clave sirve para guardar una copia de seguridad."
+     ],
+     "answer": 1,
+     "explanation": "El phishing suplanta a una entidad confiable para obtener credenciales. Conviene revisar remitente y enlace; no todo mensaje que nombra la plataforma es auténtico, y pedir la clave no es un respaldo."
+    },
+    {
+     "q": "Antes de escribir datos en un sitio, una estudiante revisa si la dirección usa HTTPS y si el candado corresponde al dominio esperado. ¿Qué busca principalmente?",
+     "options": [
+      "Asegurarse de que la página sea pública y, por tanto, que cualquiera pueda ver las contraseñas escritas.",
+      "Verificar que la conexión esté protegida y que el sitio sea el que dice ser, antes de entregar información.",
+      "Comprobar que el sitio no tenga imágenes, porque HTTPS solo indica que la página es de texto."
+     ],
+     "answer": 1,
+     "explanation": "HTTPS protege la comunicación y ayuda a verificar el sitio, aunque no garantiza por sí solo que el contenido sea confiable. No indica ausencia de imágenes ni hace públicas las contraseñas."
+    },
+    {
+     "q": "En un equipo del aula aparece un programa que cifra los archivos y exige un pago para recuperarlos. ¿Qué tipo de amenaza es?",
+     "options": [
+      "Ransomware, un malware que cifra la información y pide rescate.",
+      "Un gestor de contraseñas, porque solicita una clave para abrir los documentos.",
+      "Un antivirus, porque cualquier programa que modifica archivos protege el equipo."
+     ],
+     "answer": 0,
+     "explanation": "El ransomware cifra archivos y exige un pago. No es una herramienta de protección ni un gestor de contraseñas."
+    },
+    {
+     "q": "Un equipo se infecta con un programa que se copia a otros equipos de la red sin que el usuario lo ejecute de nuevo en cada uno. ¿Qué amenaza se describe?",
+     "options": [
+      "Una copia de seguridad, porque replicar archivos siempre protege la información.",
+      "Un filtro de contenidos, porque limita el acceso a páginas inadecuadas.",
+      "Un gusano, un tipo de malware capaz de propagarse por la red."
+     ],
+     "answer": 2,
+     "explanation": "El gusano se propaga por la red. Una copia de seguridad protege datos y un filtro restringe contenidos; ninguno es esa amenaza."
+    },
+    {
+     "q": "La docente explica los principios de confidencialidad, integridad y disponibilidad. ¿Cuál ejemplo corresponde a la confidencialidad?",
+     "options": [
+      "Dejar el sistema de notas fuera de servicio durante todo el periodo.",
+      "Evitar que personas no autorizadas accedan a las notas y a los datos personales de los estudiantes.",
+      "Permitir que cualquiera modifique las calificaciones sin dejar registro."
+     ],
+     "answer": 1,
+     "explanation": "La confidencialidad protege la información frente a accesos no autorizados. La modificación indebida afecta la integridad, y la falta de acceso al servicio afecta la disponibilidad."
+    },
+    {
+     "q": "Después de un daño en el disco, el colegio recupera los trabajos porque tenía copias en otro medio. ¿Qué principio de seguridad se protegió principalmente?",
+     "options": [
+      "La disponibilidad, porque la información pudo volver a usarse cuando se necesitó.",
+      "La identidad digital, porque una copia de seguridad cambia el nombre de usuario.",
+      "La confidencialidad, porque recuperar archivos hace que nadie pueda leerlos."
+     ],
+     "answer": 0,
+     "explanation": "Las copias de seguridad ayudan a recuperar la información y sostienen la disponibilidad. No vuelven confidencial un archivo por sí solas ni cambian la identidad digital."
+    },
+    {
+     "q": "Un estudiante borra una foto comprometedora de su red social y concluye que ya no queda ningún rastro. ¿Qué corrección es adecuada?",
+     "options": [
+      "Borrar la publicación elimina siempre todas las copias, incluso las que otros descargaron.",
+      "La huella digital solo existe si la cuenta es privada, y desaparece al cerrar la sesión.",
+      "Borrar la publicación no elimina la huella digital: otras personas pudieron copiarla, guardarla o compartirla."
+     ],
+     "answer": 2,
+     "explanation": "La huella digital es el rastro que dejan las acciones en línea. Eliminar el original no borra copias ni registros que otros hayan conservado."
+    },
+    {
+     "q": "En un proyecto, los estudiantes analizan noticias virales antes de compartirlas. ¿Qué práctica de ciudadanía digital es más adecuada?",
+     "options": [
+      "Reenviar solo el titular, sin abrir la fuente, para no perder tiempo.",
+      "Verificar la fuente, la fecha y el autor, y contrastar la información con otros medios confiables.",
+      "Compartir de inmediato lo que tenga más reacciones, porque la popularidad prueba que es cierto."
+     ],
+     "answer": 1,
+     "explanation": "Frente a la desinformación conviene verificar y contrastar. La cantidad de reacciones o un titular aislado no demuestran que una noticia sea cierta."
+    },
+    {
+     "q": "Una estudiante publica el número de documento y la dirección de un compañero en un grupo, sin su permiso. ¿Qué problema principal plantea esa acción?",
+     "options": [
+      "Es una práctica recomendada de trabajo colaborativo, porque facilita contactar al compañero.",
+      "Vulnera la protección de datos personales, porque esos datos no deben tratarse ni divulgarse sin autorización.",
+      "No tiene importancia, porque los datos publicados en un grupo escolar dejan de ser personales."
+     ],
+     "answer": 1,
+     "explanation": "Los datos personales requieren autorización del titular y una finalidad legítima. Publicarlos sin permiso no es colaboración y no dejan de ser datos personales por estar en un grupo escolar."
+    },
+    {
+     "q": "El colegio quiere publicar en su página fotos de estudiantes menores de edad. ¿Qué debe tener en cuenta según la protección de datos?",
+     "options": [
+      "Publicarlas libremente, porque las fotos escolares nunca son datos personales.",
+      "Pedir solo la opinión del fotógrafo, porque el consentimiento de la familia no es relevante.",
+      "Contar con la autorización correspondiente y cuidar el interés superior de los niños, niñas y adolescentes."
+     ],
+     "answer": 2,
+     "explanation": "Las imágenes de estudiantes son datos personales. Su tratamiento exige autorización y debe responder al interés superior de los menores."
+    },
+    {
+     "q": "Varios estudiantes crean un grupo para burlarse de una compañera, enviar insultos y difundir montajes. ¿Cómo debe entenderse esta situación en la escuela?",
+     "options": [
+      "Como ciberacoso, que debe atenderse por la ruta de convivencia escolar y no resolverse solo bloqueando al agresor.",
+      "Como un asunto que la víctima debe resolver sola, sin informar a docentes ni activar la ruta.",
+      "Como un juego sin consecuencias, porque ocurre fuera del salón y por medios digitales."
+     ],
+     "answer": 0,
+     "explanation": "El ciberacoso es acoso por medios digitales y forma parte de las situaciones de convivencia que atiende la ruta. Bloquear o ignorar no reemplaza esa atención."
+    },
+    {
+     "q": "Un adulto contacta a un estudiante menor por chat, gana su confianza con engaños y busca obtener imágenes íntimas o un encuentro. ¿Qué riesgo describe este caso?",
+     "options": [
+      "Trabajo colaborativo en línea, porque el contacto ocurre en una plataforma digital.",
+      "Netiqueta, porque se trata solo de normas de cortesía en internet.",
+      "Grooming, cuando un adulto engaña a un menor con fines sexuales."
+     ],
+     "answer": 2,
+     "explanation": "El grooming es el acercamiento engañoso de un adulto a un menor con fines sexuales. No es una norma de cortesía ni una actividad colaborativa."
+    },
+    {
+     "q": "Una estudiante envía una imagen íntima a alguien de confianza y luego esa imagen se difunde sin su consentimiento. ¿Cuál actuación escolar es más adecuada?",
+     "options": [
+      "Proteger a la estudiante, evitar seguir difundiendo la imagen y activar la ruta de atención, informando a las autoridades si hay un posible delito.",
+      "Culpar únicamente a la estudiante y cerrar el caso sin acompañamiento.",
+      "Reenviar la imagen al curso para advertir a los demás, aunque eso amplíe la difusión."
+     ],
+     "answer": 0,
+     "explanation": "La difusión no consentida de imágenes íntimas exige protección y activación de la ruta. Reenviar la imagen agrava el daño, y culpabilizar a la víctima no es una respuesta adecuada."
+    },
+    {
+     "q": "Un docente usa una red Wi-Fi pública para ingresar a la plataforma con notas y datos de estudiantes. ¿Qué precaución es más pertinente?",
+     "options": [
+      "Compartir la contraseña con otros usuarios de la red para agilizar el ingreso.",
+      "Usar la red pública con tranquilidad, porque todas las redes abiertas cifran los datos de la misma forma que una red institucional.",
+      "Evitar operaciones sensibles en redes públicas o usar una conexión protegida, porque esas redes pueden facilitar la interceptación de datos."
+     ],
+     "answer": 2,
+     "explanation": "Las redes públicas pueden ser inseguras para operaciones sensibles. No ofrecen la misma protección que una red controlada, y compartir la contraseña aumenta el riesgo."
+    },
+    {
+     "q": "En clase se habla de delitos informáticos. ¿Cuál conducta corresponde a ese tipo de delito?",
+     "options": [
+      "Acceder sin autorización a un sistema informático para obtener o alterar información.",
+      "Hacer una copia de seguridad de los propios archivos en un disco autorizado.",
+      "Actualizar el antivirus del equipo institucional con permiso del administrador."
+     ],
+     "answer": 0,
+     "explanation": "El acceso abusivo a un sistema es un delito informático. Actualizar con autorización o respaldar archivos propios no lo es."
+    },
+    {
+     "q": "La docente pide ejemplos de bienestar digital. ¿Cuál práctica es coherente con ese propósito?",
+     "options": [
+      "Acordar pausas y límites de tiempo de pantalla, y cuidar el descanso y la convivencia fuera de línea.",
+      "Publicar datos privados para aumentar la cantidad de seguidores.",
+      "Permanecer conectado toda la noche, porque más tiempo en pantalla siempre mejora el aprendizaje."
+     ],
+     "answer": 0,
+     "explanation": "El bienestar digital incluye un uso equilibrado de las pantallas. El exceso de conexión y la exposición de datos privados no lo favorecen."
+    },
+    {
+     "q": "Un estudiante recibe un mensaje de un desconocido que ofrece premios si entrega códigos de verificación. ¿Qué debe hacer?",
+     "options": [
+      "Publicar los códigos en el grupo del curso para que otros también reclamen el premio.",
+      "No entregar los códigos, verificar por un canal confiable y avisar a un adulto responsable.",
+      "Enviar los códigos, porque un premio anunciado por chat siempre es auténtico."
+     ],
+     "answer": 1,
+     "explanation": "Los códigos de verificación permiten tomar el control de una cuenta. No deben entregarse a desconocidos ni publicarse; conviene verificar y pedir apoyo."
+    },
+    {
+     "q": "Al cerrar el tema, la docente pregunta qué caracteriza a la ciudadanía digital. ¿Cuál respuesta es más completa?",
+     "options": [
+      "El uso de cualquier aplicación, sin considerar riesgos, autoría ni efectos sobre otras personas.",
+      "El uso responsable, ético, seguro y crítico de las tecnologías, con respeto por la privacidad y por los demás.",
+      "La prohibición total de internet en la escuela, para evitar cualquier huella digital."
+     ],
+     "answer": 1,
+     "explanation": "La ciudadanía digital implica un uso responsable, ético, seguro y crítico. No equivale a usar herramientas sin criterio ni a prohibir internet por completo."
+    }
+   ]
+  },
+  {
+   "id": "competencias-blandas-liderazgo-y-trabajo-en-equi-v2",
+   "title": "Competencias blandas: liderazgo y trabajo en equipo (2.ª vuelta)",
+   "track": "Leyes y conocimiento general del concurso",
+   "questions": [
+    {
+     "q": "En la prueba del concurso, las competencias blandas suelen evaluarse con situaciones escolares. ¿Qué se espera identificar en esos casos?",
+     "options": [
+      "La memorización literal de una norma, sin analizar la situación planteada.",
+      "La actuación más adecuada ante una situación, relacionada con liderazgo, ética, trabajo en equipo o ciudadanía.",
+      "La velocidad para resolver operaciones numéricas, sin considerar la relación con otras personas."
+     ],
+     "answer": 1,
+     "explanation": "El componente de competencias blandas valora liderazgo, ética, trabajo en equipo y ciudadanía, con frecuencia mediante casos. No se reduce a memoria normativa ni a cálculo."
+    },
+    {
+     "q": "Una docente coordina un proyecto de área y debe orientar a colegas con estilos distintos. ¿Qué actuación refleja mejor un liderazgo participativo?",
+     "options": [
+      "Escuchar las propuestas, construir acuerdos sobre la meta común y hacer seguimiento con el equipo.",
+      "Dejar que cada quien haga lo que quiera, sin acuerdos ni seguimiento.",
+      "Imponer todas las decisiones sin consultar, porque liderar significa decidir sola."
+     ],
+     "answer": 0,
+     "explanation": "El liderazgo participativo consulta y construye acuerdos orientados a una meta compartida. Imponer sin escuchar o abandonar el seguimiento no corresponde a ese estilo."
+    },
+    {
+     "q": "Un docente cree que solo el rector puede ejercer liderazgo en la institución. ¿Qué precisión es adecuada?",
+     "options": [
+      "El liderazgo no depende solo del cargo: un docente puede influir positivamente para lograr metas compartidas de aprendizaje y convivencia.",
+      "El liderazgo consiste en controlar a los demás, aunque no exista una meta común.",
+      "El liderazgo es exclusivo de quien tiene autoridad formal, y el docente de aula no puede liderar."
+     ],
+     "answer": 0,
+     "explanation": "Cualquier docente puede ejercer liderazgo pedagógico. No se confunde con la autoridad formal ni con el control sin propósito compartido."
+    },
+    {
+     "q": "En una reunión de área, varias personas trabajan en el mismo espacio pero cada una persigue objetivos distintos y no depende de las demás. ¿Qué describe mejor esa situación?",
+     "options": [
+      "Un equipo eficaz, porque coincidir en el lugar basta para trabajar en equipo.",
+      "Un liderazgo autoritario, porque la falta de objetivos comunes siempre indica que alguien impone decisiones.",
+      "Un grupo que comparte espacio, pero todavía no un equipo con meta común e interdependencia."
+     ],
+     "answer": 2,
+     "explanation": "Un grupo puede compartir espacio; un equipo comparte objetivos y sus integrantes son interdependientes. Coincidir en un lugar no basta, y la falta de meta común no demuestra por sí sola un estilo autoritario."
+    },
+    {
+     "q": "En la preparación de la feria de ciencia, una docente del equipo deja de entregar los prototipos comprometidos y el montaje se atrasa. ¿Qué actuación favorece el trabajo en equipo?",
+     "options": [
+      "Conversar en privado con ella, conocer la dificultad, redistribuir tareas con nuevas fechas y revisar el avance.",
+      "Publicar una queja general antes de hablar con la compañera.",
+      "Hacer en silencio todos los prototipos, para evitar cualquier conversación."
+     ],
+     "answer": 0,
+     "explanation": "Ante un incumplimiento conviene dialogar, acordar de nuevo responsabilidades y hacer seguimiento. Asumir todo el trabajo o exponer el problema sin conversar no fortalece el equipo."
+    },
+    {
+     "q": "Durante un consejo de área, un colega interrumpe la propuesta de una docente recién llegada y la ridiculiza frente a los demás. ¿Qué respuesta profesional es más adecuada?",
+     "options": [
+      "Abandonar el consejo y retirar la propuesta sin discutirla.",
+      "Ridiculizar a su vez al colega, para recuperar la imagen ante el grupo.",
+      "Responder con respeto, pedir que se discutan los argumentos de la propuesta y continuar el análisis con criterios pedagógicos."
+     ],
+     "answer": 2,
+     "explanation": "El trabajo en equipo exige respeto y discusión de argumentos. La descalificación recíproca o el abandono no permiten revisar la propuesta."
+    },
+    {
+     "q": "En una sede, el equipo de Tecnología pierde motivación porque los equipos del aula están dañados y nadie ha coordinado una solución. ¿Qué acción del docente líder es más adecuada?",
+     "options": [
+      "Reunir al equipo, reconocer la dificultad, acordar prioridades de uso y gestionar alternativas con seguimiento.",
+      "Culpar en público a los colegas por el daño de los equipos.",
+      "Ignorar el desánimo y exigir resultados sin hablar de las condiciones de trabajo."
+     ],
+     "answer": 0,
+     "explanation": "El liderazgo atiende las condiciones del equipo y organiza acciones compartidas. Ignorar o culpar no construye compromiso."
+    },
+    {
+     "q": "En la planeación del proyecto de aula, un colega permanece callado aunque conoce bien el tema. ¿Qué acción favorece que el equipo aproveche su aporte?",
+     "options": [
+      "Hablar siempre por él, para terminar antes la reunión.",
+      "Dejarlo fuera de las decisiones y asignarle solo tareas que nadie ve.",
+      "Invitarlo de manera concreta a opinar, darle un espacio y reconocer lo que propone."
+     ],
+     "answer": 2,
+     "explanation": "Incluir implica dar voz y valorar aportes. Hablar por la persona o excluirla de las decisiones no fortalece el equipo."
+    },
+    {
+     "q": "Dos docentes necesitan el laboratorio a la misma hora y ambos tienen actividades planeadas. ¿Qué manejo es más coherente con el trabajo colaborativo?",
+     "options": [
+      "Imponer el propio horario, porque quien insiste más debe quedarse con el espacio.",
+      "Evitar el tema y esperar que el conflicto desaparezca sin acuerdo.",
+      "Conversar sobre las necesidades de cada grupo, proponer alternativas de horario o de uso compartido y acordar una solución."
+     ],
+     "answer": 2,
+     "explanation": "Colaborar busca una solución que atienda a ambas partes. Imponer o evitar el conflicto no construye un acuerdo de equipo."
+    },
+    {
+     "q": "Después de observar una clase, un colega señala con respeto que las instrucciones de la actividad no fueron claras. ¿Qué actitud favorece el desarrollo profesional?",
+     "options": [
+      "Cambiar toda la planeación sin revisarla, solo para evitar el desacuerdo.",
+      "Escuchar la observación, contrastarla con lo ocurrido en clase y ajustar las instrucciones si eso mejora el aprendizaje.",
+      "Rechazarla de inmediato, porque aceptar una sugerencia debilita la autoridad."
+     ],
+     "answer": 1,
+     "explanation": "La retroalimentación se aprovecha escuchando y valorando con criterio. Rechazarla por defensa personal o cambiar todo sin análisis no mejora la práctica."
+    },
+    {
+     "q": "Un grupo de noveno discute porque nadie sabe qué debe hacer cada integrante en el proyecto de programación. ¿Qué intervención docente fortalece mejor su trabajo en equipo?",
+     "options": [
+      "Programar el proyecto por ellos, para que la entrega quede completa.",
+      "Ayudarles a precisar la meta, repartir roles, acordar cómo comunicarse y revisar el avance.",
+      "Evaluar solo el archivo final, sin orientar la organización del grupo."
+     ],
+     "answer": 1,
+     "explanation": "El trabajo en equipo se fortalece con meta, roles, comunicación y seguimiento. Hacer el trabajo por los estudiantes o mirar solo el producto no desarrolla esa competencia."
+    },
+    {
+     "q": "Un docente propone usar retos de diseño en las clases del área, y varios colegas temen que no funcione con sus grupos. ¿Qué acción de liderazgo es más adecuada?",
+     "options": [
+      "Abandonar la idea sin conversarla, para evitar cualquier desacuerdo.",
+      "Presentar la propuesta, escuchar las dudas, acordar una prueba acotada y revisar juntos los resultados.",
+      "Imponer los retos de inmediato, porque escuchar dudas impide liderar."
+     ],
+     "answer": 1,
+     "explanation": "El liderazgo pedagógico combina propuesta, escucha y revisión compartida. Imponer o abandonar sin diálogo no construye acuerdos."
+    },
+    {
+     "q": "Al comparar dos grupos de docentes, uno solo coincide en el horario y el otro comparte una meta, roles y seguimiento. ¿Qué rasgo permite reconocer al segundo como equipo eficaz?",
+     "options": [
+      "La meta común, los roles claros, la comunicación, la confianza y la responsabilidad compartida.",
+      "La ausencia de acuerdos, para que cada integrante actúe sin rendir cuentas.",
+      "La competencia entre integrantes, de modo que solo uno reciba reconocimiento."
+     ],
+     "answer": 0,
+     "explanation": "Un equipo eficaz se organiza alrededor de una meta común, con roles, comunicación y responsabilidad compartida. La falta de acuerdos o la competencia excluyente lo debilitan."
+    },
+    {
+     "q": "Un docente quiere que las familias participen en una jornada sobre uso seguro de internet. ¿Qué acción es más coherente con un liderazgo que convoca y acuerda?",
+     "options": [
+      "Comunicar una decisión ya cerrada y pedir que no hagan preguntas.",
+      "Entregarles toda la responsabilidad de la jornada, sin acompañamiento docente.",
+      "Invitarlas con un propósito claro, escuchar sus aportes y acordar formas concretas de participación."
+     ],
+     "answer": 2,
+     "explanation": "Liderar la participación de las familias implica propósito, escucha y acuerdos. Imponer una decisión o abandonar el acompañamiento no favorece esa participación."
+    },
+    {
+     "q": "Al revisar un proyecto compartido, una docente nota que un colega cargó una calificación equivocada y un estudiante queda perjudicado. ¿Qué actuación es más adecuada?",
+     "options": [
+      "Dejar el error sin corregir, para no afectar la relación de equipo.",
+      "Hablar con el colega, revisar la evidencia y corregir el registro por el conducto establecido.",
+      "Publicar el error en redes sociales para exponer al colega."
+     ],
+     "answer": 1,
+     "explanation": "Corregir el perjuicio con respeto y por el conducto adecuado protege al estudiante y al equipo. La exposición pública o el ocultamiento no lo hacen."
+    },
+    {
+     "q": "Un coordinador quiere distribuir el liderazgo en un proyecto transversal. ¿Qué práctica es coherente con esa idea?",
+     "options": [
+      "Concentrar todas las decisiones y tareas en una sola persona, aunque el proyecto sea colectivo.",
+      "Asignar tareas sin explicar la meta, para que nadie pregunte.",
+      "Encargar responsabilidades a distintos docentes, con autonomía acordada y espacios de coordinación."
+     ],
+     "answer": 2,
+     "explanation": "El liderazgo distribuido reparte responsabilidades y mantiene coordinación alrededor de una meta. Concentrarlo todo o asignar tareas sin sentido compartido no lo favorece."
+    },
+    {
+     "q": "Durante la planeación, el equipo discute si evaluar un proyecto con una rúbrica común. Hay opiniones distintas. ¿Qué conviene hacer?",
+     "options": [
+      "Precisar los criterios, escuchar las razones de cada postura y acordar una rúbrica que el equipo pueda aplicar.",
+      "Dejar que cada docente use un criterio distinto y no volver a hablar del tema.",
+      "Votar de inmediato y cerrar la discusión, sin revisar los criterios."
+     ],
+     "answer": 0,
+     "explanation": "El desacuerdo se trabaja aclarando criterios y construyendo un acuerdo aplicable. Cerrar sin analizar o fragmentar los criterios sin conversación debilita el equipo."
+    },
+    {
+     "q": "Una docente líder observa que el reconocimiento del proyecto se está centrando solo en ella, aunque el trabajo fue colectivo. ¿Qué actuación es más coherente con el liderazgo compartido?",
+     "options": [
+      "Reconocer públicamente los aportes del equipo y mantener el foco en la meta común.",
+      "Negar que hubo trabajo colectivo, para evitar repartir responsabilidades futuras.",
+      "Aceptar todo el reconocimiento individual, porque visibilizarse es el fin del liderazgo."
+     ],
+     "answer": 0,
+     "explanation": "El liderazgo escolar valora la meta común y los aportes del equipo. Buscar solo la imagen personal o negar la colaboración contradice ese enfoque."
+    },
+    {
+     "q": "En el comité, un integrante interrumpe y descalifica a quien habla. ¿Qué intervención favorece el trabajo del equipo?",
+     "options": [
+      "Permitir las interrupciones, porque quien habla más fuerte debe orientar la reunión.",
+      "Recordar las normas de respeto y escucha, dar la palabra a quien fue interrumpido y retomar el tema.",
+      "Suspender el comité de forma indefinida, sin abordar la forma de comunicarse."
+     ],
+     "answer": 1,
+     "explanation": "Cuidar la comunicación y la escucha permite que el equipo avance. Premiar la interrupción o abandonar el espacio no resuelve la dinámica."
+    },
+    {
+     "q": "Al evaluar un proyecto colaborativo, el equipo revisa no solo el producto sino cómo trabajaron juntos. ¿Por qué es útil esa revisión?",
+     "options": [
+      "Porque el proceso de trabajo no aporta información si el producto ya está terminado.",
+      "Porque permite identificar qué funcionó en la comunicación, los roles y los acuerdos, y mejorar el siguiente trabajo.",
+      "Porque sirve únicamente para asignar culpas individuales y disolver el equipo."
+     ],
+     "answer": 1,
+     "explanation": "Evaluar el proceso ayuda a mejorar la colaboración futura. No es irrelevante una vez terminado el producto, ni debe reducirse a buscar culpables."
+    }
+   ]
+  }
+ ]
+}

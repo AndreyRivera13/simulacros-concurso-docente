@@ -1,0 +1,423 @@
+{
+ "version": "A",
+ "date": "2026-12-30",
+ "n": 46,
+ "kind": "estudio",
+ "difficulty": "Intermedio-alto",
+ "topics": [
+  {
+   "id": "magnetismo-y-electromagnetismo",
+   "title": "Magnetismo y electromagnetismo",
+   "track": "Disciplinar: Ciencias Naturales y Ed. Ambiental",
+   "questions": [
+    {
+     "q": "En el laboratorio, dos imanes de barra se acercan por sus polos norte. ¿Qué ocurre?",
+     "options": [
+      "No interactúan, porque el magnetismo solo aparece si hay corriente eléctrica.",
+      "Se atraen, porque cualquier par de polos magnéticos tiende a unirse.",
+      "Se repelen, porque los polos del mismo nombre se rechazan."
+     ],
+     "answer": 2,
+     "explanation": "Los polos iguales se repelen y los opuestos se atraen. La interacción no exige corriente: un imán permanente ya produce campo magnético."
+    },
+    {
+     "q": "Un estudiante parte un imán de barra por la mitad y espera obtener un trozo solo con polo norte y otro solo con polo sur. ¿Qué observa en realidad?",
+     "options": [
+      "Cada trozo queda con un polo norte y un polo sur, porque no existen polos magnéticos aislados.",
+      "Ambos trozos pierden el magnetismo, porque al partirlos se separan los polos.",
+      "Un trozo conserva solo el polo norte y el otro solo el polo sur, tal como esperaba."
+     ],
+     "answer": 0,
+     "explanation": "Al dividir un imán, cada fragmento vuelve a tener dos polos. No se pueden aislar un norte o un sur por separado, y el material no deja de ser magnético por el corte."
+    },
+    {
+     "q": "La docente pide dibujar las líneas del campo magnético de un imán de barra. ¿Cuál representación es correcta?",
+     "options": [
+      "Las líneas salen del polo norte y entran al polo sur por fuera del imán.",
+      "Las líneas salen del polo sur y entran al polo norte por fuera del imán.",
+      "Las líneas forman círculos cerrados solo dentro del imán y no salen de él."
+     ],
+     "answer": 0,
+     "explanation": "Por convención, fuera del imán las líneas de campo van del norte al sur. No salen del sur ni quedan encerradas únicamente en el interior."
+    },
+    {
+     "q": "En una salida de campo, un grupo usa una brújula para orientarse. ¿Por qué la aguja se alinea en una dirección determinada?",
+     "options": [
+      "Porque la Tierra se comporta como un gran imán y la aguja se orienta con su campo magnético.",
+      "Porque el viento empuja la aguja hacia el norte geográfico, sin intervención magnética.",
+      "Porque la aguja apunta siempre hacia el Sol, que atrae los metales de la brújula."
+     ],
+     "answer": 0,
+     "explanation": "La brújula es un imán pequeño que se alinea con el campo magnético terrestre. No depende del Sol ni del viento."
+    },
+    {
+     "q": "Se acercan varios objetos a un imán: un clavo de hierro, una moneda de níquel, un trozo de cobalto y un vaso de vidrio. ¿Cuáles son atraídos con claridad?",
+     "options": [
+      "Todos por igual, porque cualquier sólido es atraído por un imán.",
+      "El hierro, el níquel y el cobalto, porque son materiales ferromagnéticos.",
+      "Solo el vidrio, porque los materiales transparentes concentran el campo magnético."
+     ],
+     "answer": 1,
+     "explanation": "Hierro, níquel y cobalto son ferromagnéticos y son atraídos por un imán. El vidrio no lo es, y no todo sólido responde al magnetismo."
+    },
+    {
+     "q": "En 1820, Oersted observó que una brújula se desviaba al acercarla a un cable por el que circulaba corriente. ¿Qué conclusión se desprende de ese experimento?",
+     "options": [
+      "La brújula se desvía por el calor del cable, no por un efecto magnético.",
+      "Una corriente eléctrica produce un campo magnético a su alrededor.",
+      "Un campo magnético solo existe dentro de los imanes permanentes y nunca cerca de un cable."
+     ],
+     "answer": 1,
+     "explanation": "El experimento de Oersted mostró que la corriente eléctrica genera un campo magnético. Ese campo desvía la aguja; no es un efecto del calor ni está limitado a los imanes permanentes."
+    },
+    {
+     "q": "Para construir un electroimán, los estudiantes enrollan alambre alrededor de un clavo y lo conectan a una pila. ¿Cuándo atrae el clavo otros objetos de hierro?",
+     "options": [
+      "Únicamente si el clavo se frota con seda, aunque no haya bobina ni corriente.",
+      "Solo cuando la pila está desconectada, porque la corriente anula el magnetismo del clavo.",
+      "Mientras circula corriente por la bobina; al cortarla, el efecto magnético desaparece o se debilita mucho."
+     ],
+     "answer": 2,
+     "explanation": "El electroimán actúa mientras hay corriente en la bobina y deja de hacerlo, o casi, al cortarla. No necesita frotamiento, y la corriente es la que produce el campo."
+    },
+    {
+     "q": "Un grupo quiere que su electroimán sea más fuerte sin cambiar el clavo que sirve de núcleo. ¿Qué cambio es adecuado?",
+     "options": [
+      "Disminuir las espiras y reducir la corriente, para que el campo se concentre.",
+      "Aumentar el número de espiras de la bobina o aumentar la corriente que circula por ella.",
+      "Retirar el núcleo de hierro, porque el hierro debilita siempre el campo del electroimán."
+     ],
+     "answer": 1,
+     "explanation": "El campo de un electroimán aumenta con más espiras y con más corriente. Un núcleo de hierro refuerza el campo, no lo debilita."
+    },
+    {
+     "q": "En clase se compara un motor eléctrico con un generador. ¿Cuál descripción distingue correctamente ambos dispositivos?",
+     "options": [
+      "El motor transforma energía eléctrica en mecánica; el generador transforma energía mecánica en eléctrica.",
+      "Ambos solo almacenan energía magnética y no realizan ninguna transformación de energía.",
+      "El motor transforma energía mecánica en eléctrica; el generador transforma energía eléctrica en mecánica."
+     ],
+     "answer": 0,
+     "explanation": "Motor y generador son procesos inversos. El motor usa la fuerza magnética sobre una corriente para producir movimiento; el generador usa el movimiento para inducir corriente."
+    },
+    {
+     "q": "Una bobina está conectada a un galvanómetro. Un estudiante deja un imán quieto dentro de la bobina y no observa corriente. ¿Cuál es la explicación?",
+     "options": [
+      "No hay corriente inducida porque el campo magnético a través de la bobina no está cambiando.",
+      "Sí debería haber corriente, porque la sola presencia de un imán, aunque esté quieto, siempre induce corriente.",
+      "No hay corriente inducida porque los imanes solo producen electricidad cuando están cargados eléctricamente."
+     ],
+     "answer": 0,
+     "explanation": "La inducción electromagnética requiere que el campo magnético varíe en el tiempo. Un imán en reposo junto a la bobina no produce esa variación."
+    },
+    {
+     "q": "Al mover un imán hacia adentro y hacia afuera de una bobina, la aguja del galvanómetro se desvía. ¿Qué principio ilustra esta práctica?",
+     "options": [
+      "La ley de los gases: al mover el imán cambia la presión y eso mueve la aguja.",
+      "La inducción electromagnética de Faraday: un campo magnético variable induce corriente en un conductor.",
+      "El principio de Arquímedes: el imán desplaza un volumen de aire igual al peso de la bobina."
+     ],
+     "answer": 1,
+     "explanation": "Faraday estableció que un campo magnético variable induce corriente. El movimiento del imán cambia el campo a través de la bobina; no se trata de empuje ni de presión de gases."
+    },
+    {
+     "q": "En una central hidroeléctrica, el agua hace girar una turbina acoplada a un generador. ¿Qué ocurre en el generador?",
+     "options": [
+      "La turbina carga el agua con electricidad estática, y esa carga es la corriente que sale de la central.",
+      "El agua se convierte directamente en electrones al chocar con los imanes, sin inducción.",
+      "El movimiento relativo entre imanes y bobinas hace variar el campo magnético e induce corriente eléctrica."
+     ],
+     "answer": 2,
+     "explanation": "En el generador, la energía mecánica del giro produce un campo magnético variable que induce corriente. El agua mueve la turbina; no se transforma en electrones."
+    },
+    {
+     "q": "Se necesita cambiar el voltaje de una corriente alterna para transportarla o usarla en un aparato. ¿Qué dispositivo se basa en la inducción electromagnética para hacerlo?",
+     "options": [
+      "Un imán permanente quieto, que aumenta el voltaje sin necesidad de corriente alterna.",
+      "La brújula, que eleva el voltaje al alinearse con el campo terrestre.",
+      "El transformador, que modifica el voltaje de la corriente alterna mediante bobinas acopladas por un campo variable."
+     ],
+     "answer": 2,
+     "explanation": "El transformador funciona con corriente alterna porque el campo variable induce voltaje en la otra bobina. La brújula y un imán en reposo no cumplen esa función."
+    },
+    {
+     "q": "Un estudiante afirma que un motor y un generador hacen exactamente la misma conversión de energía. ¿Qué corrección es adecuada?",
+     "options": [
+      "Son idénticos: ambos convierten energía eléctrica en energía mecánica.",
+      "Son idénticos: ambos convierten energía mecánica en energía eléctrica.",
+      "Son procesos inversos: el motor pasa de energía eléctrica a mecánica y el generador de mecánica a eléctrica."
+     ],
+     "answer": 2,
+     "explanation": "Aunque ambos relacionan electricidad y magnetismo, las conversiones son inversas. No realizan la misma transformación."
+    },
+    {
+     "q": "En una lectura, aparece que la intensidad del campo magnético se expresa en tesla. ¿A qué magnitud corresponde esa unidad?",
+     "options": [
+      "A la carga eléctrica, que también se mide en tesla.",
+      "Al campo magnético.",
+      "A la temperatura, porque el tesla es una escala térmica."
+     ],
+     "answer": 1,
+     "explanation": "El tesla es la unidad del campo magnético. La carga se mide en culombios y la temperatura en grados o kelvin."
+    },
+    {
+     "q": "La docente explica que la magnetosfera protege a la Tierra del viento solar y que en las regiones polares pueden verse auroras. ¿Qué relación es correcta?",
+     "options": [
+      "La magnetosfera atrae el viento solar hacia la superficie y las auroras son reflejos de la Luna.",
+      "La magnetosfera desvía gran parte de las partículas del viento solar, y la interacción de esas partículas con la atmósfera produce las auroras.",
+      "Las auroras se deben al calor de los volcanes polares, sin relación con el campo magnético terrestre."
+     ],
+     "answer": 1,
+     "explanation": "El campo magnético terrestre forma la magnetosfera, que desvía buena parte del viento solar. Las auroras aparecen cuando partículas cargadas interactúan con la atmósfera, sobre todo cerca de los polos."
+    },
+    {
+     "q": "Un timbre escolar tiene una bobina con núcleo de hierro que atrae una pieza metálica solo mientras se pulsa el botón. ¿Qué dispositivo describe mejor ese funcionamiento?",
+     "options": [
+      "Un electroimán, cuyo campo aparece con la corriente y desaparece al cortarla.",
+      "Un generador, que convierte el sonido del timbre en corriente continua.",
+      "Un imán permanente, que atrae la pieza aunque no circule corriente."
+     ],
+     "answer": 0,
+     "explanation": "El timbre usa un electroimán: la corriente crea el campo que mueve la pieza, y al soltar el botón cesa la atracción. Un imán permanente no se apagaría al cortar la corriente."
+    },
+    {
+     "q": "En una práctica, una corriente circula por un conductor situado en un campo magnético y el conductor experimenta una fuerza. ¿Qué aplicación se basa en ese efecto?",
+     "options": [
+      "La brújula en reposo, que no necesita corriente para orientarse.",
+      "El termómetro de mercurio, que mide temperatura por dilatación.",
+      "El motor eléctrico, que aprovecha la fuerza magnética sobre una corriente para producir movimiento."
+     ],
+     "answer": 2,
+     "explanation": "La fuerza magnética sobre un conductor con corriente es el principio del motor eléctrico. La brújula y el termómetro no se basan en esa fuerza."
+    },
+    {
+     "q": "Un imán se acerca rápidamente a una bobina y luego se aleja. ¿Por qué se induce corriente en un sentido y después en el otro?",
+     "options": [
+      "Porque al acercar y al alejar el imán, el campo a través de la bobina cambia en sentidos opuestos.",
+      "Porque la bobina solo conduce corriente cuando el imán está completamente quieto en su interior.",
+      "Porque el imán cambia de material al alejarse y deja de ser magnético."
+     ],
+     "answer": 0,
+     "explanation": "El sentido de la corriente inducida depende de cómo varía el flujo magnético. Acercar y alejar producen variaciones opuestas; el imán no deja de ser magnético y el reposo no induce corriente."
+    },
+    {
+     "q": "Maxwell unificó electricidad, magnetismo y luz. ¿Qué idea resume ese aporte para una clase de ciencias?",
+     "options": [
+      "El magnetismo solo existe en los imanes y no puede describirse junto con la electricidad.",
+      "La electricidad y el magnetismo están relacionados y la luz es una onda electromagnética.",
+      "La luz es un fluido material que no tiene relación con los campos eléctricos ni magnéticos."
+     ],
+     "answer": 1,
+     "explanation": "Maxwell mostró que electricidad y magnetismo forman un mismo marco y que la luz es una onda electromagnética. No es un fluido ajeno a esos campos."
+    }
+   ]
+  },
+  {
+   "id": "estatuto-docente-decreto-ley-1278-de-2002-v2",
+   "title": "Estatuto docente: Decreto Ley 1278 de 2002 (2.ª vuelta)",
+   "track": "Conocimiento general del concurso",
+   "questions": [
+    {
+     "q": "En el archivo de una secretaría aparecen dos hojas de vida: una docente nombrada en propiedad en 1995 y otra que superó el concurso e ingresó en 2024. Al clasificar el régimen aplicable, ¿qué corresponde?",
+     "options": [
+      "A ambas les corresponde únicamente el Decreto 2277 de 1979, porque el estatuto de 2002 solo regula a los rectores.",
+      "A la nombrada en 1995 le corresponde, en principio, el Decreto 2277 de 1979; a quien ingresó en 2024, el Decreto Ley 1278 de 2002.",
+      "A ambas les corresponde únicamente el Decreto Ley 1278 de 2002, porque derogó el régimen anterior para todas las personas vinculadas."
+     ],
+     "answer": 1,
+     "explanation": "El estatuto de profesionalización docente se aplica a quienes se vinculan desde su vigencia. Las personas vinculadas antes conservan, en principio, el régimen del Decreto 2277 de 1979. No es una norma exclusiva de rectores."
+    },
+    {
+     "q": "En una jornada de inducción, se pregunta quiénes son profesionales de la educación según el estatuto de profesionalización docente. ¿Cuál respuesta es adecuada?",
+     "options": [
+      "Solo los rectores, porque la función profesional no incluye a los docentes de aula.",
+      "Los docentes y los directivos docentes.",
+      "Solo el personal administrativo de la secretaría de educación."
+     ],
+     "answer": 1,
+     "explanation": "El Decreto Ley 1278 reconoce como profesionales de la educación a los docentes y a los directivos docentes. No excluye al docente de aula ni incluye al personal administrativo como tal."
+    },
+    {
+     "q": "Al planear una clase, una docente diagnostica saberes previos, diseña la secuencia, la desarrolla y evalúa el aprendizaje. ¿Con qué noción del Decreto Ley 1278 se relaciona mejor ese proceso?",
+     "options": [
+      "Con la función docente, entendida como la realización directa de los procesos sistemáticos de enseñanza y aprendizaje.",
+      "Con una tarea exclusivamente administrativa, ajena a la planeación y a la evaluación del aprendizaje.",
+      "Con la función de vigilancia, limitada a controlar la asistencia sin intervenir en la enseñanza."
+     ],
+     "answer": 0,
+     "explanation": "La función docente comprende el diagnóstico, la planificación, la ejecución y la evaluación de los procesos de enseñanza y aprendizaje. No se reduce a lo administrativo ni a la vigilancia."
+    },
+    {
+     "q": "Un colegio necesita identificar cuáles cargos son directivos docentes según el Decreto Ley 1278. ¿Cuál conjunto es correcto?",
+     "options": [
+      "Rector, director rural y coordinador.",
+      "Personero estudiantil, representante de padres y contralor estudiantil.",
+      "Docente de aula, orientador escolar y secretario académico."
+     ],
+     "answer": 0,
+     "explanation": "Los directivos docentes son el rector, el director rural y el coordinador. Los demás cargos mencionados no integran esa categoría."
+    },
+    {
+     "q": "Una aspirante supera el concurso de méritos y es nombrada. ¿En qué condición inicia, por regla general, su vinculación?",
+     "options": [
+      "En periodo de prueba, hasta cumplir las condiciones para ser inscrita en el escalafón si lo aprueba.",
+      "En provisionalidad indefinida, aunque haya ganado el concurso.",
+      "En propiedad inmediata, sin evaluación, porque el concurso reemplaza el periodo de prueba."
+     ],
+     "answer": 0,
+     "explanation": "Quien es seleccionado por concurso es nombrado en periodo de prueba. La propiedad y la inscripción en el escalafón dependen de aprobar ese periodo; no hay propiedad inmediata ni provisionalidad por haber ganado el concurso."
+    },
+    {
+     "q": "Una química pura, sin formación como licenciada, es nombrada tras el concurso para orientar Ciencias Naturales. Al terminar el periodo de prueba, la institución le pide el soporte de formación pedagógica. ¿Qué debe acreditar?",
+     "options": [
+      "Que cursa o ya terminó un posgrado en educación, o que realizó un programa de pedagogía.",
+      "Que publicó artículos de química, porque la producción disciplinar reemplaza la formación pedagógica.",
+      "Que tiene experiencia en laboratorio industrial, porque esa experiencia equivale a una licenciatura."
+     ],
+     "answer": 0,
+     "explanation": "El profesional que no es licenciado puede ingresar, pero al terminar el periodo de prueba debe acreditar posgrado en educación o un programa de pedagogía. La experiencia disciplinar no sustituye ese requisito."
+    },
+    {
+     "q": "Una orientadora recién nombrada después del concurso pregunta si su periodo de prueba termina en una fecha fija de un mes o si depende del calendario escolar. ¿Qué regla debe explicársele?",
+     "options": [
+      "Termina siempre a los treinta días del nombramiento, aunque el año académico continúe.",
+      "Se extiende hasta culminar el año académico del nombramiento, siempre que haya laborado por lo menos cuatro meses.",
+      "Dura dos años completos, sin tener en cuenta el año académico ni el tiempo laborado."
+     ],
+     "answer": 1,
+     "explanation": "El periodo de prueba llega hasta el final del año académico en que ocurrió el nombramiento, con un mínimo de cuatro meses de servicio. No es de un mes ni de dos años."
+    },
+    {
+     "q": "Al terminar el año escolar, una docente en periodo de prueba obtiene calificación satisfactoria y pregunta qué cambia en su situación laboral.",
+     "options": [
+      "Queda habilitada para ocupar de inmediato una coordinación, sin otro proceso de selección.",
+      "Debe volver a presentar el concurso al año siguiente para no perder el cargo.",
+      "Adquiere derechos de carrera y debe ser inscrita en el escalafón docente."
+     ],
+     "answer": 2,
+     "explanation": "La aprobación del periodo de prueba permite adquirir derechos de carrera e ingresar al escalafón. No implica repetir el concurso cada año ni pasar automáticamente a un cargo directivo."
+    },
+    {
+     "q": "En una mesa de estudio, se compara el título de normalista superior con el de tecnólogo en educación para ubicar el grado inicial del escalafón. ¿Qué ubicación corresponde a esos títulos?",
+     "options": [
+      "El grado tres, porque cualquier título pedagógico posterior a la media equivale a maestría.",
+      "Ningún grado, porque esos títulos no permiten la inscripción en el escalafón.",
+      "El grado uno, que comprende a normalistas superiores y a tecnólogos en educación."
+     ],
+     "answer": 2,
+     "explanation": "El grado uno del escalafón corresponde a normalistas superiores y tecnólogos en educación. No equivale al grado tres, que exige maestría o doctorado, y sí permite la inscripción cuando se cumplen las demás condiciones."
+    },
+    {
+     "q": "Una licenciada en Ciencias Naturales, sin especialización ni maestría, supera el periodo de prueba y revisa en qué grado del escalafón debe quedar inscrita.",
+     "options": [
+      "En el grado uno, porque la licenciatura se asimila al título de normalista superior.",
+      "En el grado tres, porque toda licenciatura se considera equivalente a un doctorado.",
+      "En el grado dos, que corresponde a los licenciados y a profesionales con programa de pedagogía o especialización en educación."
+     ],
+     "answer": 2,
+     "explanation": "El título de licenciado corresponde al grado dos cuando no hay maestría o doctorado. No se asimila al grado uno de los normalistas ni al grado tres."
+    },
+    {
+     "q": "Una docente inscrita en el grado dos termina un doctorado y cree que el nuevo título la sube de grado el mismo día de la graduación. ¿Qué debe aclarársele?",
+     "options": [
+      "El ascenso de grado no ocurre solo por obtener el título: debe cumplir los requisitos del estatuto, incluida la evaluación de competencias.",
+      "El ascenso es automático al recibir el diploma, sin evaluación ni otros requisitos.",
+      "Para ascender debe renunciar a la carrera y presentarse otra vez al concurso de ingreso."
+     ],
+     "answer": 0,
+     "explanation": "Pasar al grado tres exige el título de maestría o doctorado y superar la evaluación de competencias, además de los demás requisitos. El diploma no produce un ascenso automático, y no hace falta renunciar."
+    },
+    {
+     "q": "Tras una evaluación de competencias, un docente mejora su asignación salarial pero conserva el mismo grado del escalafón. ¿Cómo se llama ese cambio?",
+     "options": [
+      "Ascenso de grado, porque cualquier mejora salarial cambia necesariamente el grado.",
+      "Encargo de directivo, porque mejorar el nivel salarial convierte al docente en coordinador.",
+      "Reubicación salarial, porque avanza de nivel sin cambiar de grado."
+     ],
+     "answer": 2,
+     "explanation": "La reubicación salarial cambia el nivel dentro del mismo grado. El ascenso implica cambio de grado, y ese movimiento no convierte al docente en directivo."
+    },
+    {
+     "q": "Al estudiar la estructura del escalafón, un grupo dibuja los tres grados y se pregunta cuántos niveles salariales hay dentro de cada grado.",
+     "options": [
+      "Catorce niveles salariales, uno por cada grado del estatuto anterior.",
+      "Cuatro niveles salariales en cada grado.",
+      "Un único nivel salarial por grado, sin movilidad interna."
+     ],
+     "answer": 1,
+     "explanation": "Cada uno de los tres grados tiene cuatro niveles salariales. No hay un solo nivel por grado, y los catorce grados pertenecen al Decreto 2277 de 1979."
+    },
+    {
+     "q": "En una sede rural, al cierre del año académico se debe realizar la evaluación ordinaria de desempeño de los docentes. ¿A quién corresponde hacerla?",
+     "options": [
+      "A una prueba externa del Icfes, que reemplaza la evaluación del directivo.",
+      "Al director rural o al rector, como superior inmediato.",
+      "A una votación de los estudiantes, que decide si el desempeño fue satisfactorio."
+     ],
+     "answer": 1,
+     "explanation": "La evaluación anual de desempeño la realiza el rector o el director rural. No la sustituyen una prueba del Icfes ni una votación estudiantil."
+    },
+    {
+     "q": "Una docente de carrera recibe, en dos años seguidos, calificación no satisfactoria en la evaluación anual de desempeño. ¿Qué consecuencia prevé el estatuto?",
+     "options": [
+      "La exclusión del escalafón y el retiro del servicio.",
+      "Un traslado obligatorio a otra sede, manteniendo la inscripción en el escalafón.",
+      "Una disminución salarial temporal, sin efecto sobre la permanencia en carrera."
+     ],
+     "answer": 0,
+     "explanation": "La calificación no satisfactoria en la evaluación de desempeño durante dos años consecutivos conduce a la exclusión del escalafón y al retiro. No equivale a un traslado ni a una simple rebaja salarial."
+    },
+    {
+     "q": "En un estudio de casos sobre permanencia, se pide identificar una causal de retiro distinta de las evaluaciones de desempeño no satisfactorias consecutivas.",
+     "options": [
+      "La aprobación de la evaluación de competencias para una reubicación salarial.",
+      "La renuncia regularmente aceptada.",
+      "La participación voluntaria en un proyecto pedagógico transversal."
+     ],
+     "answer": 1,
+     "explanation": "La renuncia aceptada es causal de retiro. Participar en un proyecto o aprobar una evaluación para reubicación no retira al docente del servicio."
+    },
+    {
+     "q": "Una licenciada cubre temporalmente una vacante mientras se realiza el concurso y afirma que ese nombramiento provisional ya la hizo docente de carrera. ¿Qué corresponde aclarar?",
+     "options": [
+      "La provisionalidad es temporal y no otorga derechos de carrera, aunque exista título de licenciado.",
+      "Cualquier nombramiento en una institución oficial confiere de inmediato derechos de carrera.",
+      "La provisionalidad equivale a haber aprobado el periodo de prueba y la inscripción en el escalafón."
+     ],
+     "answer": 0,
+     "explanation": "Los derechos de carrera se adquieren al superar el concurso y el periodo de prueba e inscribirse en el escalafón. Un nombramiento provisional no los otorga."
+    },
+    {
+     "q": "Una docente ya inscrita en el escalafón se prepara para la evaluación de competencias y pregunta qué decisión de carrera puede depender de ella.",
+     "options": [
+      "La calificación final de sus estudiantes, porque esa evaluación reemplaza las notas del periodo.",
+      "El ingreso inicial al servicio, porque esa evaluación sustituye el concurso de méritos.",
+      "El ascenso de grado o la reubicación de nivel salarial, si cumple los demás requisitos."
+     ],
+     "answer": 2,
+     "explanation": "La evaluación de competencias se usa para ascenso de grado o reubicación salarial dentro del escalafón. No reemplaza la evaluación de los estudiantes ni el concurso de ingreso."
+    },
+    {
+     "q": "En un repaso normativo, un compañero clasifica el estatuto de profesionalización docente como una resolución interna del Ministerio. ¿Qué precisión corrige esa idea?",
+     "options": [
+      "Es un acuerdo de la CNSC, limitado a fijar el calendario de inscripciones.",
+      "Es una resolución ministerial, sin fuerza de ley, que solo organiza horarios escolares.",
+      "El Decreto 1278 de 2002 es un decreto ley, expedido con facultades extraordinarias y con fuerza de ley."
+     ],
+     "answer": 2,
+     "explanation": "El Decreto 1278 de 2002 es un decreto con fuerza de ley. No es una resolución del Ministerio ni un acuerdo de la CNSC."
+    },
+    {
+     "q": "Una docente quiere relacionar la evaluación de su periodo de prueba con su práctica de aula. ¿Qué comprensión es más adecuada?",
+     "options": [
+      "Esa evaluación solo mide la asistencia de la docente y no tiene relación con el ejercicio del cargo.",
+      "Esa evaluación valora su desempeño para decidir la inscripción en el escalafón; no es la misma evaluación que ella aplica a los aprendizajes de sus estudiantes.",
+      "Esa evaluación es exactamente la calificación que la docente asigna a sus estudiantes en el periodo."
+     ],
+     "answer": 1,
+     "explanation": "La evaluación del periodo de prueba es una evaluación del docente para efectos de carrera. No se confunde con la evaluación del aprendizaje de los estudiantes ni se reduce a la asistencia."
+    }
+   ]
+  }
+ ]
+}
