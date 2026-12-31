@@ -1,0 +1,276 @@
+## residuos-solidos-economia-circular-y-energias-re
+Q: En una jornada del PRAE, los estudiantes clasifican los residuos del restaurante escolar. ¿Cuál de estos residuos es aprovechable mediante compostaje?
++ Las cáscaras de frutas y los restos de verduras crudas, porque son orgánicos biodegradables.
+- Los envases de icopor con grasa, porque cualquier residuo liviano se descompone en pocas semanas.
+- Las servilletas usadas con restos de comida, porque el papel siempre se composta sin dificultad.
+E: Los restos vegetales se descomponen por acción de microorganismos aerobios y se convierten en abono. El icopor no es biodegradable y las servilletas sucias se consideran no aprovechables.
+
+Q: Según el código de colores nacional para la separación en la fuente (Resolución 2184 de 2019), ¿qué residuos van en el recipiente blanco?
++ Los aprovechables, como papel, cartón, plástico, vidrio y metal limpios y secos.
+- Los orgánicos aprovechables, como cáscaras y restos de comida, que luego se compostan.
+- Los no aprovechables, como papel higiénico, servilletas sucias y residuos sanitarios.
+E: El blanco se destina a los aprovechables reciclables. El verde corresponde a los orgánicos aprovechables y el negro a los no aprovechables.
+
+Q: Un grupo de sexto propone «reciclar más» como primera acción para disminuir la basura del colegio. Desde la jerarquía de gestión de residuos, ¿qué debería orientar la docente?
++ Priorizar la prevención y la reducción en el origen, antes de reutilizar y, solo después, reciclar.
+- Mantener el reciclaje como primera opción, porque es la única acción que evita generar residuos.
+- Empezar por la disposición final en el relleno, porque allí los residuos dejan de ser un problema.
+E: La jerarquía pone primero evitar y reducir el residuo, luego reutilizar y después reciclar. Reciclar ya implica que el residuo se generó, y el relleno es la última opción.
+
+Q: En una campaña escolar se comparan las 5R. ¿Cuál acción corresponde a «rechazar»?
++ Negarse a recibir bolsas o empaques de un solo uso que no se necesitan.
+- Llevar los envases plásticos al punto de reciclaje del barrio cada semana.
+- Usar de nuevo un frasco de vidrio para guardar materiales del laboratorio.
+E: Rechazar es evitar desde el inicio productos o empaques innecesarios. Llevar envases al punto de reciclaje es reciclar, y volver a usar un frasco es reutilizar.
+
+Q: Los estudiantes observan que una pila descargada y un frasco de medicamento vencido se mezclaron con el papel del salón. ¿Qué manejo es el adecuado?
++ Separarlos como residuos peligrosos y entregarlos a un gestor o punto de recolección especializado.
+- Depositarlos en el recipiente blanco, porque las pilas y los frascos contienen metal reciclable.
+- Enterrarlos en la huerta escolar, porque el suelo neutraliza cualquier sustancia que contengan.
+E: Pilas, medicamentos y aparatos eléctricos requieren gestión especial por su riesgo para la salud y el ambiente. No deben ir con los aprovechables ni enterrarse.
+
+Q: En la huerta, un grupo arma una compostera y nota mal olor y exceso de humedad. ¿Qué ajuste favorece un compostaje aerobio?
++ Voltear la mezcla y añadir material seco, como hojas o aserrín, para mejorar la aireación.
+- Tapar herméticamente la compostera para que no entre aire y se acelere la descomposición.
+- Agregar más restos húmedos sin mezclar, para que el agua disuelva los residuos más rápido.
+E: El compostaje es una descomposición aerobia: necesita oxígeno y una humedad moderada. El exceso de agua y la falta de aire generan condiciones anaerobias y malos olores.
+
+Q: Una docente pide comparar la economía lineal con la economía circular. ¿Cuál descripción corresponde a la economía circular?
++ Mantener productos y materiales en uso el mayor tiempo posible mediante diseño durable, reparación, reutilización y reciclaje.
+- Extraer materias primas, fabricar, usar el producto y desecharlo cuando deja de servir, sin recuperar materiales.
+- Aumentar la producción de bienes desechables para que el consumo crezca y la economía se dinamice.
+E: La economía circular busca conservar el valor de los materiales. El esquema extraer–producir–usar–desechar describe la economía lineal, no la circular.
+
+Q: En clase se analiza un celular que se daña por una pieza pequeña y se reemplaza completo. ¿Qué propuesta se acerca más a la economía circular?
++ Diseñar el equipo para que la pieza pueda repararse o cambiarse y así prolongar su vida útil.
+- Fabricar celulares más baratos para que sea más fácil comprar uno nuevo cada vez que fallen.
+- Enviar todos los celulares dañados al relleno sanitario, porque ya cumplieron su función.
+E: Reparar y diseñar para la durabilidad mantiene el valor del producto. Reemplazar y desechar reproduce el modelo lineal.
+
+Q: Un estudiante afirma que «las energías renovables no producen ningún impacto ambiental». ¿Cómo debe corregirse esa idea?
++ Son renovables porque su fuente se repone de forma natural, pero pueden tener impactos, como los embalses sobre ecosistemas y comunidades.
+- Son renovables solo si no alteran el paisaje, por eso las hidroeléctricas no se consideran renovables.
+- No producen impactos porque no usan combustibles, y eso las hace equivalentes a no intervenir el entorno.
+E: Renovable se refiere a la reposición de la fuente, no a la ausencia de impactos. Las hidroeléctricas son renovables y aun así pueden alterar ecosistemas y comunidades.
+
+Q: ¿Cuál de las siguientes fuentes de energía se clasifica como no renovable?
++ El gas natural, porque se formó en procesos geológicos muy lentos y sus reservas son finitas.
+- La energía eólica, porque depende del viento y este cambia según la época del año.
+- La biomasa, porque proviene de materia orgánica que puede volver a producirse.
+E: Carbón, petróleo, gas natural y la energía nuclear se consideran no renovables por sus reservas limitadas. El viento y la biomasa son fuentes renovables, aunque su disponibilidad varíe.
+
+Q: En una práctica se distingue un panel solar fotovoltaico de un calentador solar de agua. ¿Cuál es la diferencia principal?
++ El panel fotovoltaico transforma la luz en electricidad, mientras el calentador solar usa la radiación para calentar el agua.
+- El panel fotovoltaico calienta el agua y el calentador solar produce electricidad para la vivienda.
+- Ambos producen electricidad, y solo se diferencian en el tamaño de la superficie que reciben.
+E: La energía solar fotovoltaica genera electricidad; la solar térmica aprovecha el calor. No son el mismo proceso.
+
+Q: Colombia obtiene gran parte de su electricidad de una fuente renovable. ¿Cuál es esa fuente principal?
++ La energía hidráulica, aprovechada en centrales que usan el agua de ríos y embalses.
+- La energía geotérmica, porque el país tiene numerosos volcanes en explotación eléctrica.
+- El carbón, porque es la fuente que más electricidad aporta y además es renovable.
+E: La hidroelectricidad es la principal fuente de generación eléctrica en Colombia y es renovable. El carbón no es renovable, y la geotermia no es la fuente principal del país.
+
+Q: Los estudiantes visitan un botadero a cielo abierto y observan líquidos oscuros que escurren hacia una quebrada. ¿Qué son esos líquidos y por qué preocupan?
++ Son lixiviados, líquidos que atraviesan los residuos y pueden contaminar el agua y el suelo.
+- Son agua lluvia limpia, porque solo arrastran polvo y no sustancias de los residuos.
+- Son compost líquido, porque la descomposición de la basura siempre produce abono útil.
+E: Los lixiviados se forman cuando el agua percola por los residuos y disuelve contaminantes. No son agua limpia ni un abono seguro.
+
+Q: En una salida a la playa, el grupo encuentra fragmentos muy pequeños de plástico mezclados con la arena. ¿Qué problema ambiental ilustra mejor este hallazgo?
++ La presencia de microplásticos, que persisten en el ambiente y pueden ingresar a las cadenas alimentarias.
+- La formación natural de minerales, porque el plástico se transforma en arena con el paso de los días.
+- La desaparición del plástico, porque al fragmentarse deja de existir como contaminante.
+E: Los plásticos se fragmentan en partículas pequeñas llamadas microplásticos, pero no desaparecen. Pueden ser ingeridos por organismos y circular en las redes tróficas.
+
+Q: Durante el PRAE se reconoce el trabajo de los recicladores de oficio. ¿Cuál es su aporte principal?
++ Recuperan materiales aprovechables y los reincorporan a procesos productivos, reduciendo lo que llega a disposición final.
+- Transportan todos los residuos al relleno sanitario, sin separar los materiales que podrían aprovecharse.
+- Producen energía eléctrica a partir de los residuos orgánicos que recogen en las viviendas.
+E: Los recicladores de oficio cumplen un papel importante en el aprovechamiento al recuperar materiales reciclables. Su labor no consiste en llevar todo al relleno ni en generar electricidad.
+
+Q: Un relleno sanitario produce un gas que contribuye al efecto invernadero cuando los residuos orgánicos se descomponen sin oxígeno. ¿Cuál es ese gas?
++ El metano, generado en la descomposición anaerobia de la materia orgánica.
+- El oxígeno, liberado por las bacterias cuando hay abundante aire en el relleno.
+- El nitrógeno, que es el principal gas de efecto invernadero producido por la basura.
+E: En condiciones anaerobias, la materia orgánica puede generar metano, un gas de efecto invernadero. El oxígeno y el nitrógeno no explican ese efecto de la misma manera.
+
+Q: La docente quiere que el PRAE mida el avance de la separación de residuos. ¿Qué evidencia es más pertinente?
++ Registrar durante varias semanas la cantidad y el tipo de residuos en cada recipiente y comparar los resultados.
+- Preguntar una sola vez si a los estudiantes les gusta reciclar y dar por cumplida la meta.
+- Contar cuántos afiches se pegaron en los pasillos, sin revisar lo que ocurre en los recipientes.
+E: Medir cantidades y tipos de residuos a lo largo del tiempo permite valorar si la separación mejoró. Las opiniones aisladas o el número de afiches no muestran el resultado de la práctica.
+
+Q: En una institución rural se propone usar los residuos de cosecha para producir energía. ¿Qué fuente renovable se está considerando?
++ La biomasa, porque aprovecha materia orgánica de origen vegetal o animal.
+- La energía nuclear, porque los residuos agrícolas liberan energía al fisionarse.
+- El petróleo, porque los restos de cosecha se convierten de inmediato en combustible fósil.
+E: La biomasa es materia orgánica que puede aprovecharse energéticamente y se considera renovable si se maneja de forma sostenible. No es energía nuclear ni petróleo.
+
+Q: Un grupo afirma que «reciclar y reutilizar son lo mismo». ¿Cuál distinción es correcta?
++ Reutilizar es volver a usar un objeto con el mismo u otro fin; reciclar es transformar el material para fabricar un producto nuevo.
+- Reutilizar es fundir el material en una fábrica; reciclar es usar el objeto otra vez sin modificarlo.
+- Ambas acciones consisten en llevar el residuo al relleno para que allí se transforme solo.
+E: Reutilizar conserva el objeto; reciclar cambia el material mediante un proceso para obtener otro producto. Ninguna de las dos equivale a disponer el residuo en el relleno.
+
+Q: Al cerrar el proyecto de residuos, la docente pide una acción coherente con la educación ambiental y el territorio. ¿Cuál propuesta integra mejor ese enfoque?
++ Diagnosticar con la comunidad qué residuos se generan, acordar acciones de reducción y hacer seguimiento con los estudiantes.
+- Copiar una campaña de otra ciudad sin mirar los residuos ni las prácticas de la comunidad escolar.
+- Limitar el proyecto a una exposición de definiciones, sin relacionarlo con problemas del entorno.
+E: La educación ambiental y los PRAE se orientan a comprender y actuar sobre problemas del territorio, con participación de la comunidad. Copiar campañas o quedarse en definiciones no vincula el aprendizaje con el contexto.
+
+## lectura-critica-tesis-argumentos-e-inferencias-v2
+C: Lea el siguiente texto:
+«Conviene que los estudiantes de primaria tengan un tiempo diario de lectura en voz alta. Cuando escuchan un texto, amplían su vocabulario y aprenden a seguir una historia. Además, ese momento compartido despierta preguntas que luego pueden conversar en clase.»
+Q: ¿Cuál es la tesis del texto?
++ Conviene que los estudiantes de primaria tengan un tiempo diario de lectura en voz alta.
+- La lectura en voz alta amplía el vocabulario de los estudiantes de primaria.
+- Los estudiantes pueden conversar en clase sobre las preguntas que les despierta un texto.
+E: La tesis es la postura que el autor defiende: la conveniencia de un tiempo diario de lectura en voz alta. Las otras oraciones son razones que apoyan esa postura, no la tesis.
+
+C: Lea el siguiente texto:
+«Conviene que los estudiantes de primaria tengan un tiempo diario de lectura en voz alta. Cuando escuchan un texto, amplían su vocabulario y aprenden a seguir una historia. Además, ese momento compartido despierta preguntas que luego pueden conversar en clase.»
+Q: ¿Qué función cumplen las oraciones sobre el vocabulario, el seguimiento de la historia y las preguntas?
++ Son argumentos que sustentan la tesis sobre la lectura en voz alta.
+- Son la tesis, porque mencionan beneficios concretos de la lectura.
+- Son un contraargumento, porque ponen en duda la utilidad de leer en voz alta.
+E: Esas oraciones dan razones a favor de la propuesta, por eso funcionan como argumentos. No enuncian la postura principal ni la contradicen.
+
+C: Lea el siguiente texto:
+«La huerta escolar debería incluirse en el horario de ciencias. Allí los estudiantes observan el crecimiento de las plantas, registran cambios y relacionan lo que ven con lo estudiado en clase.»
+Q: ¿Cuál es el tema del texto, a diferencia de su tesis?
++ La huerta escolar, que es aquello de lo que trata el texto.
+- Que la huerta escolar debería incluirse en el horario de ciencias.
+- Que los estudiantes registran cambios en el crecimiento de las plantas.
+E: El tema es de qué trata el texto, en este caso la huerta escolar. La tesis es la postura: que debería incluirse en el horario de ciencias. Registrar cambios es una razón, no el tema.
+
+C: Lea el siguiente texto:
+«Al abrir la puerta del laboratorio, Laura encontró las ventanas empañadas, charcos junto al mesón y el grifo todavía goteando.»
+Q: ¿Qué inferencia está respaldada por el texto?
++ Es probable que haya habido una fuga o un derrame de agua en el laboratorio.
+- Laura llegó tarde a una clase de educación física en el patio.
+- El laboratorio estaba completamente seco y ordenado antes de su llegada.
+E: Las ventanas empañadas, los charcos y el grifo goteando permiten inferir presencia de agua por una fuga o un derrame. El texto no habla de educación física ni afirma que el lugar estuviera seco.
+
+C: Lea el siguiente texto:
+«Si publicamos las guías de estudio en la plataforma del colegio, los estudiantes podrán repasarlas desde sus casas.»
+Q: ¿Cuál es un supuesto necesario para que ese razonamiento funcione?
++ Que los estudiantes tengan alguna forma de acceder a la plataforma desde sus casas.
+- Que las guías de estudio sean más largas que los cuadernos de clase.
+- Que la plataforma del colegio se use únicamente para publicar calificaciones.
+E: El argumento da por hecho que los estudiantes pueden entrar a la plataforma fuera del colegio. Si no pueden acceder, publicar las guías no les permitiría repasarlas en casa. La extensión de las guías y el uso exclusivo para notas no son condiciones de ese razonamiento.
+
+C: Lea el siguiente texto:
+«Algunos proponen eliminar las salidas de campo porque implican riesgos. Sin embargo, una salida bien planeada permite observar fenómenos que en el aula solo se describen.»
+Q: ¿Qué función cumple la expresión «sin embargo»?
++ Introduce un contraste con la propuesta de eliminar las salidas de campo.
+- Introduce la causa por la cual las salidas de campo implican riesgos.
+- Introduce un ejemplo que confirma que las salidas deben eliminarse.
+E: «Sin embargo» marca oposición: después de presentar la propuesta de eliminar las salidas, el autor destaca un valor de realizarlas. No introduce una causa ni confirma la eliminación.
+
+C: Lea el siguiente texto:
+«El experimento no pudo realizarse porque el reactivo solicitado no llegó a tiempo.»
+Q: ¿Qué relación establece el conector «porque»?
++ Presenta la causa por la cual el experimento no pudo realizarse.
+- Presenta una consecuencia posterior al hecho de no realizar el experimento.
+- Presenta una condición que todavía no ha ocurrido.
+E: «Porque» introduce la causa: la falta del reactivo explica que el experimento no se realizara. No introduce una consecuencia ni una condición futura.
+
+C: Lea estos dos enunciados:
+1. «El colegio sembró 15 árboles en la zona verde.»
+2. «Sembrar árboles es la mejor decisión que ha tomado el colegio.»
+Q: ¿Cuál diferencia es correcta?
++ El primero presenta un hecho verificable y el segundo expresa una valoración.
+- Ambos expresan opiniones, porque hablan de decisiones del colegio.
+- El primero expresa una opinión y el segundo presenta un dato comprobable.
+E: Sembrar 15 árboles puede comprobarse. Decir que es «la mejor decisión» es un juicio de valor, es decir, una opinión.
+
+C: Lea el siguiente texto:
+«Los estudiantes que participaron en el club de ciencias obtuvieron mejores resultados en la prueba. Por lo tanto, participar en el club es la causa de esos resultados.»
+Q: ¿Cuál es el problema principal de ese razonamiento?
++ Concluye una causa a partir de una relación observada, sin descartar otras explicaciones.
+- No presenta ningún resultado de la prueba, por lo que no hay información que analizar.
+- Afirma que el club de ciencias perjudica los resultados de quienes participan.
+E: Que dos hechos aparezcan juntos no demuestra que uno cause el otro. El texto sí menciona resultados y no dice que el club perjudique a los estudiantes.
+
+C: Lea el siguiente texto:
+«El descanso pedagógico debe durar más. Una docente con amplia experiencia en convivencia escolar sostiene que un descanso suficiente reduce los conflictos en el aula.»
+Q: ¿Qué tipo de argumento emplea el autor para apoyar la tesis?
++ Un argumento de autoridad, porque cita a una persona con experiencia en el tema.
+- Un argumento de analogía, porque compara el descanso con otra actividad distinta.
+- Un argumento que se basa solo en la opinión del autor, sin ninguna referencia externa.
+E: Apoyar la tesis con el criterio de alguien experto o experimentado en el asunto es un argumento de autoridad. No hay comparación con otra actividad, y sí hay una referencia externa.
+
+C: Lea el siguiente texto:
+«Separar los residuos en el salón facilita el reciclaje. Por ejemplo, en cuarto grado, después de instalar tres recipientes rotulados, disminuyó la mezcla de papel con restos de comida.»
+Q: ¿Qué función cumple el ejemplo?
++ Ilustra y apoya la afirmación de que separar los residuos facilita el reciclaje.
+- Contradice la afirmación inicial y propone dejar de separar los residuos.
+- Reemplaza la tesis por una definición de lo que es un recipiente rotulado.
+E: El caso de cuarto grado sirve como evidencia concreta de la afirmación inicial. No la contradice ni la sustituye por una definición.
+
+C: Un estudiante dice: «La autora pide prohibir todos los experimentos». El texto dice: «Conviene revisar los experimentos que usan sustancias peligrosas y reemplazarlos cuando exista una alternativa segura».
+Q: ¿Qué error de lectura cometió el estudiante?
++ Generalizó más allá de lo que dice el texto, que se refiere solo a ciertos experimentos.
+- Repitió con exactitud la propuesta de la autora, sin cambiar su alcance.
+- Confundió un dato numérico, porque el texto presenta porcentajes de experimentos.
+E: El texto propone revisar experimentos con sustancias peligrosas y buscar alternativas seguras, no prohibir todos los experimentos. El estudiante amplió indebidamente la afirmación. El texto no presenta porcentajes.
+
+C: Lea el siguiente texto:
+«Si permitimos que los estudiantes usen simuladores, dejarán de hacer prácticas reales y terminarán sin ninguna habilidad experimental.»
+Q: ¿Qué falla argumentativa se observa?
++ Una pendiente resbaladiza, porque supone una cadena de consecuencias extremas sin sustentarla.
+- Un argumento de autoridad, porque cita a un experto reconocido en simuladores.
+- Una definición precisa, porque explica qué es una habilidad experimental.
+E: El texto encadena consecuencias cada vez más graves sin pruebas de que ocurran, lo cual corresponde a la pendiente resbaladiza. No cita expertos ni define el concepto.
+
+Q: ¿Cuál estrategia ayuda mejor a identificar la idea principal de un párrafo?
++ Preguntarse qué afirma el párrafo sobre el tema y comprobar qué oración recoge esa afirmación.
+- Elegir la primera palabra del párrafo, porque allí siempre está la idea principal.
+- Buscar el detalle más llamativo, aunque no resuma lo que dice el resto del párrafo.
+E: La idea principal es lo más importante que se dice del tema y debe abarcar el sentido del párrafo. No depende de la primera palabra ni de un detalle aislado.
+
+C: Lea el siguiente texto:
+«El laboratorio tiene pocos microscopios, las mesas están deterioradas y falta ventilación. Por eso, varios grupos deben esperar turno y la práctica se alarga.»
+Q: ¿Cuál es la idea principal?
++ Las condiciones del laboratorio dificultan y alargan el desarrollo de las prácticas.
+- El laboratorio cuenta con suficientes microscopios para todos los grupos.
+- La ventilación es el único aspecto que los estudiantes mencionan del laboratorio.
+E: El párrafo describe limitaciones del laboratorio y su efecto en la práctica. No dice que haya microscopios suficientes ni que la ventilación sea el único problema.
+
+C: Un texto presenta ventajas y riesgos del uso de plaguicidas en una vereda y concluye que la decisión debe considerar la salud de las familias y la producción agrícola.
+Q: ¿Qué rasgo tiene esa conclusión?
++ Es una conclusión ponderada, porque reconoce distintos aspectos antes de orientar la decisión.
+- Es una conclusión que adopta una sola postura extrema y descarta cualquier otro aspecto.
+- Es una conclusión ajena al texto, porque no se relaciona con los plaguicidas.
+E: La conclusión integra ventajas y riesgos, por eso es ponderada. No se queda en un extremo ni se aparta del tema tratado.
+
+Q: Para evaluar si está bien argumentado un texto que afirma «el trabajo en grupo siempre perjudica el aprendizaje», ¿qué debe revisar el lector?
++ Si las razones sostienen una afirmación tan absoluta y si se consideran casos o evidencias en contra.
+- Si el texto usa palabras largas, porque la extensión de las palabras garantiza la validez.
+- Si el autor menciona la palabra «aprendizaje», porque nombrarla demuestra el argumento.
+E: Una afirmación absoluta exige razones suficientes y debe contrastarse con posibles contraejemplos. La longitud de las palabras o la sola mención de un término no prueban la solidez del argumento.
+
+C: Lea el siguiente texto:
+«Sobre el escritorio había informes a medio corregir, una taza de café frío y la luz encendida, aunque ya había amanecido.»
+Q: ¿Qué se puede inferir?
++ Es probable que alguien haya trabajado durante la noche o desde muy temprano corrigiendo informes.
+- El escritorio estaba vacío y nadie había usado ese espacio recientemente.
+- Los informes ya estaban completamente corregidos y archivados.
+E: Los informes a medio corregir, el café frío y la luz encendida al amanecer sugieren una jornada de trabajo prolongada. El texto no indica que el escritorio estuviera vacío ni que los informes estuvieran terminados.
+
+C: Lea el siguiente texto:
+«La biblioteca escolar debe prestar libros para llevar a casa. El registro del año muestra que muchos estudiantes solo pueden leer en la biblioteca durante el descanso, que dura veinte minutos.»
+Q: ¿Qué tipo de argumento usa el autor para apoyar la tesis?
++ Un argumento basado en datos, porque usa el registro del año sobre el tiempo de lectura.
+- Un argumento de autoridad, porque cita a un especialista externo en bibliotecas.
+- Un argumento de analogía, porque compara la biblioteca con un laboratorio.
+E: El registro del año aporta un dato que apoya la tesis del préstamo a casa. No se cita a un especialista ni se establece una comparación con otro espacio.
+
+C: Lea el siguiente texto:
+«El uso de cuadernos digitales puede ser útil, pero no reemplaza la escritura a mano cuando el propósito es que los estudiantes organicen sus propias ideas con calma.»
+Q: ¿Qué postura defiende el autor?
++ Que los cuadernos digitales pueden ser útiles, aunque no sustituyen la escritura a mano para organizar las ideas con calma.
+- Que los cuadernos digitales deben prohibirse porque nunca aportan al aprendizaje.
+- Que la escritura a mano debe eliminarse porque los cuadernos digitales siempre son mejores.
+E: El autor reconoce una utilidad de los cuadernos digitales, pero sostiene que no reemplazan la escritura a mano para organizar ideas con calma. No propone prohibirlos ni eliminar la escritura a mano.

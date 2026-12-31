@@ -1,0 +1,241 @@
+## representacion-grafica-bocetos-dibujos-planos-y--v2
+Q: En el inicio de un proyecto, los estudiantes dibujan rápidamente varias ideas de un soporte para celular, sin medidas exactas. ¿Qué tipo de representación están usando?
++ Un boceto, porque es un dibujo rápido a mano alzada para explorar ideas, sin escala precisa.
+- Un plano técnico, porque cualquier dibujo de un objeto ya está normalizado y acotado.
+- Una vista en planta, porque todo dibujo inicial representa el objeto visto desde arriba.
+E: El boceto sirve para explorar ideas con rapidez y no exige escala precisa. Un plano es normalizado, a escala y acotado, y la planta es una vista específica desde arriba.
+
+Q: Un grupo hace un dibujo a mano alzada de una caja, pero anota medidas y respeta proporciones aproximadas. ¿Cómo se denomina esa representación?
++ Croquis, porque es un dibujo a mano alzada con medidas y proporciones aproximadas.
+- Boceto, porque cualquier dibujo a mano alzada carece por completo de medidas.
+- Perspectiva cónica, porque todo dibujo con medidas usa puntos de fuga.
+E: El croquis se hace a mano alzada, pero incluye medidas y proporciones aproximadas. El boceto es más libre y no requiere medidas, y la perspectiva cónica es otro sistema de representación.
+
+Q: Un pupitre mide 120 cm de ancho y se dibuja a escala 1:20. ¿Cuánto mide ese ancho en el plano?
++ 6 cm, porque cada centímetro del dibujo representa 20 cm reales.
+- 24 cm, porque la escala 1:20 amplía el objeto al doble de su tamaño.
+- 120 cm, porque la escala no cambia las medidas del objeto dibujado.
+E: En la escala 1:20, la medida del plano es la real dividida entre 20: 120 cm / 20 = 6 cm. Es una escala de reducción, así que el dibujo es más pequeño que el objeto.
+
+Q: Se quiere representar una pieza pequeña de 8 mm de largo para ver sus detalles. ¿Qué escala es de ampliación?
++ 5:1, porque 5 unidades en el dibujo representan 1 unidad real.
+- 1:5, porque el dibujo queda cinco veces más pequeño que la pieza.
+- 1:1, porque el dibujo conserva exactamente el tamaño real.
+E: En una escala de ampliación, el primer número es mayor que el segundo, como 5:1. La escala 1:5 es de reducción y 1:1 es natural.
+
+Q: En un plano, una línea continua gruesa delimita el contorno de una pieza. ¿Qué representa ese tipo de línea?
++ Las aristas y contornos visibles de la pieza.
+- Las aristas ocultas, que no se ven desde esa vista.
+- Los ejes de simetría, que se dibujan con trazo y punto.
+E: La línea continua gruesa se usa para contornos visibles. Las aristas ocultas se representan con línea discontinua y los ejes con trazo y punto.
+
+Q: Al revisar un dibujo, un estudiante ve líneas discontinuas en el interior de una pieza. ¿Qué indican?
++ Aristas o contornos que existen pero no son visibles desde esa vista.
+- Contornos visibles que deberían haberse dibujado con línea continua gruesa.
+- Cotas que indican la medida de cada lado de la pieza.
+E: La línea discontinua representa aristas ocultas. Los contornos visibles van en línea continua gruesa, y las cotas son líneas de medida con su valor.
+
+Q: En la representación de vistas ortogonales, ¿dónde se ubica habitualmente la planta respecto del alzado?
++ Debajo del alzado, porque la planta es la vista superior del objeto.
+- Encima del perfil, porque la planta es siempre la vista lateral derecha.
+- Al lado del alzado, en el mismo lugar donde se ubica el perfil.
+E: En la disposición usual, la planta, que es la vista superior, se coloca debajo del alzado o vista frontal. El perfil, o vista lateral, se ubica al lado del alzado.
+
+Q: Una docente pide la vista que muestra el objeto desde el frente. ¿Qué vista debe dibujar el estudiante?
++ El alzado, que corresponde a la vista frontal.
+- La planta, que corresponde a la vista superior.
+- El perfil, que corresponde a la vista lateral.
+E: El alzado es la vista frontal. La planta es la superior y el perfil es la lateral.
+
+Q: En una perspectiva isométrica, ¿qué característica tienen los ejes?
++ Forman ángulos de 120° entre sí y sobre ellos se llevan las medidas reales.
+- Convergen en un punto de fuga y las medidas se reducen hacia el fondo.
+- El frente se dibuja en verdadera magnitud y la profundidad va oblicua y reducida.
+E: La isométrica usa ejes a 120° y permite llevar medidas reales sobre esos ejes. Los puntos de fuga corresponden a la perspectiva cónica, y el frente en verdadera magnitud con profundidad oblicua reducida corresponde a la caballera.
+
+Q: Un estudiante dibuja el frente de una pieza en verdadera magnitud y la profundidad en una dirección oblicua, reducida a la mitad. ¿Qué perspectiva está usando?
++ La perspectiva caballera.
+- La perspectiva isométrica, porque sus tres ejes forman 120°.
+- La perspectiva cónica, porque usa varios puntos de fuga.
+E: En la caballera, el frente se representa en verdadera magnitud y la profundidad es oblicua y reducida. La isométrica tiene ejes a 120° y la cónica usa puntos de fuga.
+
+Q: ¿Cuál es una diferencia entre la perspectiva isométrica y la perspectiva cónica?
++ La cónica usa puntos de fuga y se acerca más a cómo vemos los objetos; la isométrica no usa puntos de fuga.
+- La isométrica usa puntos de fuga y la cónica mantiene los ejes a 120° sin reducir el fondo.
+- Ambas son iguales, porque toda perspectiva deforma las medidas del mismo modo.
+E: La perspectiva cónica representa la profundidad mediante puntos de fuga y resulta más realista. La isométrica no tiene puntos de fuga.
+
+Q: En un plano escolar, las cotas se escriben, por convención, en una unidad determinada. ¿Cuál es esa unidad?
++ Milímetros, salvo que el plano indique otra unidad.
+- Kilómetros, porque las cotas siempre describen distancias muy grandes.
+- Pulgadas, porque el dibujo técnico no admite unidades del sistema métrico.
+E: Por convención, las cotas se expresan en milímetros, a menos que se indique otra unidad. No se usan kilómetros ni se excluye el sistema métrico.
+
+Q: Un grupo debe fabricar un organizador de escritorio a partir del diseño de otro grupo. ¿Qué representación es más adecuada para fabricarlo con precisión?
++ Un plano acotado y a escala, elaborado con instrumentos o software de dibujo técnico.
+- Un boceto rápido, porque basta con sugerir la forma general del organizador.
+- Una fotografía del boceto, porque la imagen reemplaza las medidas y la escala.
+E: Para fabricar con precisión se necesita un plano normalizado, a escala y con cotas. El boceto y su fotografía no aportan las medidas necesarias.
+
+Q: En clase se comparan un diagrama de flujo y un plano de una pieza. ¿Cuál afirmación es correcta?
++ El diagrama de flujo representa una secuencia de pasos o un proceso; el plano representa la forma y las medidas de un objeto.
+- El diagrama de flujo reemplaza al plano porque también indica las medidas de fabricación de la pieza.
+- El plano representa únicamente procesos y no puede mostrar la forma de un objeto.
+E: Los diagramas de flujo describen procesos o secuencias. Los planos representan objetos con forma, vistas, escala y cotas.
+
+Q: Un circuito se representa con símbolos normalizados de pila, interruptor y bombillo, sin dibujar su apariencia real. ¿Qué tipo de representación es?
++ Un esquema, porque usa simbología para mostrar los componentes y sus conexiones.
+- Un plano acotado, porque todo dibujo de un circuito incluye escala y cotas de fabricación.
+- Un boceto artístico, porque los símbolos buscan imitar la apariencia real de cada componente.
+E: Un esquema eléctrico representa componentes mediante símbolos y muestra cómo se conectan. No es un plano acotado ni un dibujo que imite la apariencia real.
+
+Q: Los estudiantes modelan en un programa de diseño 3D la carcasa que luego imprimirán. ¿Qué ventaja tiene esa representación frente a un boceto?
++ Permite definir medidas, revisar el volumen y preparar el archivo para la fabricación digital.
+- Impide modificar el diseño, porque un modelo digital queda fijo desde el primer trazo.
+- Elimina la necesidad de pensar el diseño, porque el programa decide la forma del objeto.
+E: El modelado 3D permite precisar medidas, observar el objeto y preparar la impresión. El diseño se puede modificar y sigue dependiendo de las decisiones de quien diseña.
+
+Q: Una maqueta de 30 cm representa un salón cuyo largo real es de 6 m. ¿Cuál es la escala de la maqueta?
++ 1:20, porque 6 m equivalen a 600 cm y 600 cm / 30 cm = 20.
+- 1:2, porque 6 m divididos entre 30 cm dan aproximadamente 2.
+- 5:1, porque la maqueta es una ampliación del salón real.
+E: Hay que usar la misma unidad: 6 m = 600 cm. La relación 600/30 = 20, así que la escala es 1:20, de reducción.
+
+Q: Un estudiante dice que en la escala 1:50 el dibujo es más grande que el objeto real. ¿Cómo se corrige esa idea?
++ La escala 1:50 es de reducción: 1 unidad del dibujo representa 50 unidades reales, por lo que el dibujo es más pequeño.
+- La escala 1:50 es de ampliación, porque el número 50 indica cuántas veces crece el dibujo.
+- La escala 1:50 es natural, porque cualquier escala con dos números conserva el tamaño real.
+E: Cuando el segundo número es mayor, la escala reduce. Por eso 1:50 produce un dibujo más pequeño que el objeto.
+
+Q: En el proceso de diseño, ¿qué secuencia describe mejor el paso de la idea a la fabricación?
++ Boceto para explorar la idea, croquis con medidas aproximadas y plano acotado para fabricar.
+- Plano acotado al inicio, luego boceto sin medidas y, al final, una idea sin representación.
+- Solo una fotografía del objeto terminado, porque las representaciones previas no aportan al diseño.
+E: La representación suele avanzar de lo exploratorio a lo preciso: boceto, croquis y plano. Las representaciones previas ayudan a comunicar y ajustar el diseño antes de fabricar.
+
+Q: La Guía 30 incluye, entre los desempeños del área, representar artefactos y soluciones. ¿Qué actividad responde mejor a ese desempeño?
++ Pedir a los estudiantes que comuniquen su solución con bocetos, dibujos, planos o modelos.
+- Pedir que memoricen definiciones de herramientas sin representar ninguna solución.
+- Evaluar solo la rapidez con que terminan el artefacto, sin revisar cómo lo representaron.
+E: Representar la solución mediante bocetos, dibujos, planos o modelos hace parte de los desempeños del área. Memorizar definiciones o medir solo la rapidez no desarrolla esa capacidad.
+
+## competencias-funcionales-del-docente-resolucion--v2
+Q: ¿Qué adopta la Resolución 003842 del 18 de marzo de 2022 del Ministerio de Educación Nacional?
++ El Manual de Funciones, Requisitos y Competencias de directivos docentes, docentes de aula y docentes orientadores.
+- El sistema de evaluación y promoción de los estudiantes, definido en el Decreto 1290 de 2009.
+- El Código de Infancia y Adolescencia, que regula los derechos de niños, niñas y adolescentes.
+E: La Resolución 003842 de 2022 adopta el Manual de Funciones, Requisitos y Competencias de directivos docentes y docentes. La evaluación de estudiantes y el Código de Infancia corresponden a otras normas.
+
+Q: La CNSC usa ese manual en el concurso docente principalmente para:
++ Verificar requisitos y orientar el diseño de las pruebas, además de servir de base a evaluaciones del docente.
+- Reemplazar el Proyecto Educativo Institucional de cada establecimiento educativo.
+- Definir los contenidos disciplinares que cada estudiante debe aprender en cada grado.
+E: El manual es referente para verificar requisitos y diseñar las pruebas del concurso, y también para el periodo de prueba y la evaluación de desempeño. No reemplaza el PEI ni define los contenidos de los estudiantes.
+
+Q: ¿En cuántas áreas de gestión se demuestran las competencias funcionales del docente de aula?
++ En tres: gestión académica, gestión administrativa y gestión comunitaria.
+- En dos: gestión académica y gestión financiera, sin relación con la comunidad.
+- En cinco: una por cada competencia comportamental del docente.
+E: Las competencias funcionales se demuestran en la gestión académica, la administrativa y la comunitaria. No se organizan en dos áreas financieras ni coinciden con las comportamentales.
+
+Q: ¿Cuántas competencias funcionales corresponden a la gestión académica del docente de aula?
++ Cuatro: dominio curricular, planeación y organización, competencias pedagógicas y didácticas, y evaluación del aprendizaje.
+- Dos: uso eficiente de recursos y participación en procesos institucionales.
+- Siete: las mismas competencias comportamentales, aplicadas solo al aula.
+E: La gestión académica comprende cuatro competencias. Las dos mencionadas como distractor pertenecen a la gestión administrativa, y las comportamentales son un grupo distinto.
+
+Q: Una docente ajusta su planeación porque los resultados de la prueba diagnóstica muestran dificultades en proporciones, y diseña apoyos para esos estudiantes. ¿Qué competencia de la gestión académica se evidencia principalmente?
++ La evaluación del aprendizaje, porque usa los resultados para reorientar la planeación y apoyar a los estudiantes.
+- El uso eficiente de recursos pedagógicos, porque la acción consiste en comprar materiales nuevos.
+- La comunicación institucional, porque la acción se limita a informar a las familias sin cambiar la enseñanza.
+E: Usar evidencias de evaluación para ajustar la enseñanza y diseñar apoyos corresponde a la evaluación del aprendizaje. No se trata de compra de recursos ni solo de comunicación con familias.
+
+Q: Un docente de Tecnología e Informática selecciona estrategias acordes con el desarrollo de sus estudiantes y con los referentes de calidad del área. ¿Qué competencia de la gestión académica se relaciona más directamente?
++ Las competencias pedagógicas y didácticas, porque se trata de elegir cómo enseñar según los estudiantes y los referentes.
+- La participación en procesos institucionales, porque seleccionar estrategias es una tarea exclusivamente administrativa.
+- La interacción con el entorno productivo, porque las estrategias didácticas dependen solo de las empresas cercanas.
+E: Elegir estrategias de enseñanza pertinentes corresponde a las competencias pedagógicas y didácticas. No es una competencia exclusivamente administrativa ni depende solo del entorno productivo.
+
+Q: ¿Cuáles competencias corresponden a la gestión administrativa del docente de aula?
++ El uso eficiente de recursos pedagógicos y la participación y seguimiento de procesos institucionales.
+- El dominio curricular y la evaluación del aprendizaje, que son propias de la gestión académica.
+- La comunicación institucional y la interacción con la comunidad y el entorno.
+E: La gestión administrativa comprende el uso eficiente de recursos pedagógicos y la participación y seguimiento de procesos institucionales. El dominio curricular y la evaluación pertenecen a la gestión académica; la comunicación y la interacción con la comunidad, a la gestión comunitaria.
+
+Q: Un docente cuida los equipos de la sala de informática, los usa de acuerdo con su propósito y reporta los daños siguiendo el procedimiento institucional. ¿Qué competencia se evidencia?
++ El uso eficiente de recursos pedagógicos, propio de la gestión administrativa.
+- El dominio curricular, porque cuidar equipos equivale a dominar los contenidos del área.
+- La negociación y mediación, porque reportar un daño es resolver un conflicto entre estudiantes.
+E: Usar y cuidar los recursos pedagógicos según los procedimientos institucionales corresponde a la gestión administrativa. No es dominio curricular ni mediación de conflictos.
+
+Q: ¿Cuáles competencias corresponden a la gestión comunitaria?
++ La comunicación institucional y la interacción con la comunidad y el entorno.
+- La planeación y organización de las clases y la evaluación del aprendizaje.
+- El uso eficiente de recursos pedagógicos y el seguimiento de procesos institucionales.
+E: La gestión comunitaria comprende la comunicación institucional y la interacción con la comunidad y el entorno. Las otras parejas corresponden a la gestión académica y a la administrativa.
+
+Q: Una docente de Tecnología vincula un proyecto del área con una necesidad del barrio y acuerda con las familias cómo socializar los resultados. ¿Qué gestión se fortalece principalmente?
++ La gestión comunitaria, porque articula el trabajo escolar con las familias y el entorno.
+- La gestión académica, porque cualquier proyecto del área excluye la relación con la comunidad.
+- La gestión administrativa, porque socializar resultados consiste solo en archivar documentos.
+E: Relacionar el proyecto con el entorno y con las familias corresponde a la interacción con la comunidad, propia de la gestión comunitaria. El proyecto puede tener un componente académico, pero la acción descrita se centra en esa relación comunitaria.
+
+Q: ¿Cuál de las siguientes es una competencia comportamental del docente, y no una competencia funcional?
++ El trabajo en equipo, junto con el liderazgo, la iniciativa y la orientación al logro.
+- La evaluación del aprendizaje, porque describe una actitud y no una actuación pedagógica.
+- El dominio curricular, porque se refiere únicamente a la forma de relacionarse con otros.
+E: Las comportamentales incluyen liderazgo, comunicación y relaciones interpersonales, trabajo en equipo, negociación y mediación, compromiso social e institucional, iniciativa y orientación al logro. La evaluación del aprendizaje y el dominio curricular son competencias funcionales de la gestión académica.
+
+Q: ¿Cuál es la diferencia principal entre competencias funcionales y comportamentales?
++ Las funcionales se refieren a lo que el docente hace en sus gestiones; las comportamentales, a actitudes y formas de relación en el ejercicio del cargo.
+- Las funcionales describen solo actitudes personales, y las comportamentales describen únicamente el dominio de contenidos.
+- No hay diferencia, porque ambos grupos nombran exactamente las mismas actuaciones.
+E: Las funcionales se demuestran en las gestiones académica, administrativa y comunitaria. Las comportamentales se refieren a actitudes y relaciones como liderazgo, trabajo en equipo o iniciativa.
+
+Q: Entre las funciones generales del docente de aula está conocer y actualizarse en los referentes de calidad y la normatividad del Ministerio de Educación. ¿Qué actuación es coherente con esa función?
++ Revisar los referentes del área y la normativa vigente, y usarlos para orientar la planeación y la enseñanza.
+- Ignorar los referentes nacionales, porque cada docente define por su cuenta los propósitos del área.
+- Aplicar únicamente el reglamento interno, aunque contradiga los referentes de calidad del área.
+E: El docente de aula debe conocer, dominar y actualizarse en los referentes de calidad y la normatividad. Eso orienta la planeación; no se reemplaza por decisiones aisladas ni por un reglamento contrario a esos referentes.
+
+Q: Otra función del docente de aula es construir ambientes de aprendizaje. ¿Cuál ambiente responde mejor a esa función?
++ Uno que favorezca el aprendizaje autónomo y cooperativo, con participación de los estudiantes.
+- Uno centrado solo en el silencio, donde los estudiantes no interactúan ni toman decisiones.
+- Uno en el que el docente resuelve todas las tareas y los estudiantes copian el resultado.
+E: Las funciones del docente incluyen construir ambientes de aprendizaje autónomo y cooperativo. El silencio sin interacción o la copia del resultado no favorecen ese propósito.
+
+Q: Un ingeniero de sistemas aspira al cargo de docente de Tecnología e Informática. Según los requisitos del manual, ¿qué puede afirmarse?
++ Su título profesional puede estar entre los habilitados para ese cargo, junto con otras ingenierías y licenciaturas del área.
+- Solo puede aspirar si tiene una licenciatura, porque ningún título de ingeniería está habilitado.
+- Puede aspirar a cualquier cargo docente, porque un título profesional habilita todas las áreas.
+E: Para Tecnología e Informática, el manual contempla licenciaturas del área y títulos profesionales como ingeniería de sistemas y otras ingenierías afines. Eso no significa que cualquier título habilite cualquier área.
+
+Q: ¿Cuál de estos títulos se relaciona con los requisitos previstos para docente de Tecnología e Informática?
++ Ingeniería electrónica, junto con licenciaturas en tecnología e informática o en diseño tecnológico.
+- Licenciatura en educación infantil, como único título previsto para esa área.
+- Un título técnico laboral en cocina, porque cualquier formación técnica habilita el área.
+E: El manual incluye licenciaturas en tecnología e informática, diseño tecnológico, electrónica y afines, y títulos profesionales como ingenierías. Educación infantil o un técnico en cocina no corresponden a esos requisitos.
+
+Q: Un docente participa en la actualización de las orientaciones académicas de la institución, de acuerdo con el PEI. ¿Con qué función general se relaciona esa participación?
++ Con la participación en la planeación y evaluación institucional y en la actualización de las orientaciones académicas conforme al PEI.
+- Con una función ajena al cargo, porque el docente de aula no participa en procesos institucionales.
+- Con la función de definir por sí solo el PEI, sin tener en cuenta a la comunidad educativa.
+E: Entre las funciones generales está participar en la planeación y evaluación institucional y en la actualización de las orientaciones académicas conforme al PEI. No es una tarea ajena al cargo ni una decisión unilateral.
+
+Q: Al planificar la enseñanza, el manual espera que el docente tenga en cuenta:
++ El desarrollo de los estudiantes y los referentes de calidad, además del dominio de los saberes del área.
+- Únicamente el texto guía, aunque no corresponda al nivel de desarrollo de los estudiantes.
+- Solo las preferencias personales del docente, sin considerar referentes ni características del grupo.
+E: La planificación de la enseñanza se apoya en el desarrollo de los estudiantes, los referentes de calidad y el dominio del área. No basta el texto guía ni las preferencias personales.
+
+Q: Un aspirante confunde el manual adoptado por la Resolución 003842 de 2022 con una norma de evaluación de estudiantes. ¿Cuál aclaración es correcta?
++ Ese manual se refiere a funciones, requisitos y competencias de directivos y docentes, no a la promoción de los estudiantes.
+- Ese manual regula exclusivamente las notas y la promoción de los estudiantes de cada grado.
+- Ese manual reemplaza la Ley General de Educación y elimina los referentes de calidad.
+E: La Resolución 003842 de 2022 adopta el manual de funciones, requisitos y competencias de los educadores. La evaluación y promoción de estudiantes se regula en otras normas, como el Decreto 1290 de 2009, y el manual no reemplaza la Ley 115.
+
+Q: En una entrevista se pide un ejemplo de competencia funcional y uno de competencia comportamental. ¿Cuál pareja es correcta?
++ Funcional: planeación y organización de la enseñanza. Comportamental: liderazgo.
+- Funcional: liderazgo. Comportamental: evaluación del aprendizaje.
+- Funcional: orientación al logro. Comportamental: dominio curricular.
+E: La planeación y organización es una competencia funcional de la gestión académica, y el liderazgo es comportamental. Las otras parejas invierten esa clasificación.

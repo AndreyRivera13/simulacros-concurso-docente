@@ -1,0 +1,441 @@
+{
+ "version": "A",
+ "date": "2026-12-31",
+ "n": 47,
+ "kind": "estudio",
+ "difficulty": "Intermedio-alto",
+ "topics": [
+  {
+   "id": "residuos-solidos-economia-circular-y-energias-re",
+   "title": "Residuos sólidos, economía circular y energías renovables",
+   "track": "Disciplinar: Ciencias Naturales y Ed. Ambiental",
+   "questions": [
+    {
+     "q": "En una jornada del PRAE, los estudiantes clasifican los residuos del restaurante escolar. ¿Cuál de estos residuos es aprovechable mediante compostaje?",
+     "options": [
+      "Las cáscaras de frutas y los restos de verduras crudas, porque son orgánicos biodegradables.",
+      "Los envases de icopor con grasa, porque cualquier residuo liviano se descompone en pocas semanas.",
+      "Las servilletas usadas con restos de comida, porque el papel siempre se composta sin dificultad."
+     ],
+     "answer": 0,
+     "explanation": "Los restos vegetales se descomponen por acción de microorganismos aerobios y se convierten en abono. El icopor no es biodegradable y las servilletas sucias se consideran no aprovechables."
+    },
+    {
+     "q": "Según el código de colores nacional para la separación en la fuente (Resolución 2184 de 2019), ¿qué residuos van en el recipiente blanco?",
+     "options": [
+      "Los aprovechables, como papel, cartón, plástico, vidrio y metal limpios y secos.",
+      "Los no aprovechables, como papel higiénico, servilletas sucias y residuos sanitarios.",
+      "Los orgánicos aprovechables, como cáscaras y restos de comida, que luego se compostan."
+     ],
+     "answer": 0,
+     "explanation": "El blanco se destina a los aprovechables reciclables. El verde corresponde a los orgánicos aprovechables y el negro a los no aprovechables."
+    },
+    {
+     "q": "Un grupo de sexto propone «reciclar más» como primera acción para disminuir la basura del colegio. Desde la jerarquía de gestión de residuos, ¿qué debería orientar la docente?",
+     "options": [
+      "Mantener el reciclaje como primera opción, porque es la única acción que evita generar residuos.",
+      "Empezar por la disposición final en el relleno, porque allí los residuos dejan de ser un problema.",
+      "Priorizar la prevención y la reducción en el origen, antes de reutilizar y, solo después, reciclar."
+     ],
+     "answer": 2,
+     "explanation": "La jerarquía pone primero evitar y reducir el residuo, luego reutilizar y después reciclar. Reciclar ya implica que el residuo se generó, y el relleno es la última opción."
+    },
+    {
+     "q": "En una campaña escolar se comparan las 5R. ¿Cuál acción corresponde a «rechazar»?",
+     "options": [
+      "Llevar los envases plásticos al punto de reciclaje del barrio cada semana.",
+      "Negarse a recibir bolsas o empaques de un solo uso que no se necesitan.",
+      "Usar de nuevo un frasco de vidrio para guardar materiales del laboratorio."
+     ],
+     "answer": 1,
+     "explanation": "Rechazar es evitar desde el inicio productos o empaques innecesarios. Llevar envases al punto de reciclaje es reciclar, y volver a usar un frasco es reutilizar."
+    },
+    {
+     "q": "Los estudiantes observan que una pila descargada y un frasco de medicamento vencido se mezclaron con el papel del salón. ¿Qué manejo es el adecuado?",
+     "options": [
+      "Enterrarlos en la huerta escolar, porque el suelo neutraliza cualquier sustancia que contengan.",
+      "Separarlos como residuos peligrosos y entregarlos a un gestor o punto de recolección especializado.",
+      "Depositarlos en el recipiente blanco, porque las pilas y los frascos contienen metal reciclable."
+     ],
+     "answer": 1,
+     "explanation": "Pilas, medicamentos y aparatos eléctricos requieren gestión especial por su riesgo para la salud y el ambiente. No deben ir con los aprovechables ni enterrarse."
+    },
+    {
+     "q": "En la huerta, un grupo arma una compostera y nota mal olor y exceso de humedad. ¿Qué ajuste favorece un compostaje aerobio?",
+     "options": [
+      "Tapar herméticamente la compostera para que no entre aire y se acelere la descomposición.",
+      "Voltear la mezcla y añadir material seco, como hojas o aserrín, para mejorar la aireación.",
+      "Agregar más restos húmedos sin mezclar, para que el agua disuelva los residuos más rápido."
+     ],
+     "answer": 1,
+     "explanation": "El compostaje es una descomposición aerobia: necesita oxígeno y una humedad moderada. El exceso de agua y la falta de aire generan condiciones anaerobias y malos olores."
+    },
+    {
+     "q": "Una docente pide comparar la economía lineal con la economía circular. ¿Cuál descripción corresponde a la economía circular?",
+     "options": [
+      "Aumentar la producción de bienes desechables para que el consumo crezca y la economía se dinamice.",
+      "Extraer materias primas, fabricar, usar el producto y desecharlo cuando deja de servir, sin recuperar materiales.",
+      "Mantener productos y materiales en uso el mayor tiempo posible mediante diseño durable, reparación, reutilización y reciclaje."
+     ],
+     "answer": 2,
+     "explanation": "La economía circular busca conservar el valor de los materiales. El esquema extraer–producir–usar–desechar describe la economía lineal, no la circular."
+    },
+    {
+     "q": "En clase se analiza un celular que se daña por una pieza pequeña y se reemplaza completo. ¿Qué propuesta se acerca más a la economía circular?",
+     "options": [
+      "Fabricar celulares más baratos para que sea más fácil comprar uno nuevo cada vez que fallen.",
+      "Diseñar el equipo para que la pieza pueda repararse o cambiarse y así prolongar su vida útil.",
+      "Enviar todos los celulares dañados al relleno sanitario, porque ya cumplieron su función."
+     ],
+     "answer": 1,
+     "explanation": "Reparar y diseñar para la durabilidad mantiene el valor del producto. Reemplazar y desechar reproduce el modelo lineal."
+    },
+    {
+     "q": "Un estudiante afirma que «las energías renovables no producen ningún impacto ambiental». ¿Cómo debe corregirse esa idea?",
+     "options": [
+      "Son renovables porque su fuente se repone de forma natural, pero pueden tener impactos, como los embalses sobre ecosistemas y comunidades.",
+      "Son renovables solo si no alteran el paisaje, por eso las hidroeléctricas no se consideran renovables.",
+      "No producen impactos porque no usan combustibles, y eso las hace equivalentes a no intervenir el entorno."
+     ],
+     "answer": 0,
+     "explanation": "Renovable se refiere a la reposición de la fuente, no a la ausencia de impactos. Las hidroeléctricas son renovables y aun así pueden alterar ecosistemas y comunidades."
+    },
+    {
+     "q": "¿Cuál de las siguientes fuentes de energía se clasifica como no renovable?",
+     "options": [
+      "La energía eólica, porque depende del viento y este cambia según la época del año.",
+      "La biomasa, porque proviene de materia orgánica que puede volver a producirse.",
+      "El gas natural, porque se formó en procesos geológicos muy lentos y sus reservas son finitas."
+     ],
+     "answer": 2,
+     "explanation": "Carbón, petróleo, gas natural y la energía nuclear se consideran no renovables por sus reservas limitadas. El viento y la biomasa son fuentes renovables, aunque su disponibilidad varíe."
+    },
+    {
+     "q": "En una práctica se distingue un panel solar fotovoltaico de un calentador solar de agua. ¿Cuál es la diferencia principal?",
+     "options": [
+      "El panel fotovoltaico calienta el agua y el calentador solar produce electricidad para la vivienda.",
+      "El panel fotovoltaico transforma la luz en electricidad, mientras el calentador solar usa la radiación para calentar el agua.",
+      "Ambos producen electricidad, y solo se diferencian en el tamaño de la superficie que reciben."
+     ],
+     "answer": 1,
+     "explanation": "La energía solar fotovoltaica genera electricidad; la solar térmica aprovecha el calor. No son el mismo proceso."
+    },
+    {
+     "q": "Colombia obtiene gran parte de su electricidad de una fuente renovable. ¿Cuál es esa fuente principal?",
+     "options": [
+      "El carbón, porque es la fuente que más electricidad aporta y además es renovable.",
+      "La energía geotérmica, porque el país tiene numerosos volcanes en explotación eléctrica.",
+      "La energía hidráulica, aprovechada en centrales que usan el agua de ríos y embalses."
+     ],
+     "answer": 2,
+     "explanation": "La hidroelectricidad es la principal fuente de generación eléctrica en Colombia y es renovable. El carbón no es renovable, y la geotermia no es la fuente principal del país."
+    },
+    {
+     "q": "Los estudiantes visitan un botadero a cielo abierto y observan líquidos oscuros que escurren hacia una quebrada. ¿Qué son esos líquidos y por qué preocupan?",
+     "options": [
+      "Son compost líquido, porque la descomposición de la basura siempre produce abono útil.",
+      "Son lixiviados, líquidos que atraviesan los residuos y pueden contaminar el agua y el suelo.",
+      "Son agua lluvia limpia, porque solo arrastran polvo y no sustancias de los residuos."
+     ],
+     "answer": 1,
+     "explanation": "Los lixiviados se forman cuando el agua percola por los residuos y disuelve contaminantes. No son agua limpia ni un abono seguro."
+    },
+    {
+     "q": "En una salida a la playa, el grupo encuentra fragmentos muy pequeños de plástico mezclados con la arena. ¿Qué problema ambiental ilustra mejor este hallazgo?",
+     "options": [
+      "La formación natural de minerales, porque el plástico se transforma en arena con el paso de los días.",
+      "La desaparición del plástico, porque al fragmentarse deja de existir como contaminante.",
+      "La presencia de microplásticos, que persisten en el ambiente y pueden ingresar a las cadenas alimentarias."
+     ],
+     "answer": 2,
+     "explanation": "Los plásticos se fragmentan en partículas pequeñas llamadas microplásticos, pero no desaparecen. Pueden ser ingeridos por organismos y circular en las redes tróficas."
+    },
+    {
+     "q": "Durante el PRAE se reconoce el trabajo de los recicladores de oficio. ¿Cuál es su aporte principal?",
+     "options": [
+      "Transportan todos los residuos al relleno sanitario, sin separar los materiales que podrían aprovecharse.",
+      "Recuperan materiales aprovechables y los reincorporan a procesos productivos, reduciendo lo que llega a disposición final.",
+      "Producen energía eléctrica a partir de los residuos orgánicos que recogen en las viviendas."
+     ],
+     "answer": 1,
+     "explanation": "Los recicladores de oficio cumplen un papel importante en el aprovechamiento al recuperar materiales reciclables. Su labor no consiste en llevar todo al relleno ni en generar electricidad."
+    },
+    {
+     "q": "Un relleno sanitario produce un gas que contribuye al efecto invernadero cuando los residuos orgánicos se descomponen sin oxígeno. ¿Cuál es ese gas?",
+     "options": [
+      "El metano, generado en la descomposición anaerobia de la materia orgánica.",
+      "El nitrógeno, que es el principal gas de efecto invernadero producido por la basura.",
+      "El oxígeno, liberado por las bacterias cuando hay abundante aire en el relleno."
+     ],
+     "answer": 0,
+     "explanation": "En condiciones anaerobias, la materia orgánica puede generar metano, un gas de efecto invernadero. El oxígeno y el nitrógeno no explican ese efecto de la misma manera."
+    },
+    {
+     "q": "La docente quiere que el PRAE mida el avance de la separación de residuos. ¿Qué evidencia es más pertinente?",
+     "options": [
+      "Preguntar una sola vez si a los estudiantes les gusta reciclar y dar por cumplida la meta.",
+      "Contar cuántos afiches se pegaron en los pasillos, sin revisar lo que ocurre en los recipientes.",
+      "Registrar durante varias semanas la cantidad y el tipo de residuos en cada recipiente y comparar los resultados."
+     ],
+     "answer": 2,
+     "explanation": "Medir cantidades y tipos de residuos a lo largo del tiempo permite valorar si la separación mejoró. Las opiniones aisladas o el número de afiches no muestran el resultado de la práctica."
+    },
+    {
+     "q": "En una institución rural se propone usar los residuos de cosecha para producir energía. ¿Qué fuente renovable se está considerando?",
+     "options": [
+      "La biomasa, porque aprovecha materia orgánica de origen vegetal o animal.",
+      "La energía nuclear, porque los residuos agrícolas liberan energía al fisionarse.",
+      "El petróleo, porque los restos de cosecha se convierten de inmediato en combustible fósil."
+     ],
+     "answer": 0,
+     "explanation": "La biomasa es materia orgánica que puede aprovecharse energéticamente y se considera renovable si se maneja de forma sostenible. No es energía nuclear ni petróleo."
+    },
+    {
+     "q": "Un grupo afirma que «reciclar y reutilizar son lo mismo». ¿Cuál distinción es correcta?",
+     "options": [
+      "Reutilizar es volver a usar un objeto con el mismo u otro fin; reciclar es transformar el material para fabricar un producto nuevo.",
+      "Ambas acciones consisten en llevar el residuo al relleno para que allí se transforme solo.",
+      "Reutilizar es fundir el material en una fábrica; reciclar es usar el objeto otra vez sin modificarlo."
+     ],
+     "answer": 0,
+     "explanation": "Reutilizar conserva el objeto; reciclar cambia el material mediante un proceso para obtener otro producto. Ninguna de las dos equivale a disponer el residuo en el relleno."
+    },
+    {
+     "q": "Al cerrar el proyecto de residuos, la docente pide una acción coherente con la educación ambiental y el territorio. ¿Cuál propuesta integra mejor ese enfoque?",
+     "options": [
+      "Diagnosticar con la comunidad qué residuos se generan, acordar acciones de reducción y hacer seguimiento con los estudiantes.",
+      "Limitar el proyecto a una exposición de definiciones, sin relacionarlo con problemas del entorno.",
+      "Copiar una campaña de otra ciudad sin mirar los residuos ni las prácticas de la comunidad escolar."
+     ],
+     "answer": 0,
+     "explanation": "La educación ambiental y los PRAE se orientan a comprender y actuar sobre problemas del territorio, con participación de la comunidad. Copiar campañas o quedarse en definiciones no vincula el aprendizaje con el contexto."
+    }
+   ]
+  },
+  {
+   "id": "lectura-critica-tesis-argumentos-e-inferencias-v2",
+   "title": "Lectura crítica: tesis, argumentos e inferencias (2.ª vuelta)",
+   "track": "Conocimiento general del concurso",
+   "questions": [
+    {
+     "q": "¿Cuál es la tesis del texto?",
+     "options": [
+      "Los estudiantes pueden conversar en clase sobre las preguntas que les despierta un texto.",
+      "La lectura en voz alta amplía el vocabulario de los estudiantes de primaria.",
+      "Conviene que los estudiantes de primaria tengan un tiempo diario de lectura en voz alta."
+     ],
+     "answer": 2,
+     "explanation": "La tesis es la postura que el autor defiende: la conveniencia de un tiempo diario de lectura en voz alta. Las otras oraciones son razones que apoyan esa postura, no la tesis.",
+     "context": "Lea el siguiente texto:\n«Conviene que los estudiantes de primaria tengan un tiempo diario de lectura en voz alta. Cuando escuchan un texto, amplían su vocabulario y aprenden a seguir una historia. Además, ese momento compartido despierta preguntas que luego pueden conversar en clase.»"
+    },
+    {
+     "q": "¿Qué función cumplen las oraciones sobre el vocabulario, el seguimiento de la historia y las preguntas?",
+     "options": [
+      "Son un contraargumento, porque ponen en duda la utilidad de leer en voz alta.",
+      "Son la tesis, porque mencionan beneficios concretos de la lectura.",
+      "Son argumentos que sustentan la tesis sobre la lectura en voz alta."
+     ],
+     "answer": 2,
+     "explanation": "Esas oraciones dan razones a favor de la propuesta, por eso funcionan como argumentos. No enuncian la postura principal ni la contradicen.",
+     "context": "Lea el siguiente texto:\n«Conviene que los estudiantes de primaria tengan un tiempo diario de lectura en voz alta. Cuando escuchan un texto, amplían su vocabulario y aprenden a seguir una historia. Además, ese momento compartido despierta preguntas que luego pueden conversar en clase.»"
+    },
+    {
+     "q": "¿Cuál es el tema del texto, a diferencia de su tesis?",
+     "options": [
+      "Que los estudiantes registran cambios en el crecimiento de las plantas.",
+      "La huerta escolar, que es aquello de lo que trata el texto.",
+      "Que la huerta escolar debería incluirse en el horario de ciencias."
+     ],
+     "answer": 1,
+     "explanation": "El tema es de qué trata el texto, en este caso la huerta escolar. La tesis es la postura: que debería incluirse en el horario de ciencias. Registrar cambios es una razón, no el tema.",
+     "context": "Lea el siguiente texto:\n«La huerta escolar debería incluirse en el horario de ciencias. Allí los estudiantes observan el crecimiento de las plantas, registran cambios y relacionan lo que ven con lo estudiado en clase.»"
+    },
+    {
+     "q": "¿Qué inferencia está respaldada por el texto?",
+     "options": [
+      "Laura llegó tarde a una clase de educación física en el patio.",
+      "Es probable que haya habido una fuga o un derrame de agua en el laboratorio.",
+      "El laboratorio estaba completamente seco y ordenado antes de su llegada."
+     ],
+     "answer": 1,
+     "explanation": "Las ventanas empañadas, los charcos y el grifo goteando permiten inferir presencia de agua por una fuga o un derrame. El texto no habla de educación física ni afirma que el lugar estuviera seco.",
+     "context": "Lea el siguiente texto:\n«Al abrir la puerta del laboratorio, Laura encontró las ventanas empañadas, charcos junto al mesón y el grifo todavía goteando.»"
+    },
+    {
+     "q": "¿Cuál es un supuesto necesario para que ese razonamiento funcione?",
+     "options": [
+      "Que los estudiantes tengan alguna forma de acceder a la plataforma desde sus casas.",
+      "Que las guías de estudio sean más largas que los cuadernos de clase.",
+      "Que la plataforma del colegio se use únicamente para publicar calificaciones."
+     ],
+     "answer": 0,
+     "explanation": "El argumento da por hecho que los estudiantes pueden entrar a la plataforma fuera del colegio. Si no pueden acceder, publicar las guías no les permitiría repasarlas en casa. La extensión de las guías y el uso exclusivo para notas no son condiciones de ese razonamiento.",
+     "context": "Lea el siguiente texto:\n«Si publicamos las guías de estudio en la plataforma del colegio, los estudiantes podrán repasarlas desde sus casas.»"
+    },
+    {
+     "q": "¿Qué función cumple la expresión «sin embargo»?",
+     "options": [
+      "Introduce un contraste con la propuesta de eliminar las salidas de campo.",
+      "Introduce un ejemplo que confirma que las salidas deben eliminarse.",
+      "Introduce la causa por la cual las salidas de campo implican riesgos."
+     ],
+     "answer": 0,
+     "explanation": "«Sin embargo» marca oposición: después de presentar la propuesta de eliminar las salidas, el autor destaca un valor de realizarlas. No introduce una causa ni confirma la eliminación.",
+     "context": "Lea el siguiente texto:\n«Algunos proponen eliminar las salidas de campo porque implican riesgos. Sin embargo, una salida bien planeada permite observar fenómenos que en el aula solo se describen.»"
+    },
+    {
+     "q": "¿Qué relación establece el conector «porque»?",
+     "options": [
+      "Presenta una condición que todavía no ha ocurrido.",
+      "Presenta la causa por la cual el experimento no pudo realizarse.",
+      "Presenta una consecuencia posterior al hecho de no realizar el experimento."
+     ],
+     "answer": 1,
+     "explanation": "«Porque» introduce la causa: la falta del reactivo explica que el experimento no se realizara. No introduce una consecuencia ni una condición futura.",
+     "context": "Lea el siguiente texto:\n«El experimento no pudo realizarse porque el reactivo solicitado no llegó a tiempo.»"
+    },
+    {
+     "q": "¿Cuál diferencia es correcta?",
+     "options": [
+      "Ambos expresan opiniones, porque hablan de decisiones del colegio.",
+      "El primero presenta un hecho verificable y el segundo expresa una valoración.",
+      "El primero expresa una opinión y el segundo presenta un dato comprobable."
+     ],
+     "answer": 1,
+     "explanation": "Sembrar 15 árboles puede comprobarse. Decir que es «la mejor decisión» es un juicio de valor, es decir, una opinión.",
+     "context": "Lea estos dos enunciados:\n1. «El colegio sembró 15 árboles en la zona verde.»\n2. «Sembrar árboles es la mejor decisión que ha tomado el colegio.»"
+    },
+    {
+     "q": "¿Cuál es el problema principal de ese razonamiento?",
+     "options": [
+      "Concluye una causa a partir de una relación observada, sin descartar otras explicaciones.",
+      "No presenta ningún resultado de la prueba, por lo que no hay información que analizar.",
+      "Afirma que el club de ciencias perjudica los resultados de quienes participan."
+     ],
+     "answer": 0,
+     "explanation": "Que dos hechos aparezcan juntos no demuestra que uno cause el otro. El texto sí menciona resultados y no dice que el club perjudique a los estudiantes.",
+     "context": "Lea el siguiente texto:\n«Los estudiantes que participaron en el club de ciencias obtuvieron mejores resultados en la prueba. Por lo tanto, participar en el club es la causa de esos resultados.»"
+    },
+    {
+     "q": "¿Qué tipo de argumento emplea el autor para apoyar la tesis?",
+     "options": [
+      "Un argumento de analogía, porque compara el descanso con otra actividad distinta.",
+      "Un argumento de autoridad, porque cita a una persona con experiencia en el tema.",
+      "Un argumento que se basa solo en la opinión del autor, sin ninguna referencia externa."
+     ],
+     "answer": 1,
+     "explanation": "Apoyar la tesis con el criterio de alguien experto o experimentado en el asunto es un argumento de autoridad. No hay comparación con otra actividad, y sí hay una referencia externa.",
+     "context": "Lea el siguiente texto:\n«El descanso pedagógico debe durar más. Una docente con amplia experiencia en convivencia escolar sostiene que un descanso suficiente reduce los conflictos en el aula.»"
+    },
+    {
+     "q": "¿Qué función cumple el ejemplo?",
+     "options": [
+      "Contradice la afirmación inicial y propone dejar de separar los residuos.",
+      "Reemplaza la tesis por una definición de lo que es un recipiente rotulado.",
+      "Ilustra y apoya la afirmación de que separar los residuos facilita el reciclaje."
+     ],
+     "answer": 2,
+     "explanation": "El caso de cuarto grado sirve como evidencia concreta de la afirmación inicial. No la contradice ni la sustituye por una definición.",
+     "context": "Lea el siguiente texto:\n«Separar los residuos en el salón facilita el reciclaje. Por ejemplo, en cuarto grado, después de instalar tres recipientes rotulados, disminuyó la mezcla de papel con restos de comida.»"
+    },
+    {
+     "q": "¿Qué error de lectura cometió el estudiante?",
+     "options": [
+      "Generalizó más allá de lo que dice el texto, que se refiere solo a ciertos experimentos.",
+      "Repitió con exactitud la propuesta de la autora, sin cambiar su alcance.",
+      "Confundió un dato numérico, porque el texto presenta porcentajes de experimentos."
+     ],
+     "answer": 0,
+     "explanation": "El texto propone revisar experimentos con sustancias peligrosas y buscar alternativas seguras, no prohibir todos los experimentos. El estudiante amplió indebidamente la afirmación. El texto no presenta porcentajes.",
+     "context": "Un estudiante dice: «La autora pide prohibir todos los experimentos». El texto dice: «Conviene revisar los experimentos que usan sustancias peligrosas y reemplazarlos cuando exista una alternativa segura»."
+    },
+    {
+     "q": "¿Qué falla argumentativa se observa?",
+     "options": [
+      "Un argumento de autoridad, porque cita a un experto reconocido en simuladores.",
+      "Una definición precisa, porque explica qué es una habilidad experimental.",
+      "Una pendiente resbaladiza, porque supone una cadena de consecuencias extremas sin sustentarla."
+     ],
+     "answer": 2,
+     "explanation": "El texto encadena consecuencias cada vez más graves sin pruebas de que ocurran, lo cual corresponde a la pendiente resbaladiza. No cita expertos ni define el concepto.",
+     "context": "Lea el siguiente texto:\n«Si permitimos que los estudiantes usen simuladores, dejarán de hacer prácticas reales y terminarán sin ninguna habilidad experimental.»"
+    },
+    {
+     "q": "¿Cuál estrategia ayuda mejor a identificar la idea principal de un párrafo?",
+     "options": [
+      "Preguntarse qué afirma el párrafo sobre el tema y comprobar qué oración recoge esa afirmación.",
+      "Buscar el detalle más llamativo, aunque no resuma lo que dice el resto del párrafo.",
+      "Elegir la primera palabra del párrafo, porque allí siempre está la idea principal."
+     ],
+     "answer": 0,
+     "explanation": "La idea principal es lo más importante que se dice del tema y debe abarcar el sentido del párrafo. No depende de la primera palabra ni de un detalle aislado."
+    },
+    {
+     "q": "¿Cuál es la idea principal?",
+     "options": [
+      "El laboratorio cuenta con suficientes microscopios para todos los grupos.",
+      "La ventilación es el único aspecto que los estudiantes mencionan del laboratorio.",
+      "Las condiciones del laboratorio dificultan y alargan el desarrollo de las prácticas."
+     ],
+     "answer": 2,
+     "explanation": "El párrafo describe limitaciones del laboratorio y su efecto en la práctica. No dice que haya microscopios suficientes ni que la ventilación sea el único problema.",
+     "context": "Lea el siguiente texto:\n«El laboratorio tiene pocos microscopios, las mesas están deterioradas y falta ventilación. Por eso, varios grupos deben esperar turno y la práctica se alarga.»"
+    },
+    {
+     "q": "¿Qué rasgo tiene esa conclusión?",
+     "options": [
+      "Es una conclusión ponderada, porque reconoce distintos aspectos antes de orientar la decisión.",
+      "Es una conclusión ajena al texto, porque no se relaciona con los plaguicidas.",
+      "Es una conclusión que adopta una sola postura extrema y descarta cualquier otro aspecto."
+     ],
+     "answer": 0,
+     "explanation": "La conclusión integra ventajas y riesgos, por eso es ponderada. No se queda en un extremo ni se aparta del tema tratado.",
+     "context": "Un texto presenta ventajas y riesgos del uso de plaguicidas en una vereda y concluye que la decisión debe considerar la salud de las familias y la producción agrícola."
+    },
+    {
+     "q": "Para evaluar si está bien argumentado un texto que afirma «el trabajo en grupo siempre perjudica el aprendizaje», ¿qué debe revisar el lector?",
+     "options": [
+      "Si el autor menciona la palabra «aprendizaje», porque nombrarla demuestra el argumento.",
+      "Si el texto usa palabras largas, porque la extensión de las palabras garantiza la validez.",
+      "Si las razones sostienen una afirmación tan absoluta y si se consideran casos o evidencias en contra."
+     ],
+     "answer": 2,
+     "explanation": "Una afirmación absoluta exige razones suficientes y debe contrastarse con posibles contraejemplos. La longitud de las palabras o la sola mención de un término no prueban la solidez del argumento."
+    },
+    {
+     "q": "¿Qué se puede inferir?",
+     "options": [
+      "El escritorio estaba vacío y nadie había usado ese espacio recientemente.",
+      "Es probable que alguien haya trabajado durante la noche o desde muy temprano corrigiendo informes.",
+      "Los informes ya estaban completamente corregidos y archivados."
+     ],
+     "answer": 1,
+     "explanation": "Los informes a medio corregir, el café frío y la luz encendida al amanecer sugieren una jornada de trabajo prolongada. El texto no indica que el escritorio estuviera vacío ni que los informes estuvieran terminados.",
+     "context": "Lea el siguiente texto:\n«Sobre el escritorio había informes a medio corregir, una taza de café frío y la luz encendida, aunque ya había amanecido.»"
+    },
+    {
+     "q": "¿Qué tipo de argumento usa el autor para apoyar la tesis?",
+     "options": [
+      "Un argumento basado en datos, porque usa el registro del año sobre el tiempo de lectura.",
+      "Un argumento de analogía, porque compara la biblioteca con un laboratorio.",
+      "Un argumento de autoridad, porque cita a un especialista externo en bibliotecas."
+     ],
+     "answer": 0,
+     "explanation": "El registro del año aporta un dato que apoya la tesis del préstamo a casa. No se cita a un especialista ni se establece una comparación con otro espacio.",
+     "context": "Lea el siguiente texto:\n«La biblioteca escolar debe prestar libros para llevar a casa. El registro del año muestra que muchos estudiantes solo pueden leer en la biblioteca durante el descanso, que dura veinte minutos.»"
+    },
+    {
+     "q": "¿Qué postura defiende el autor?",
+     "options": [
+      "Que la escritura a mano debe eliminarse porque los cuadernos digitales siempre son mejores.",
+      "Que los cuadernos digitales pueden ser útiles, aunque no sustituyen la escritura a mano para organizar las ideas con calma.",
+      "Que los cuadernos digitales deben prohibirse porque nunca aportan al aprendizaje."
+     ],
+     "answer": 1,
+     "explanation": "El autor reconoce una utilidad de los cuadernos digitales, pero sostiene que no reemplazan la escritura a mano para organizar ideas con calma. No propone prohibirlos ni eliminar la escritura a mano.",
+     "context": "Lea el siguiente texto:\n«El uso de cuadernos digitales puede ser útil, pero no reemplaza la escritura a mano cuando el propósito es que los estudiantes organicen sus propias ideas con calma.»"
+    }
+   ]
+  }
+ ]
+}
