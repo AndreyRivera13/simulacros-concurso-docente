@@ -1,0 +1,423 @@
+{
+ "version": "B",
+ "date": "2027-01-01",
+ "n": 48,
+ "kind": "estudio",
+ "difficulty": "Intermedio-alto",
+ "topics": [
+  {
+   "id": "energia-fuentes-transformacion-y-uso-eficiente-v2",
+   "title": "Energía: fuentes, transformación y uso eficiente (2.ª vuelta)",
+   "track": "Disciplinar: Tecnología e Informática",
+   "questions": [
+    {
+     "q": "Un panel solar carga una batería que luego enciende un LED. ¿Qué secuencia de transformaciones ocurre?",
+     "options": [
+      "La batería transforma energía sonora en energía mecánica, y el panel produce calor a partir del sonido.",
+      "La luz se transforma en energía eléctrica, la batería la almacena como energía química y el LED la convierte en luz.",
+      "El panel convierte energía eléctrica en luz, y el LED convierte la luz en energía nuclear."
+     ],
+     "answer": 1,
+     "explanation": "El panel fotovoltaico convierte energía radiante en eléctrica; la batería la guarda como energía química y el LED la transforma otra vez en luz. Parte de la energía se disipa como calor."
+    },
+    {
+     "q": "¿Cuál de estas fuentes de energía es no renovable?",
+     "options": [
+      "El gas natural, porque se forma en procesos geológicos mucho más lentos que su consumo.",
+      "La biomasa, porque toda materia orgánica se considera un combustible fósil.",
+      "La energía eólica, porque el viento deja de existir después de mover un aerogenerador."
+     ],
+     "answer": 0,
+     "explanation": "El gas natural es un combustible fósil y no se renueva a escala humana. El viento es renovable, y la biomasa se considera renovable si su aprovechamiento permite regenerarla."
+    },
+    {
+     "q": "Un bombillo LED de 10 W y uno incandescente de 60 W iluminan de forma similar. Si ambos permanecen encendidos 5 horas, ¿cuánta energía consume cada uno?",
+     "options": [
+      "El LED consume 0,05 kWh y el incandescente 0,30 kWh.",
+      "Ambos consumen 0,50 kWh, porque el tiempo de uso es el mismo.",
+      "El LED consume 0,30 kWh y el incandescente 0,05 kWh."
+     ],
+     "answer": 0,
+     "explanation": "La energía en kWh es la potencia en kW multiplicada por las horas. El LED usa 0,01 × 5 = 0,05 kWh y el incandescente 0,06 × 5 = 0,30 kWh."
+    },
+    {
+     "q": "Una nevera de 150 W funciona el equivalente a 8 horas diarias durante 30 días. ¿Cuál es su consumo en ese periodo?",
+     "options": [
+      "1,2 kWh",
+      "360 kWh",
+      "36 kWh"
+     ],
+     "answer": 2,
+     "explanation": "150 W son 0,15 kW. Entonces 0,15 × 8 × 30 = 36 kWh. Olvidar pasar los vatios a kilovatios produce 360 kWh."
+    },
+    {
+     "q": "¿Qué mide un kilovatio-hora?",
+     "options": [
+      "La potencia instantánea de un aparato, igual que el vatio.",
+      "La eficiencia de un aparato, expresada como porcentaje de energía útil.",
+      "La energía consumida o producida, equivalente a una potencia de un kilovatio durante una hora."
+     ],
+     "answer": 2,
+     "explanation": "El kilovatio-hora es una unidad de energía. El vatio y el kilovatio miden potencia, y la eficiencia se expresa como proporción o porcentaje."
+    },
+    {
+     "q": "En una hidroeléctrica, ¿qué transformación principal ocurre en el generador?",
+     "options": [
+      "La energía mecánica de la turbina se transforma en energía eléctrica.",
+      "La energía eléctrica se transforma en energía química del agua.",
+      "La energía nuclear del agua se transforma en energía luminosa."
+     ],
+     "answer": 0,
+     "explanation": "El agua mueve la turbina y el generador convierte ese movimiento en electricidad. No se trata de una transformación nuclear ni de producir luz."
+    },
+    {
+     "q": "¿Cuál afirmación sobre la generación eléctrica en Colombia es coherente con el estudio del área?",
+     "options": [
+      "Colombia no usa fuentes renovables, porque toda su electricidad depende del carbón.",
+      "Una parte importante de la electricidad se genera en hidroeléctricas, y han crecido fuentes como la solar y la eólica.",
+      "Casi toda la electricidad proviene de centrales nucleares, y la hidroeléctrica es marginal."
+     ],
+     "answer": 1,
+     "explanation": "La hidroelectricidad tiene un peso alto en la matriz eléctrica colombiana, y la solar y la eólica han ganado participación. No es cierto que predomine la energía nuclear ni que no haya renovables."
+    },
+    {
+     "q": "Un cargador queda conectado aunque el celular ya no esté conectado a él. ¿Qué fenómeno ilustra?",
+     "options": [
+      "Un aumento de la eficiencia, porque el cargador aprovecha mejor la energía cuando no carga.",
+      "El consumo en espera, que gasta energía sin un uso útil del aparato.",
+      "La generación de energía renovable, porque el cargador produce electricidad en reposo."
+     ],
+     "answer": 1,
+     "explanation": "Los equipos en espera pueden seguir consumiendo energía. Eso reduce el uso eficiente, no lo mejora, y el cargador no genera energía."
+    },
+    {
+     "q": "La eficiencia de un motor es 80 %. Si consume 500 J de energía eléctrica, ¿cuánta energía útil entrega?",
+     "options": [
+      "400 J",
+      "625 J",
+      "80 J"
+     ],
+     "answer": 0,
+     "explanation": "La energía útil es el 80 % de 500 J, es decir, 400 J. El 80 no es una cantidad de julios, y 625 J superaría la energía consumida."
+    },
+    {
+     "q": "¿Por qué se dice que la energía no se destruye, aunque un aparato parezca gastarla?",
+     "options": [
+      "Porque se transforma en otras formas, y parte se disipa como calor menos aprovechable.",
+      "Porque cada aparato crea energía nueva a partir de la nada mientras funciona.",
+      "Porque la energía desaparece por completo cuando el aparato se apaga."
+     ],
+     "answer": 0,
+     "explanation": "La energía se conserva: cambia de forma. En los aparatos reales una parte termina como calor que ya no se aprovecha igual."
+    },
+    {
+     "q": "Un proyecto escolar construye un pequeño aerogenerador con un motor que actúa como generador. ¿Qué conversión se busca?",
+     "options": [
+      "Energía nuclear en energía sonora de las aspas.",
+      "Energía eléctrica en energía química del viento.",
+      "Energía cinética del viento en energía eléctrica."
+     ],
+     "answer": 2,
+     "explanation": "El viento hace girar el sistema y el generador produce electricidad. El objetivo no es convertir electricidad en viento ni energía nuclear."
+    },
+    {
+     "q": "¿Cuál es el orden de la cadena de la energía eléctrica desde la generación hasta el usuario?",
+     "options": [
+      "Distribución, consumo, transmisión y generación.",
+      "Generación, transmisión en alta tensión, distribución y consumo.",
+      "Consumo, distribución, generación y transmisión."
+     ],
+     "answer": 1,
+     "explanation": "La electricidad se genera, se transmite a alta tensión, se distribuye y llega al consumo. Invertir ese orden no describe la cadena."
+    },
+    {
+     "q": "En una zona no interconectada, una comunidad usa plantas diésel. ¿Qué alternativa renovable se estudia con frecuencia para esos lugares?",
+     "options": [
+      "Sistemas solares fotovoltaicos, que pueden operar sin conectarse a la red nacional.",
+      "Centrales nucleares portátiles, porque son la fuente renovable más común en zonas aisladas.",
+      "Aumentar el uso de carbón, porque el carbón es una fuente renovable de bajo impacto."
+     ],
+     "answer": 0,
+     "explanation": "En zonas no interconectadas se usan con frecuencia soluciones solares. La energía nuclear y el carbón no son renovables."
+    },
+    {
+     "q": "Un calentador eléctrico transforma la energía eléctrica principalmente en:",
+     "options": [
+      "Energía nuclear.",
+      "Energía química almacenada en el agua.",
+      "Energía térmica."
+     ],
+     "answer": 2,
+     "explanation": "El calentador convierte electricidad en calor. No produce energía nuclear ni almacena la energía como reacción química del agua."
+    },
+    {
+     "q": "Dos bombillos entregan una iluminación parecida. El primero convierte el 15 % de la energía en luz y el segundo el 40 %. ¿Cuál es más eficiente para iluminar?",
+     "options": [
+      "El primero, porque un porcentaje menor indica que pierde menos energía en forma de calor.",
+      "El segundo, porque aprovecha una mayor proporción de la energía consumida como luz.",
+      "Los dos, porque la eficiencia no depende de la energía útil obtenida."
+     ],
+     "answer": 1,
+     "explanation": "La eficiencia compara la energía útil con la consumida. Un 40 % convertido en luz es más eficiente que un 15 %."
+    },
+    {
+     "q": "¿Qué aprovecha la energía geotérmica?",
+     "options": [
+      "El calor interno de la Tierra.",
+      "La luz del Sol almacenada en el carbón.",
+      "El movimiento de las mareas en la costa."
+     ],
+     "answer": 0,
+     "explanation": "La geotermia usa el calor del interior terrestre. El carbón es un combustible fósil y las mareas corresponden a la energía mareomotriz."
+    },
+    {
+     "q": "Un estudiante confunde potencia y energía. ¿Cuál ejemplo aclara la diferencia?",
+     "options": [
+      "La potencia y la energía son lo mismo, y ambas se miden siempre en kWh.",
+      "La potencia indica la rapidez con que se usa o transforma la energía; la energía acumulada en el tiempo se expresa, por ejemplo, en kWh.",
+      "La energía es solo la potencia de los aparatos apagados, y se mide en vatios."
+     ],
+     "answer": 1,
+     "explanation": "La potencia se mide en vatios y la energía, entre otras unidades, en kWh. No son la misma magnitud."
+    },
+    {
+     "q": "En un aula se propone una auditoría energética. ¿Cuál acción corresponde mejor al uso eficiente?",
+     "options": [
+      "Cambiar todos los LED por bombillos incandescentes, porque estos producen más calor.",
+      "Dejar luces y computadores encendidos todo el día para que no se dañen al apagarlos.",
+      "Medir consumos, apagar equipos en desuso, aprovechar la luz natural y preferir equipos más eficientes."
+     ],
+     "answer": 2,
+     "explanation": "El uso eficiente reduce consumos innecesarios y mejora el aprovechamiento. Dejar equipos encendidos o volver a bombillos que disipan más calor va en sentido contrario."
+    },
+    {
+     "q": "¿Cuándo se considera renovable la biomasa?",
+     "options": [
+      "Cuando proviene únicamente del petróleo, porque el petróleo se renueva cada año.",
+      "Cuando no puede transformarse en calor ni en electricidad.",
+      "Cuando proviene de materia orgánica que puede regenerarse, aunque su uso también debe gestionarse para no agotar el recurso."
+     ],
+     "answer": 2,
+     "explanation": "La biomasa es renovable si el recurso orgánico puede regenerarse, pero un uso excesivo puede agotarlo. El petróleo no se renueva a escala humana."
+    },
+    {
+     "q": "Un motor recibe 200 J y entrega 120 J de energía mecánica útil. ¿Cuál es su eficiencia?",
+     "options": [
+      "40 %",
+      "60 %",
+      "80 %"
+     ],
+     "answer": 1,
+     "explanation": "La eficiencia es 120/200 × 100 = 60 %. El 40 % sería la proporción que no se entrega como energía mecánica útil."
+    }
+   ]
+  },
+  {
+   "id": "ley-715-de-2001-competencias-y-funciones-del-rec-v2",
+   "title": "Ley 715 de 2001: competencias y funciones del rector (2.ª vuelta)",
+   "track": "Leyes y conocimiento general del concurso",
+   "questions": [
+    {
+     "q": "¿Qué organiza principalmente la Ley 715 de 2001?",
+     "options": [
+      "El régimen disciplinario exclusivo de los estudiantes, sin relación con los recursos del sector.",
+      "La distribución de competencias entre la Nación y las entidades territoriales y los recursos del Sistema General de Participaciones.",
+      "La creación de las universidades privadas y la fijación de sus matrículas."
+     ],
+     "answer": 1,
+     "explanation": "La Ley 715 distribuye competencias y organiza los recursos del Sistema General de Participaciones para educación y salud. No es un código disciplinario estudiantil ni una norma de matrículas universitarias."
+    },
+    {
+     "q": "¿Cuál es una competencia de la Nación en educación según la Ley 715?",
+     "options": [
+      "Nombrar directamente a todos los docentes de cada institución, sin intervención de las entidades territoriales.",
+      "Evaluar cada año el desempeño de los docentes de un colegio, función propia del rector.",
+      "Formular políticas, regular la prestación del servicio y distribuir los recursos del Sistema General de Participaciones."
+     ],
+     "answer": 2,
+     "explanation": "La Nación formula políticas, regula y distribuye recursos. La administración de la planta corresponde a las entidades territoriales certificadas, y la evaluación anual de desempeño corresponde al rector o director."
+    },
+    {
+     "q": "Un municipio tiene menos de cien mil habitantes y no está certificado. ¿Quién administra la prestación del servicio educativo oficial en ese municipio?",
+     "options": [
+      "El consejo de padres, porque asume la planta docente cuando el municipio no está certificado.",
+      "El rector de cada sede, porque los municipios pequeños no tienen autoridad educativa.",
+      "El departamento, como entidad territorial certificada de la que depende ese municipio."
+     ],
+     "answer": 2,
+     "explanation": "Los municipios no certificados dependen del departamento, que administra la planta y el servicio. Ni el rector ni el consejo de padres asumen esa competencia territorial."
+    },
+    {
+     "q": "¿Qué distingue a una institución educativa de un centro educativo, según la Ley 715?",
+     "options": [
+      "La institución educativa ofrece como mínimo un grado de preescolar y los nueve de básica, y puede ofrecer la media; el centro educativo no ofrece el ciclo completo y debe asociarse.",
+      "La institución educativa solo ofrece educación media, y el centro educativo solo ofrece preescolar.",
+      "El centro educativo es siempre privado, y la institución educativa es siempre oficial."
+     ],
+     "answer": 0,
+     "explanation": "La institución educativa cubre como mínimo preescolar y los nueve grados de básica. El centro educativo no ofrece todos esos grados y debe asociarse para completar el ciclo. La diferencia no es entre oficial y privado."
+    },
+    {
+     "q": "¿Quién realiza la evaluación anual de desempeño de los docentes de una institución?",
+     "options": [
+      "El personero estudiantil, como representante de los estudiantes.",
+      "El rector o director rural de la institución.",
+      "El Ministerio de Educación, de manera directa sobre cada docente de aula."
+     ],
+     "answer": 1,
+     "explanation": "Entre las funciones del rector o director está realizar la evaluación anual del desempeño de docentes, directivos y administrativos a su cargo."
+    },
+    {
+     "q": "El rector debe dirigir la preparación del PEI. ¿Con quién lo hace?",
+     "options": [
+      "Con la participación de los distintos actores de la comunidad educativa.",
+      "Únicamente con el consejo de estudiantes, que reemplaza a los demás órganos.",
+      "Solo con la secretaría de educación, sin participación de docentes ni familias."
+     ],
+     "answer": 0,
+     "explanation": "El rector dirige la preparación del Proyecto Educativo Institucional con la participación de la comunidad educativa, no de un solo actor."
+    },
+    {
+     "q": "¿Qué consejos preside el rector según sus funciones en la Ley 715?",
+     "options": [
+      "Únicamente el comité de convivencia del municipio.",
+      "El consejo directivo y el consejo académico.",
+      "El consejo de padres y la junta de acción comunal del barrio."
+     ],
+     "answer": 1,
+     "explanation": "El rector preside el consejo directivo y el consejo académico, y coordina los órganos del gobierno escolar."
+    },
+    {
+     "q": "Un docente solicita traslado a otro establecimiento del mismo departamento no certificado. ¿A quién corresponde decidir sobre la planta?",
+     "options": [
+      "A la secretaría de educación departamental, porque el departamento es la entidad territorial certificada.",
+      "Al Ministerio de Educación, porque nombra y traslada a todos los docentes del país.",
+      "Al rector de origen, porque puede trasladar docentes a cualquier municipio."
+     ],
+     "answer": 0,
+     "explanation": "La administración de la planta, incluidos los traslados, corresponde a la entidad territorial certificada. El rector no traslada docentes entre municipios y el Ministerio no hace esos nombramientos de manera directa."
+    },
+    {
+     "q": "¿Cuál función del rector se relaciona con la organización del trabajo docente?",
+     "options": [
+      "Distribuir las asignaciones académicas y demás funciones de docentes, directivos y administrativos a su cargo.",
+      "Fijar el salario nacional de los docentes, competencia que no corresponde al establecimiento.",
+      "Expedir la ley anual de presupuesto del Sistema General de Participaciones."
+     ],
+     "answer": 0,
+     "explanation": "El rector distribuye las asignaciones académicas y demás funciones del personal a su cargo. No fija el salario nacional ni expide la ley de presupuesto."
+    },
+    {
+     "q": "El rector administra el Fondo de Servicios Educativos. ¿Qué implica esa función?",
+     "options": [
+      "Trasladar el fondo al consejo estudiantil, que es el único ordenador del gasto escolar.",
+      "Manejar los recursos del fondo de la institución conforme a las normas, y rendir cuentas de su administración.",
+      "Entregar el fondo a cada docente para que lo use sin registro institucional."
+     ],
+     "answer": 1,
+     "explanation": "La Ley 715 asigna al rector la administración del Fondo de Servicios Educativos, con sujeción a las normas. No es un recurso de libre disposición individual ni del consejo estudiantil."
+    },
+    {
+     "q": "¿Qué debe hacer el rector respecto del cumplimiento de funciones del personal?",
+     "options": [
+      "Delegar ese control exclusivamente en los estudiantes, sin informar a la entidad territorial.",
+      "Controlar el cumplimiento de las funciones de docentes y administrativos y reportar novedades e irregularidades a la secretaría de educación.",
+      "Abstenerse de intervenir, porque el control del personal corresponde solo al Ministerio."
+     ],
+     "answer": 1,
+     "explanation": "El rector controla el cumplimiento de funciones del personal y reporta novedades e irregularidades a la secretaría de educación correspondiente."
+    },
+    {
+     "q": "Una institución oficial necesita saber quién dirige, planifica y administra la planta docente en su territorio certificado. ¿Cuál es la respuesta adecuada?",
+     "options": [
+      "Cada familia, mediante el pago de derechos académicos.",
+      "La entidad territorial certificada: departamento, distrito o municipio certificado.",
+      "El consejo académico, que nombra la planta de todo el departamento."
+     ],
+     "answer": 1,
+     "explanation": "Las entidades territoriales certificadas dirigen, planifican y prestan el servicio, y administran la planta. Las familias y el consejo académico no nombran esa planta."
+    },
+    {
+     "q": "¿Cuál afirmación sobre el nombramiento de docentes oficiales es correcta en el marco de la Ley 715?",
+     "options": [
+      "Lo realiza el rector, quien puede nombrar docentes de carrera sin la entidad territorial.",
+      "Lo realiza el consejo directivo, que expide el nombramiento en propiedad.",
+      "Lo realiza la entidad territorial certificada, de acuerdo con las reglas de carrera y la lista de elegibles, y no el Ministerio de Educación de forma directa."
+     ],
+     "answer": 2,
+     "explanation": "La planta docente la administra la entidad territorial certificada. El rector y el consejo directivo no expiden el nombramiento en carrera."
+    },
+    {
+     "q": "El rector rinde un informe al consejo directivo. ¿Cuál periodicidad mínima señala la Ley 715?",
+     "options": [
+      "Al menos cada seis meses.",
+      "Cada semana, como único informe obligatorio.",
+      "Solo una vez al terminar su periodo de cuatro años."
+     ],
+     "answer": 0,
+     "explanation": "Entre las funciones del rector está rendir un informe al consejo directivo al menos cada seis meses."
+    },
+    {
+     "q": "¿Qué papel tiene el rector frente a la representación del establecimiento?",
+     "options": [
+      "Representar únicamente a la empresa que presta el servicio de aseo.",
+      "Representar a la Nación en la distribución nacional del Sistema General de Participaciones.",
+      "Representar a la institución ante las autoridades educativas y la comunidad escolar."
+     ],
+     "answer": 2,
+     "explanation": "El rector representa el establecimiento ante las autoridades educativas y la comunidad escolar. La distribución nacional de recursos corresponde a la Nación."
+    },
+    {
+     "q": "¿A qué se destinan los recursos del Sistema General de Participaciones para educación?",
+     "options": [
+      "A pagar exclusivamente las matrículas de universidades privadas.",
+      "A reemplazar el presupuesto de defensa nacional.",
+      "A financiar la prestación del servicio educativo a cargo de las entidades territoriales, según las reglas de distribución."
+     ],
+     "answer": 2,
+     "explanation": "El Sistema General de Participaciones financia, entre otros, el servicio educativo que prestan las entidades territoriales. No está destinado a matrículas privadas ni a defensa."
+    },
+    {
+     "q": "Un rector formula el plan anual de acción y el plan de mejoramiento. ¿Qué sentido tiene esa función?",
+     "options": [
+      "Orientar y dirigir la ejecución de acciones para mejorar la calidad del servicio en la institución.",
+      "Entregar la planeación institucional a un proveedor externo, sin seguimiento del rector.",
+      "Sustituir el PEI por un documento personal que no se relaciona con la calidad."
+     ],
+     "answer": 0,
+     "explanation": "Formular planes anuales de acción y de mejoramiento de calidad, y dirigir su ejecución, es una función del rector orientada a la calidad del servicio."
+    },
+    {
+     "q": "¿Puede el rector imponer sanciones disciplinarias?",
+     "options": [
+      "Sí, las propias del sistema de control interno disciplinario, de conformidad con las normas vigentes.",
+      "Sí, pero únicamente sanciones penales, como la privación de la libertad.",
+      "No, porque solo los estudiantes pueden sancionar a los docentes."
+     ],
+     "answer": 0,
+     "explanation": "El rector puede imponer las sanciones disciplinarias propias del sistema de control interno disciplinario, según las normas vigentes. Eso no equivale a imponer penas penales."
+    },
+    {
+     "q": "¿Qué información debe publicar el rector para los padres de familia, según sus funciones?",
+     "options": [
+      "Las claves de acceso a los sistemas de la secretaría de educación.",
+      "El listado de salarios de todos los servidores del departamento, cada día.",
+      "Una vez al semestre, los docentes a cargo de cada asignatura, los horarios y la carga docente."
+     ],
+     "answer": 2,
+     "explanation": "El rector debe publicar una vez al semestre y comunicar por escrito a los padres los docentes a cargo de cada asignatura, los horarios y la carga docente."
+    },
+    {
+     "q": "El consejo académico propone ajustes curriculares y el consejo directivo adopta decisiones de gobierno escolar. ¿Cuál es el papel del rector?",
+     "options": [
+      "Abstenerse de participar, porque la presidencia corresponde al personero.",
+      "Presidir ambos consejos y coordinar los órganos del gobierno escolar.",
+      "Disolver ambos consejos, porque la Ley 715 elimina el gobierno escolar."
+     ],
+     "answer": 1,
+     "explanation": "El rector preside el consejo directivo y el consejo académico y coordina los órganos del gobierno escolar. No los disuelve ni cede esa presidencia al personero."
+    }
+   ]
+  }
+ ]
+}

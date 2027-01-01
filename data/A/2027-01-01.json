@@ -1,0 +1,423 @@
+{
+ "version": "A",
+ "date": "2027-01-01",
+ "n": 48,
+ "kind": "estudio",
+ "difficulty": "Intermedio-alto",
+ "topics": [
+  {
+   "id": "celula-estructura-organelos-y-transporte-de-memb-v2",
+   "title": "Célula: estructura, organelos y transporte de membrana (2.ª vuelta)",
+   "track": "Disciplinar: Ciencias Naturales y Ed. Ambiental",
+   "questions": [
+    {
+     "q": "En una práctica se comparan bacterias del yogur y células de la hoja de elodea. ¿Qué rasgo permite clasificar a las bacterias como procariotas?",
+     "options": [
+      "Carecen por completo de ribosomas, por lo que no pueden fabricar proteínas.",
+      "Tienen cloroplastos, pero no mitocondrias, porque obtienen energía solo de la luz.",
+      "Su material genético está en el nucleoide, sin una envoltura nuclear que lo separe del citoplasma."
+     ],
+     "answer": 2,
+     "explanation": "Las procariotas no tienen núcleo delimitado por membrana; su ADN se ubica en el nucleoide. Sí poseen ribosomas, y las bacterias del yogur no realizan fotosíntesis en cloroplastos."
+    },
+    {
+     "q": "Un grupo observa que las células de la raíz de una planta tienen pared celular, pero no cloroplastos. ¿Qué conclusión es correcta?",
+     "options": [
+      "Son células vegetales eucariotas: la pared de celulosa no implica que todas tengan cloroplastos.",
+      "Son células animales, porque solo estas carecen de cloroplastos y tienen pared celular.",
+      "Son procariotas, porque una célula vegetal sin cloroplastos no puede tener núcleo."
+     ],
+     "answer": 0,
+     "explanation": "Las células de la raíz son eucariotas vegetales aunque no fotosinteticen. La pared de celulosa es propia de vegetales, no de animales, y las procariotas no tienen núcleo verdadero."
+    },
+    {
+     "q": "Una célula animal incorpora líquido extracelular formando pequeñas vesículas. ¿Qué proceso de transporte ocurre?",
+     "options": [
+      "Exocitosis, porque las vesículas expulsan el contenido hacia el exterior.",
+      "Ósmosis, porque el agua atraviesa la membrana sin formar vesículas.",
+      "Pinocitosis, un tipo de endocitosis que introduce líquido y solutos disueltos."
+     ],
+     "answer": 2,
+     "explanation": "La pinocitosis es endocitosis de líquidos. La exocitosis saca material y la ósmosis es el paso de agua a través de la membrana, sin vesículas."
+    },
+    {
+     "q": "Se colocan tiras de papa en tres soluciones: agua destilada, solución salina concentrada y una solución con la misma concentración de solutos que el tejido. ¿En cuál medio la papa gana masa por entrada de agua?",
+     "options": [
+      "En agua destilada, un medio hipotónico respecto al interior de las células.",
+      "En la solución salina concentrada, porque la sal empuja el agua hacia el interior.",
+      "En la solución de igual concentración, porque allí el agua entra y sale con mayor velocidad neta."
+     ],
+     "answer": 0,
+     "explanation": "En un medio hipotónico el agua entra a la célula por ósmosis y la papa aumenta de masa. En el hipertónico pierde agua, y en el isotónico no hay flujo neto."
+    },
+    {
+     "q": "Al microscopio, unas células vegetales en solución salina concentrada muestran el citoplasma retraído y separado de la pared. ¿Cómo se llama ese fenómeno?",
+     "options": [
+      "Citólisis, porque la pared celular se rompe al entrar demasiada agua.",
+      "Turgencia, causada por la entrada de agua que presiona la pared celular.",
+      "Plasmólisis, causada por la salida de agua en un medio hipertónico."
+     ],
+     "answer": 2,
+     "explanation": "En medio hipertónico la célula vegetal pierde agua y la membrana se separa de la pared: plasmólisis. La turgencia ocurre cuando entra agua, y la pared evita que la célula vegetal estalle como un glóbulo rojo."
+    },
+    {
+     "q": "¿Por qué la glucosa puede entrar a muchas células aunque no atraviese libremente la bicapa de fosfolípidos?",
+     "options": [
+      "Porque proteínas transportadoras facilitan su paso a favor del gradiente, sin gasto de ATP.",
+      "Porque la bomba sodio-potasio la introduce siempre en contra de su gradiente, gastando ATP.",
+      "Porque la glucosa es una molécula pequeña y no polar que cruza la bicapa por difusión simple."
+     ],
+     "answer": 0,
+     "explanation": "La glucosa suele entrar por difusión facilitada, un transporte pasivo mediado por proteínas. No cruza bien la bicapa por difusión simple, y no todo su ingreso depende de la bomba sodio-potasio."
+    },
+    {
+     "q": "En el laboratorio se tiñen células y se observa una red de sacos aplanados con ribosomas adheridos. ¿Qué organelo es y cuál es su función principal?",
+     "options": [
+      "El retículo endoplasmático liso, que sintetiza proteínas porque tiene ribosomas en su superficie.",
+      "El retículo endoplasmático rugoso, que participa en la síntesis y el transporte de proteínas.",
+      "El aparato de Golgi, que fabrica el ATP necesario para unir los aminoácidos."
+     ],
+     "answer": 1,
+     "explanation": "Los ribosomas adheridos identifican al retículo rugoso, asociado a proteínas. El liso no tiene ribosomas y se relaciona con lípidos y detoxificación; el Golgi modifica y empaca, pero no produce el ATP."
+    },
+    {
+     "q": "Una célula hepática expuesta a sustancias tóxicas aumenta la cantidad de retículo endoplasmático liso. ¿Qué explica ese cambio?",
+     "options": [
+      "El retículo liso es el único organelo que digiere partículas mediante enzimas hidrolíticas.",
+      "El retículo liso participa en la detoxificación y en la síntesis de lípidos.",
+      "El retículo liso almacena el ADN y controla la división de la célula hepática."
+     ],
+     "answer": 1,
+     "explanation": "El retículo liso interviene en detoxificación y síntesis de lípidos. La digestión de partículas corresponde sobre todo a lisosomas, y el ADN está en el núcleo."
+    },
+    {
+     "q": "¿Qué diferencia funcional hay entre un lisosoma y un peroxisoma en una célula eucariota?",
+     "options": [
+      "El lisosoma degrada macromoléculas y material incorporado; el peroxisoma participa en reacciones oxidativas, como la degradación de peróxido de hidrógeno.",
+      "El lisosoma organiza el huso mitótico y el peroxisoma sintetiza todas las proteínas.",
+      "El lisosoma realiza la fotosíntesis y el peroxisoma almacena el agua de la célula vegetal."
+     ],
+     "answer": 0,
+     "explanation": "Los lisosomas contienen enzimas hidrolíticas para digestión celular. Los peroxisomas tienen enzimas oxidativas, incluida la catalasa. Ninguno fotosintetiza ni organiza el huso."
+    },
+    {
+     "q": "Los glóbulos rojos se colocan en una solución isotónica. ¿Qué se espera observar?",
+     "options": [
+      "Permanecen con su forma habitual, porque no hay un flujo neto de agua a través de la membrana.",
+      "Se arrugan, porque el medio isotónico tiene más solutos que el citoplasma.",
+      "Se hinchan y estallan, porque el medio isotónico tiene menos solutos que el interior celular."
+     ],
+     "answer": 0,
+     "explanation": "En un medio isotónico las concentraciones se equilibran y no hay ganancia ni pérdida neta de agua. La hinchazón corresponde a un medio hipotónico y el arrugamiento a uno hipertónico."
+    },
+    {
+     "q": "Una neurona mantiene más sodio fuera que dentro gracias a un transporte que consume ATP. Si se bloquea ese gasto de energía, ¿qué ocurre con ese transporte?",
+     "options": [
+      "Continúa igual, porque todo paso de iones por la membrana es difusión simple.",
+      "Se detiene el transporte activo que mueve esos iones contra su gradiente.",
+      "Se invierte y la célula empieza a fabricar sodio a partir de potasio."
+     ],
+     "answer": 1,
+     "explanation": "Mantener el gradiente de sodio requiere transporte activo con ATP. La difusión simple no mueve sustancias contra el gradiente, y la célula no convierte un ion en otro."
+    },
+    {
+     "q": "¿Cuál afirmación sobre la membrana plasmática es correcta según el modelo de mosaico fluido?",
+     "options": [
+      "Es una sola capa de proteínas que rodea a los lípidos, sin permitir el paso de sustancias.",
+      "Es una bicapa de fosfolípidos con proteínas que pueden desplazarse lateralmente.",
+      "Es una pared rígida de celulosa que impide cualquier movimiento de lípidos y proteínas."
+     ],
+     "answer": 1,
+     "explanation": "El modelo de mosaico fluido describe una bicapa lipídica con proteínas móviles. La pared de celulosa es otra estructura, externa en vegetales, y la membrana no es una capa única de proteínas."
+    },
+    {
+     "q": "Las células del intestino liberan enzimas digestivas hacia el exterior mediante vesículas que se fusionan con la membrana. ¿Qué proceso es?",
+     "options": [
+      "Difusión facilitada, que mueve enzimas por canales sin formar vesículas.",
+      "Fagocitosis, que introduce partículas sólidas grandes al interior celular.",
+      "Exocitosis, que expulsa el contenido de vesículas al medio extracelular."
+     ],
+     "answer": 2,
+     "explanation": "La exocitosis libera material cuando una vesícula se fusiona con la membrana. La fagocitosis es entrada de partículas, y la difusión facilitada usa proteínas de membrana, no vesículas."
+    },
+    {
+     "q": "¿Qué estructura permite el intercambio de sustancias entre el núcleo y el citoplasma?",
+     "options": [
+      "Los poros de la envoltura nuclear, por donde pasan ARN y proteínas.",
+      "La pared celular, que rodea al núcleo de todas las células eucariotas.",
+      "Los centriolos, que forman canales permanentes entre el núcleo y las mitocondrias."
+     ],
+     "answer": 0,
+     "explanation": "La envoltura nuclear tiene poros que regulan el paso de moléculas entre núcleo y citoplasma. La pared celular está en el exterior de vegetales, y los centriolos participan en la organización del huso."
+    },
+    {
+     "q": "Un estudiante dice que las bacterias no tienen ribosomas porque son procariotas. ¿Cuál corrección es adecuada?",
+     "options": [
+      "Las bacterias sí tienen ribosomas, aunque sean más pequeños que los de las eucariotas, y en ellos sintetizan proteínas.",
+      "Las bacterias no tienen ribosomas, pero sí un núcleo con nucléolo donde fabrican proteínas.",
+      "Las bacterias fabrican proteínas solo en el aparato de Golgi, organelo exclusivo de las procariotas."
+     ],
+     "answer": 0,
+     "explanation": "Toda célula tiene ribosomas. Las procariotas carecen de núcleo membranoso y de organelos como el Golgi."
+    },
+    {
+     "q": "En una célula vegetal, ¿dónde se realiza la respiración celular que produce la mayor parte del ATP?",
+     "options": [
+      "Solo en los cloroplastos, porque la mitocondria es exclusiva de las células animales.",
+      "En la vacuola central, que reemplaza a la mitocondria cuando la célula tiene pared.",
+      "En las mitocondrias, que también están presentes en las células vegetales."
+     ],
+     "answer": 2,
+     "explanation": "Las plantas tienen mitocondrias y respiran. Los cloroplastos realizan fotosíntesis, y la vacuola almacena agua y sustancias, pero no sustituye a la mitocondria."
+    },
+    {
+     "q": "¿Cuál es una función del citoesqueleto en la célula eucariota?",
+     "options": [
+      "Almacenar el material genético dentro del núcleo y duplicarlo antes de la división.",
+      "Dar forma a la célula, sostener organelos y participar en el movimiento interno y celular.",
+      "Formar la bicapa de fosfolípidos que constituye la membrana plasmática."
+     ],
+     "answer": 1,
+     "explanation": "El citoesqueleto es una red de filamentos que da soporte, organiza organelos y permite movimientos. El ADN está en el núcleo y la membrana está formada por lípidos y proteínas."
+    },
+    {
+     "q": "Se comparan dos células: una de músculo y otra de un pétalo. Ambas tienen núcleo y mitocondrias, pero solo una tiene pared celular y cloroplastos. ¿Cuál interpretación es correcta?",
+     "options": [
+      "Ambas son procariotas, porque comparten núcleo y mitocondrias.",
+      "La del pétalo es vegetal; la pared y los cloroplastos la distinguen de la célula muscular animal.",
+      "La muscular es vegetal, porque las células animales nunca tienen mitocondrias."
+     ],
+     "answer": 1,
+     "explanation": "La pared celular y los cloroplastos son rasgos de células vegetales. Las animales tienen mitocondrias y núcleo, así que esos rasgos no las vuelven procariotas."
+    },
+    {
+     "q": "El oxígeno entra a la célula desde un medio donde está más concentrado, sin gasto de ATP y sin proteínas transportadoras. ¿Qué proceso es?",
+     "options": [
+      "Endocitosis, porque el oxígeno entra envuelto en una vesícula de membrana.",
+      "Transporte activo, porque todo gas que atraviesa la membrana requiere ATP.",
+      "Difusión simple, un transporte pasivo a favor del gradiente de concentración."
+     ],
+     "answer": 2,
+     "explanation": "El oxígeno atraviesa la bicapa por difusión simple. No requiere ATP ni vesículas cuando se mueve a favor de su gradiente."
+    },
+    {
+     "q": "Una ameba rodea una partícula de alimento y la encierra en una vesícula. ¿Qué proceso realiza y qué ocurre después con ese material?",
+     "options": [
+      "Ósmosis; la partícula se disuelve y el agua sale por la pared celular de la ameba.",
+      "Fagocitosis; la vesícula puede fusionarse con lisosomas que digieren el alimento.",
+      "Exocitosis; la vesícula expulsa la partícula sin que intervengan enzimas."
+     ],
+     "answer": 1,
+     "explanation": "La fagocitosis es endocitosis de partículas sólidas. Luego los lisosomas pueden digerirlas. No es salida de material ni movimiento de agua."
+    }
+   ]
+  },
+  {
+   "id": "razonamiento-cuantitativo-porcentajes-proporcion-v2",
+   "title": "Razonamiento cuantitativo: porcentajes, proporciones y estadística (2.ª vuelta)",
+   "track": "Conocimiento general del concurso",
+   "questions": [
+    {
+     "q": "En un simulacro de 50 preguntas, una aspirante responde bien 38. ¿Qué porcentaje acertó?",
+     "options": [
+      "38 %",
+      "76 %",
+      "62 %"
+     ],
+     "answer": 1,
+     "explanation": "El porcentaje es 38/50 × 100 = 76 %. El 38 % confunde el número de aciertos con el porcentaje, y 62 % corresponde a las preguntas no acertadas."
+    },
+    {
+     "q": "Un curso tiene 32 estudiantes. El 25 % no trajo la guía. ¿Cuántos estudiantes no la trajeron?",
+     "options": [
+      "25 estudiantes",
+      "8 estudiantes",
+      "7 estudiantes"
+     ],
+     "answer": 1,
+     "explanation": "El 25 % de 32 es 32 × 0,25 = 8. El 25 no es la cantidad, y 7 no resulta de ese cálculo."
+    },
+    {
+     "q": "El precio de un microscopio de $200 000 aumenta 15 %. ¿Cuál es el nuevo precio?",
+     "options": [
+      "$230 000",
+      "$215 000",
+      "$30 000"
+     ],
+     "answer": 0,
+     "explanation": "El aumento es 200 000 × 0,15 = 30 000, así que el nuevo precio es 230 000. Sumar 15 000 confunde el porcentaje con una cantidad fija, y 30 000 es solo el aumento."
+    },
+    {
+     "q": "Si 6 litros de reactivo cuestan $48 000, ¿cuánto cuestan 9 litros al mismo precio unitario?",
+     "options": [
+      "$72 000",
+      "$54 000",
+      "$64 000"
+     ],
+     "answer": 0,
+     "explanation": "Cada litro cuesta 48 000/6 = 8 000, y 9 × 8 000 = 72 000. Es una proporción directa."
+    },
+    {
+     "q": "Las notas son 2,8; 3,6; 4,2; 3,4 y 4,0. ¿Cuál es el promedio?",
+     "options": [
+      "3,4",
+      "3,6",
+      "4,0"
+     ],
+     "answer": 1,
+     "explanation": "La suma es 18,0 y 18,0/5 = 3,6. El promedio es la suma dividida entre la cantidad de datos."
+    },
+    {
+     "q": "¿Cuál es la mediana de los datos 8, 2, 11, 5, 7 y 9?",
+     "options": [
+      "8",
+      "7",
+      "7,5"
+     ],
+     "answer": 2,
+     "explanation": "Ordenados quedan 2, 5, 7, 8, 9 y 11. Con un número par de datos, la mediana es el promedio de los dos centrales: (7 + 8)/2 = 7,5."
+    },
+    {
+     "q": "En las notas 3, 4, 4, 5, 5, 5 y 2, ¿cuál es la moda?",
+     "options": [
+      "4",
+      "5",
+      "3"
+     ],
+     "answer": 1,
+     "explanation": "La moda es el valor que más se repite. El 5 aparece tres veces y el 4 aparece dos veces."
+    },
+    {
+     "q": "Un colegio pasó de 640 a 800 estudiantes. ¿Cuál fue el porcentaje de aumento?",
+     "options": [
+      "20 %",
+      "25 %",
+      "16 %"
+     ],
+     "answer": 1,
+     "explanation": "El aumento es 160 y 160/640 × 100 = 25 %. Dividir 160 entre 800 da 20 %, que usa el valor final como base."
+    },
+    {
+     "q": "El 15 % de los estudiantes de un grupo es 6. ¿Cuántos estudiantes tiene el grupo?",
+     "options": [
+      "40",
+      "21",
+      "90"
+     ],
+     "answer": 0,
+     "explanation": "Si el 15 % es 6, el total es 6/0,15 = 40. No se obtiene sumando 15 y 6."
+    },
+    {
+     "q": "Una tabla registra: en 8.º hay 50 estudiantes y 10 con desempeño bajo; en 9.º hay 40 estudiantes y 10 con desempeño bajo. ¿Qué grado tiene mayor porcentaje de desempeño bajo?",
+     "options": [
+      "8.º, porque tiene más estudiantes en total.",
+      "9.º, con 25 %, frente a 20 % en 8.º.",
+      "Ambos, porque en los dos grados hay 10 estudiantes con desempeño bajo."
+     ],
+     "answer": 1,
+     "explanation": "En 8.º, 10/50 = 20 %; en 9.º, 10/40 = 25 %. Comparar solo las cantidades absolutas no basta cuando los totales son distintos."
+    },
+    {
+     "q": "Si 4/10 = x/25, ¿cuánto vale x?",
+     "options": [
+      "10",
+      "15",
+      "6,25"
+     ],
+     "answer": 0,
+     "explanation": "Por productos cruzados, 10x = 100, entonces x = 10. También puede verse que 4/10 = 0,4 y 0,4 × 25 = 10."
+    },
+    {
+     "q": "Un mapa tiene escala 1:25 000. Dos puntos distan 3 cm en el mapa. ¿Cuál es la distancia real?",
+     "options": [
+      "750 m",
+      "7,5 km",
+      "75 m"
+     ],
+     "answer": 0,
+     "explanation": "3 × 25 000 = 75 000 cm, que equivalen a 750 m. Hay que convertir centímetros a metros."
+    },
+    {
+     "q": "El promedio de 6 notas es 3,5. ¿Cuál es la suma de esas notas?",
+     "options": [
+      "9,5",
+      "3,5",
+      "21"
+     ],
+     "answer": 2,
+     "explanation": "La suma es el promedio multiplicado por la cantidad de datos: 3,5 × 6 = 21."
+    },
+    {
+     "q": "Los tiempos, en minutos, de una práctica son 12, 15, 15, 18 y 40. Si se quiere reducir el efecto del valor 40, ¿qué medida representa mejor el centro?",
+     "options": [
+      "El promedio, porque siempre ignora los valores extremos.",
+      "La mediana, porque no se deja arrastrar tanto por un valor extremo.",
+      "El rango, porque es una medida de tendencia central."
+     ],
+     "answer": 1,
+     "explanation": "La mediana de estos datos es 15 y casi no cambia por el 40. El promedio sí se desplaza hacia ese valor, y el rango mide dispersión, no tendencia central."
+    },
+    {
+     "q": "A un artículo de $45 000 se le aplica un descuento del 10 % y luego se cobra un IVA del 19 % sobre el precio ya descontado. ¿Cuánto se paga al final?",
+     "options": [
+      "$49 050",
+      "$40 500",
+      "$48 195"
+     ],
+     "answer": 2,
+     "explanation": "Con el descuento queda 40 500. El 19 % de 40 500 es 7 695, y 40 500 + 7 695 = 48 195. El valor 49 050 sale de aplicar un 9 % neto sobre el precio inicial, y 40 500 omite el IVA."
+    },
+    {
+     "q": "En una razón 3:5 entre estudiantes de ciencias y estudiantes de otras áreas, hay 24 estudiantes de ciencias. ¿Cuántos hay de otras áreas?",
+     "options": [
+      "40",
+      "32",
+      "15"
+     ],
+     "answer": 0,
+     "explanation": "Si 3 partes son 24, cada parte vale 8, y 5 partes son 40."
+    },
+    {
+     "q": "De 80 familias, el 35 % asistió a la reunión. ¿Cuántas familias no asistieron?",
+     "options": [
+      "28",
+      "35",
+      "52"
+     ],
+     "answer": 2,
+     "explanation": "Asistieron 80 × 0,35 = 28, así que no asistieron 80 − 28 = 52. El 35 no es una cantidad de familias."
+    },
+    {
+     "q": "Una actividad tiene estas frecuencias: la nota 3 aparece 2 veces, la nota 4 aparece 5 veces y la nota 5 aparece 3 veces. ¿Cuál es el promedio?",
+     "options": [
+      "4,1",
+      "4,0",
+      "3,7"
+     ],
+     "answer": 0,
+     "explanation": "La suma ponderada es 3×2 + 4×5 + 5×3 = 41, y hay 10 notas, así que el promedio es 4,1. Promediar solo 3, 4 y 5 sin frecuencias da 4,0."
+    },
+    {
+     "q": "Un tanque de 250 litros está al 40 % de su capacidad. ¿Cuántos litros contiene?",
+     "options": [
+      "40 litros",
+      "150 litros",
+      "100 litros"
+     ],
+     "answer": 2,
+     "explanation": "El 40 % de 250 es 250 × 0,40 = 100 litros. El 40 % no equivale a 40 litros, y 150 litros serían el 60 %."
+    },
+    {
+     "q": "Si un precio baja de $80 000 a $68 000, ¿cuál es el porcentaje de disminución?",
+     "options": [
+      "17,6 %",
+      "12 %",
+      "15 %"
+     ],
+     "answer": 2,
+     "explanation": "La disminución es 12 000 y 12 000/80 000 × 100 = 15 %. Dividir 12 000 entre 68 000 usa el precio final como base."
+    }
+   ]
+  }
+ ]
+}
