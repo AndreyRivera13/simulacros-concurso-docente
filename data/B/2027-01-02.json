@@ -1,0 +1,426 @@
+{
+ "version": "B",
+ "date": "2027-01-02",
+ "n": 49,
+ "kind": "repaso",
+ "difficulty": "Intermedio-alto",
+ "topics": [
+  {
+   "id": "repaso-s7-1",
+   "title": "Repaso semana 7: Disciplinar",
+   "track": "Disciplinar: Tecnología e Informática",
+   "questions": [
+    {
+     "q": "Un colegio reemplaza equipos de cómputo cada año aunque los anteriores todavía funcionan. ¿Qué análisis integra mejor la ética y la sostenibilidad tecnológica?",
+     "options": [
+      "Conviene evaluar la vida útil, la reparación y la disposición final, porque el reemplazo frecuente aumenta los residuos electrónicos.",
+      "Los residuos electrónicos no generan impactos si se desechan junto con la basura común.",
+      "El reemplazo anual siempre es sostenible, porque los equipos nuevos consumen menos energía en cualquier caso."
+     ],
+     "answer": 0,
+     "explanation": "La sostenibilidad tecnológica considera el ciclo de vida, la reparación y el manejo de residuos. Un equipo nuevo no siempre compensa el impacto del reemplazo, y los residuos electrónicos requieren manejo especial."
+    },
+    {
+     "q": "En un proyecto, los estudiantes diseñan una aplicación y quieren usar imágenes encontradas en internet. ¿Qué decisión es éticamente adecuada?",
+     "options": [
+      "Cambiar el color de la imagen para que deje de estar protegida por derechos de autor.",
+      "Verificar la licencia de cada imagen, usar las que permitan ese uso y dar crédito cuando corresponda.",
+      "Usar cualquier imagen publicada, porque estar en internet significa que no tiene autor."
+     ],
+     "answer": 1,
+     "explanation": "Publicar una imagen no elimina los derechos de su autor. Hay que revisar la licencia y reconocer la autoría; modificar el color no libera la obra."
+    },
+    {
+     "q": "En el taller, un estudiante va a cortar una lámina de acrílico con una herramienta eléctrica. ¿Qué medida de seguridad es prioritaria?",
+     "options": [
+      "Retirar las guardas de la herramienta para ver mejor la línea de corte.",
+      "Usar gafas de protección, sujetar la pieza y seguir las indicaciones del docente antes de encender la herramienta.",
+      "Sostener la lámina con una mano y cortar con la otra, sin protección visual."
+     ],
+     "answer": 1,
+     "explanation": "El corte puede lanzar fragmentos y causar lesiones, por eso se usan gafas, se sujeta la pieza y se siguen las normas. Cortar sin protección o quitar guardas aumenta el riesgo."
+    },
+    {
+     "q": "Un grupo debe elegir entre madera y aluminio para una estructura ligera que estará a la intemperie. ¿Qué criterio técnico es más pertinente?",
+     "options": [
+      "Comparar peso, resistencia, resistencia a la humedad y facilidad de trabajo de cada material según el uso previsto.",
+      "Elegir el material por su color, porque la apariencia determina la resistencia.",
+      "Elegir siempre el material más barato, sin considerar las condiciones de uso."
+     ],
+     "answer": 0,
+     "explanation": "La selección de materiales depende de propiedades relacionadas con la función y el entorno. El precio o el color por sí solos no garantizan un desempeño adecuado."
+    },
+    {
+     "q": "En un proceso de producción, los estudiantes organizan las etapas: diseño, selección de materiales, fabricación, control de calidad y entrega. ¿Qué ventaja tiene seguir ese orden?",
+     "options": [
+      "Permite fabricar primero y diseñar después, para ahorrar tiempo de planeación.",
+      "Elimina la necesidad de revisar el producto antes de entregarlo.",
+      "Permite planificar el trabajo, detectar errores antes de la entrega y mejorar el producto."
+     ],
+     "answer": 2,
+     "explanation": "Ordenar el proceso ayuda a planificar y controlar la calidad. Fabricar sin diseño o entregar sin revisión aumenta los errores."
+    },
+    {
+     "q": "Un robot educativo tiene un sensor de luz que envía información a una tarjeta, y esta activa un motor cuando la luz baja de cierto valor. ¿Qué elementos de un sistema de control se identifican?",
+     "options": [
+      "El sensor es la entrada, la tarjeta procesa la información y el motor es la salida o actuador.",
+      "El sensor, la tarjeta y el motor cumplen la misma función de entrada.",
+      "El motor es la entrada, el sensor es la salida y la tarjeta solo almacena energía."
+     ],
+     "answer": 0,
+     "explanation": "En un sistema de control, el sensor capta la entrada, el controlador procesa y el actuador ejecuta la salida. El motor no es la entrada ni todos cumplen la misma función."
+    },
+    {
+     "q": "Un robot sigue una línea negra usando sensores y corrige su dirección cuando se desvía. ¿Qué tipo de control describe mejor este comportamiento?",
+     "options": [
+      "Control manual, porque una persona mueve el robot en cada giro.",
+      "Control de lazo abierto, porque actúa sin tener en cuenta ninguna información del entorno.",
+      "Control de lazo cerrado, porque usa la información de los sensores para corregir la acción."
+     ],
+     "answer": 2,
+     "explanation": "Si el sistema mide el resultado y corrige, hay realimentación y el lazo es cerrado. El lazo abierto no corrige con base en la salida, y aquí no hay una persona guiando cada giro."
+    },
+    {
+     "q": "Un estudiante recibe un mensaje que pide su contraseña para \"verificar la cuenta\" del colegio. ¿Qué orientación de seguridad informática es adecuada?",
+     "options": [
+      "No compartir la contraseña, verificar la solicitud por un canal oficial y reportar el mensaje.",
+      "Reenviar el mensaje a los compañeros para que también verifiquen sus cuentas.",
+      "Enviar la contraseña si el mensaje usa el nombre del colegio."
+     ],
+     "answer": 0,
+     "explanation": "Pedir contraseñas mediante mensajes inesperados es una señal de phishing. El nombre de la institución puede falsificarse, y reenviar el mensaje propaga el riesgo."
+    },
+    {
+     "q": "Una estudiante publica en una red social la foto y la dirección de un compañero sin su permiso. ¿Qué derecho se ve afectado principalmente?",
+     "options": [
+      "El derecho del autor de la foto a impedir cualquier comentario.",
+      "Ningún derecho, porque publicar información de otra persona siempre está permitido.",
+      "El derecho a la intimidad y a la protección de sus datos personales."
+     ],
+     "answer": 2,
+     "explanation": "Difundir datos personales e imagen sin autorización afecta la intimidad y la protección de datos. No se trata del derecho de autor sobre la foto, y publicar datos ajenos no está siempre permitido."
+    },
+    {
+     "q": "En clase se comparan un boceto, un plano y un esquema. ¿Cuál descripción es correcta?",
+     "options": [
+      "El esquema es una fotografía del objeto terminado, y el plano es una lista de materiales.",
+      "El boceto es un dibujo rápido de la idea, el plano representa medidas y proporciones con precisión, y el esquema muestra relaciones o funcionamiento de forma simplificada.",
+      "El boceto incluye siempre escalas exactas, y el plano es un dibujo libre sin medidas."
+     ],
+     "answer": 1,
+     "explanation": "Cada representación tiene un propósito: el boceto explora la idea, el plano precisa medidas y el esquema simplifica relaciones. Las otras descripciones invierten o confunden esos propósitos."
+    },
+    {
+     "q": "Un plano indica escala 1:50. Una pared mide 8 cm en el plano. ¿Cuál es su longitud real?",
+     "options": [
+      "4 m",
+      "8 m",
+      "40 cm"
+     ],
+     "answer": 0,
+     "explanation": "En escala 1:50, cada centímetro del plano representa 50 cm reales. Entonces 8 × 50 = 400 cm, es decir, 4 m. Cuarenta centímetros y 8 m no corresponden a esa escala."
+    },
+    {
+     "q": "En un dibujo técnico, las líneas discontinuas suelen representar aristas ocultas. ¿Por qué es útil esa convención?",
+     "options": [
+      "Porque permite mostrar partes que no se ven desde esa vista sin confundirlas con los bordes visibles.",
+      "Porque indica que esas partes deben eliminarse durante la fabricación.",
+      "Porque señala únicamente las medidas que no se pudieron calcular."
+     ],
+     "answer": 0,
+     "explanation": "Las líneas discontinuas representan contornos ocultos y ayudan a interpretar la forma completa. No indican eliminación de partes ni medidas faltantes."
+    },
+    {
+     "q": "Una bombilla LED produce luz y algo de calor a partir de energía eléctrica. ¿Qué transformación describe mejor su funcionamiento?",
+     "options": [
+      "Transforma energía luminosa en energía eléctrica, como un panel solar.",
+      "Transforma energía eléctrica principalmente en energía luminosa, con parte disipada como calor.",
+      "Transforma energía química en energía mecánica, como un motor de combustión."
+     ],
+     "answer": 1,
+     "explanation": "La bombilla convierte electricidad en luz y parte en calor. El panel solar hace la conversión contraria, y el motor de combustión usa energía química para producir movimiento."
+    },
+    {
+     "q": "Un motor recibe 500 J de energía eléctrica y entrega 350 J de energía mecánica útil. ¿Cuál es su eficiencia?",
+     "options": [
+      "35 %",
+      "70 %",
+      "150 %"
+     ],
+     "answer": 1,
+     "explanation": "La eficiencia es energía útil dividida entre energía suministrada: 350 ÷ 500 = 0,70, es decir, 70 %. Treinta y cinco confunde el cálculo, y la eficiencia no supera el 100 % en este caso porque la energía útil es menor que la suministrada."
+    },
+    {
+     "q": "En una auditoría energética escolar se registran luces encendidas en salones vacíos. ¿Qué acción favorece el uso eficiente de la energía?",
+     "options": [
+      "Cambiar todas las bombillas por otras de mayor potencia sin revisar la iluminación necesaria.",
+      "Dejar las luces encendidas todo el día para evitar que se dañen los interruptores.",
+      "Acordar el apagado de luces y equipos cuando no se usan, y aprovechar la luz natural cuando sea posible."
+     ],
+     "answer": 2,
+     "explanation": "El uso eficiente reduce consumos innecesarios sin perder el servicio requerido. Dejar luces encendidas o aumentar la potencia sin necesidad desperdicia energía."
+    },
+    {
+     "q": "Un grupo diseña un cargador solar para celulares y analiza su impacto. ¿Qué evaluación es más completa?",
+     "options": [
+      "Considerar solo si el cargador se ve moderno.",
+      "Considerar la energía que aprovecha, los materiales usados, la posibilidad de repararlo y qué hacer con él al final de su vida útil.",
+      "Considerar solo el precio de venta, sin revisar materiales ni residuos."
+     ],
+     "answer": 1,
+     "explanation": "Una evaluación tecnológica integral mira la función, los materiales, la reparación y el fin de vida. La apariencia o el precio no bastan para valorar sostenibilidad."
+    },
+    {
+     "q": "Durante el armado de un robot, un cable queda pelado y expuesto cerca de una pieza metálica móvil. ¿Qué debe hacerse antes de probar el robot?",
+     "options": [
+      "Desconectar la fuente, aislar o reemplazar el cable y verificar que no pueda enredarse con la pieza móvil.",
+      "Cubrir el cable con papel y continuar la prueba.",
+      "Probar el robot de inmediato para ver si el cable causa una falla."
+     ],
+     "answer": 0,
+     "explanation": "Un conductor expuesto puede causar cortocircuito o enredarse. Hay que desconectar, corregir el aislamiento y revisar el montaje; probar así o cubrirlo con papel es inseguro."
+    },
+    {
+     "q": "Un docente propone que los estudiantes comparen el impacto de dos procesos de fabricación y argumenten cuál es más sostenible. ¿Qué aprendizaje se favorece además del contenido técnico?",
+     "options": [
+      "La memorización de marcas comerciales sin analizar sus efectos.",
+      "La toma de decisiones informada y la valoración ética de las consecuencias de la tecnología.",
+      "La aceptación de cualquier proceso industrial sin evaluar sus impactos."
+     ],
+     "answer": 1,
+     "explanation": "Comparar y argumentar sobre impactos desarrolla criterio ético y toma de decisiones. Memorizar marcas o aceptar procesos sin evaluarlos no forma ese criterio."
+    },
+    {
+     "q": "En un esquema eléctrico de un sistema de control aparecen símbolos de pila, interruptor, sensor y motor. ¿Cuál es la utilidad principal de ese esquema?",
+     "options": [
+      "Mostrar el aspecto exterior y los colores reales de cada componente.",
+      "Reemplazar las normas de seguridad del taller.",
+      "Representar de forma simplificada los componentes y cómo se conectan para comprender el funcionamiento."
+     ],
+     "answer": 2,
+     "explanation": "Un esquema muestra componentes y conexiones de manera simplificada para entender el funcionamiento. No busca reproducir la apariencia real ni sustituye normas de seguridad."
+    },
+    {
+     "q": "Una comunidad rural quiere usar una tecnología para bombear agua y reducir el esfuerzo físico. ¿Qué pregunta es más pertinente desde la relación entre tecnología y sociedad?",
+     "options": [
+      "Si la tecnología es la más costosa disponible, porque el costo garantiza su utilidad.",
+      "Si puede instalarse sin consultar a quienes la van a usar.",
+      "Si la solución responde a la necesidad local, si puede mantenerse y qué efectos tendrá en la comunidad y el ambiente."
+     ],
+     "answer": 2,
+     "explanation": "Evaluar una tecnología en sociedad implica mirar la necesidad, la sostenibilidad de su uso y sus efectos. El mayor costo no garantiza utilidad, y omitir a la comunidad desconoce el contexto."
+    }
+   ]
+  },
+  {
+   "id": "repaso-s7-2",
+   "title": "Repaso semana 7: Leyes y conocimiento general del concurso",
+   "track": "Leyes y conocimiento general del concurso",
+   "questions": [
+    {
+     "q": "En un grupo de mensajería, varios estudiantes publican burlas reiteradas sobre un compañero. No hay agresión física ni delito evidente. ¿Cómo se clasifica mejor esta situación según la Ley 1620 de 2013?",
+     "options": [
+      "Como una situación de acoso escolar, que corresponde a situaciones tipo II si es repetida y causa daño, siempre que no sea un delito.",
+      "Como una situación tipo III en todos los casos, porque toda burla constituye un delito.",
+      "Como una situación tipo I, porque cualquier conflicto entre estudiantes es leve y esporádico."
+     ],
+     "answer": 0,
+     "explanation": "El acoso escolar reiterado que causa daño, sin constituir delito, se ubica en las situaciones tipo II. Las tipo I son conflictos esporádicos sin daño grave, y las tipo III corresponden a situaciones que son presuntos delitos."
+    },
+    {
+     "q": "Dos estudiantes discuten una vez por el uso de un computador y se reconcilian con mediación del docente. No hubo daño al cuerpo ni a la salud. ¿Qué tipo de situación describe mejor este caso?",
+     "options": [
+      "Una situación tipo III, porque cualquier conflicto debe remitirse a la policía.",
+      "Una situación tipo I, por tratarse de un conflicto manejado inadecuadamente y esporádico, sin daños.",
+      "Una situación tipo II, porque toda discusión en clase es acoso escolar."
+     ],
+     "answer": 1,
+     "explanation": "Las situaciones tipo I incluyen conflictos esporádicos que no generan daños al cuerpo o a la salud. Una discusión aislada no es acoso, y no toda situación requiere remisión a autoridades policiales."
+    },
+    {
+     "q": "El comité escolar de convivencia recibe un caso que requiere activar la ruta de atención integral. ¿Qué componentes de esa ruta debe tener presentes?",
+     "options": [
+      "Promoción, prevención, atención y seguimiento.",
+      "Únicamente la sanción y el registro de la falta.",
+      "Solo la promoción, porque la atención corresponde exclusivamente a la familia."
+     ],
+     "answer": 0,
+     "explanation": "La ruta de atención integral comprende promoción, prevención, atención y seguimiento. No se reduce a sancionar ni deja la atención solo en manos de la familia."
+    },
+    {
+     "q": "Un caso de agresión sexual contra un estudiante llega a conocimiento de la institución. ¿Qué actuación es coherente con las situaciones tipo III?",
+     "options": [
+      "Esperar a que la familia lo publique en redes sociales antes de actuar.",
+      "Activar los protocolos correspondientes, poner el caso en conocimiento de las autoridades competentes y proteger al estudiante.",
+      "Resolver el caso solo con una conversación interna y no informar a ninguna autoridad."
+     ],
+     "answer": 1,
+     "explanation": "Las situaciones tipo III son presuntos delitos y deben activar protocolos que incluyen informar a las autoridades competentes y garantizar protección. No pueden quedarse solo en un manejo interno ni esperar una publicación."
+    },
+    {
+     "q": "¿Cuál es la tesis del texto?",
+     "options": [
+      "Enseñar ciudadanía digital es necesario desde los primeros grados.",
+      "Los niños necesitan criterios para cuidar sus datos.",
+      "Los niños usan dispositivos cada vez más temprano."
+     ],
+     "answer": 0,
+     "explanation": "La tesis es la postura defendida: que es necesario enseñar ciudadanía digital desde los primeros grados. Las otras oraciones presentan razones que la sustentan.",
+     "context": "Lea el siguiente texto:\n«Enseñar ciudadanía digital es necesario desde los primeros grados. Los niños usan dispositivos cada vez más temprano y necesitan criterios para cuidar sus datos, respetar a otros en línea y reconocer información engañosa.»"
+    },
+    {
+     "q": "¿Qué relación establece la expresión \"No obstante\"?",
+     "options": [
+      "Presenta una lista de normas para el uso de celulares.",
+      "Confirma que prohibir los celulares es la solución suficiente.",
+      "Introduce una objeción a la idea de que prohibir los celulares resuelve los conflictos en línea."
+     ],
+     "answer": 2,
+     "explanation": "\"No obstante\" marca un contraste y objeta que la prohibición sea suficiente. No confirma esa idea ni introduce una lista de normas.",
+     "context": "Lea el siguiente texto:\n«Algunos docentes creen que prohibir los celulares resuelve los conflictos en línea. No obstante, los estudiantes siguen conectados fuera del aula, por lo que resulta más útil enseñarles a usar la tecnología con responsabilidad.»"
+    },
+    {
+     "q": "¿Qué inferencia está mejor respaldada por el texto?",
+     "options": [
+      "Todos los equipos estaban apagados y las sillas organizadas.",
+      "Es probable que alguien haya usado el aula y no haya cerrado la sesión ni dejado el espacio en orden.",
+      "El aula estaba cerrada y ningún equipo había sido utilizado."
+     ],
+     "answer": 1,
+     "explanation": "Los equipos encendidos, el desorden y la sesión abierta permiten inferir un uso previo sin cierre adecuado. Las otras opciones contradicen lo descrito.",
+     "context": "Lea el siguiente texto:\n«Al llegar al aula de informática, el docente encontró varios equipos encendidos, sillas fuera de su lugar y una memoria USB conectada a un computador que mostraba una sesión abierta.»"
+    },
+    {
+     "q": "En un curso de 25 estudiantes, el 40 % entregó el proyecto de robótica a tiempo. ¿Cuántos estudiantes lo entregaron a tiempo?",
+     "options": [
+      "8",
+      "15",
+      "10"
+     ],
+     "answer": 2,
+     "explanation": "El 40 % de 25 es 0,40 × 25 = 10. Ocho no corresponde a ese porcentaje, y 15 es el 60 %, es decir, quienes no lo entregaron a tiempo."
+    },
+    {
+     "q": "Un colegio tenía 50 computadores y ahora tiene 65. ¿Cuál fue el porcentaje de aumento?",
+     "options": [
+      "30 %",
+      "23 %",
+      "15 %"
+     ],
+     "answer": 0,
+     "explanation": "El aumento es 15 equipos, y 15 ÷ 50 = 0,30, es decir, 30 %. Quince confunde la cantidad aumentada con el porcentaje, y 23 % resulta de dividir 15 entre 65."
+    },
+    {
+     "q": "Los puntajes de cuatro estudiantes en una prueba fueron 60, 70, 80 y 90. ¿Cuál es el promedio?",
+     "options": [
+      "70",
+      "80",
+      "75"
+     ],
+     "answer": 2,
+     "explanation": "La suma es 300, y 300 ÷ 4 = 75. Setenta y 80 son datos del conjunto, no el promedio."
+    },
+    {
+     "q": "En una proporción, 4 sensores cuestan $32 000. ¿Cuánto cuestan 7 sensores al mismo precio unitario?",
+     "options": [
+      "$64 000",
+      "$56 000",
+      "$48 000"
+     ],
+     "answer": 1,
+     "explanation": "Cada sensor cuesta 32 000 ÷ 4 = 8 000, y 7 × 8 000 = 56 000. Cuarenta y ocho mil corresponde a 6 sensores y 64 000 a 8."
+    },
+    {
+     "q": "Un equipo de trabajo debe diseñar un prototipo. Un integrante propone escuchar las ideas de todos, distribuir tareas según fortalezas y revisar juntos los avances. ¿Qué competencia blanda se evidencia principalmente?",
+     "options": [
+      "Autoridad unilateral, porque una sola persona decide y los demás solo obedecen.",
+      "Trabajo en equipo, porque coordina aportes, responsabilidades y revisión compartida.",
+      "Competencia individual, porque cada integrante trabaja sin comunicarse con los demás."
+     ],
+     "answer": 1,
+     "explanation": "Escuchar, distribuir tareas y revisar en conjunto son prácticas de trabajo colaborativo. No describen un trabajo aislado ni una decisión impuesta por una sola persona."
+    },
+    {
+     "q": "Durante un proyecto, surge un desacuerdo sobre el diseño. El líder pide argumentos, busca un acuerdo y mantiene el respeto entre los integrantes. ¿Qué actuación de liderazgo es más adecuada?",
+     "options": [
+      "Imponer su preferencia para terminar rápido la discusión.",
+      "Evitar el desacuerdo y dejar que el proyecto se detenga.",
+      "Facilitar el diálogo, orientar la decisión con criterios y cuidar las relaciones del equipo."
+     ],
+     "answer": 2,
+     "explanation": "El liderazgo pertinente media, orienta con criterios y cuida al equipo. Imponer una preferencia o evitar el conflicto sin resolverlo no favorece el trabajo común."
+    },
+    {
+     "q": "Un docente distribuye responsabilidades en un proyecto y hace seguimiento sin reemplazar el trabajo de los estudiantes. ¿Qué efecto tiene esa forma de liderazgo pedagógico?",
+     "options": [
+      "Promueve la participación, la responsabilidad compartida y la autonomía de los estudiantes.",
+      "Elimina la necesidad de evaluar el proceso del proyecto.",
+      "Hace que los estudiantes dependan por completo de las decisiones del docente."
+     ],
+     "answer": 0,
+     "explanation": "Distribuir responsabilidades y acompañar favorece participación y autonomía. No genera dependencia total ni vuelve innecesaria la evaluación del proceso."
+    },
+    {
+     "q": "Según la Resolución 003842 de 2022, las competencias funcionales del docente incluyen la gestión académica. ¿Qué acción se relaciona mejor con esa gestión?",
+     "options": [
+      "Delegar la planeación de clase a los estudiantes sin orientación docente.",
+      "Planear, desarrollar y evaluar procesos de enseñanza y aprendizaje coherentes con el currículo y el contexto.",
+      "Administrar únicamente los recursos financieros del establecimiento."
+     ],
+     "answer": 1,
+     "explanation": "La gestión académica se relaciona con los procesos de enseñanza, aprendizaje y evaluación. No equivale a la administración financiera ni a dejar la planeación sin orientación."
+    },
+    {
+     "q": "Un docente ajusta sus estrategias al reconocer ritmos y estilos distintos en su grupo. ¿Qué competencia funcional se refleja mejor?",
+     "options": [
+      "La capacidad de atender la diversidad y favorecer el aprendizaje de todos los estudiantes.",
+      "La exclusión de quienes requieren apoyos adicionales.",
+      "La decisión de enseñar igual a todos, sin considerar diferencias."
+     ],
+     "answer": 0,
+     "explanation": "Ajustar estrategias a la diversidad busca que todos puedan aprender. Enseñar sin considerar diferencias o excluir a quienes requieren apoyos va en sentido contrario."
+    },
+    {
+     "q": "En la evaluación de su práctica, un docente revisa evidencias de aprendizaje y ajusta su planeación. ¿Qué sentido tiene esa reflexión?",
+     "options": [
+      "Cumplir un requisito formal sin modificar ninguna práctica.",
+      "Asignar culpas a los estudiantes por los resultados obtenidos.",
+      "Mejorar la enseñanza a partir de evidencias, en coherencia con las competencias profesionales del docente."
+     ],
+     "answer": 2,
+     "explanation": "Reflexionar con evidencias permite ajustar la práctica y mejorar el aprendizaje. No es solo un trámite ni una búsqueda de culpables."
+    },
+    {
+     "q": "Según la Ley 715 de 2001, ¿quién dirige la preparación del Proyecto Educativo Institucional con la participación de los distintos actores de la comunidad educativa?",
+     "options": [
+      "El personero estudiantil, de manera exclusiva.",
+      "El Ministerio de Educación, sin participación de la institución.",
+      "El rector o director."
+     ],
+     "answer": 2,
+     "explanation": "Entre las funciones del rector está dirigir la preparación del PEI con la participación de la comunidad educativa. No es una función exclusiva del personero ni se elabora sin la institución."
+    },
+    {
+     "q": "El rector preside el consejo directivo y el consejo académico. ¿Qué sentido tiene esa función?",
+     "options": [
+      "Coordinar los órganos de gobierno escolar para orientar las decisiones institucionales y académicas.",
+      "Impedir que los docentes participen en las decisiones académicas.",
+      "Reemplazar al consejo directivo y tomar todas las decisiones sin consultarlo."
+     ],
+     "answer": 0,
+     "explanation": "Presidir esos consejos permite articular el gobierno escolar. No significa sustituirlos ni excluir la participación docente."
+    },
+    {
+     "q": "El rector debe responder por la calidad de la prestación del servicio en su institución. ¿Qué acción es coherente con esa responsabilidad?",
+     "options": [
+      "Trasladar por completo esa responsabilidad a los estudiantes.",
+      "Hacer seguimiento a los procesos pedagógicos y promover el mejoramiento institucional.",
+      "Limitar su labor a firmar documentos administrativos, sin revisar los procesos académicos."
+     ],
+     "answer": 1,
+     "explanation": "Responder por la calidad implica seguimiento y mejoramiento de los procesos. No se reduce a trámites ni se traslada a los estudiantes."
+    }
+   ]
+  }
+ ]
+}

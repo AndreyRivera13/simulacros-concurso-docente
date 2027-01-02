@@ -1,0 +1,249 @@
+## repaso-s7-1
+Q: En una práctica sobre magnetismo, un grupo quiere saber si la cantidad de vueltas del alambre de un electroimán cambia cuántos clips atrae. Un estudiante propone cambiar a la vez las vueltas, la pila y el tipo de clavo. ¿Qué orientación didáctica es más adecuada?
++ Mantener iguales la pila y el clavo, y cambiar solo el número de vueltas, para poder atribuir el resultado a esa variable.
+- Cambiar todas las condiciones a la vez, porque así el experimento resulta más rápido y llamativo.
+- Eliminar la medición de los clips y decidir el resultado solo por la opinión del grupo.
+E: Para indagar con claridad se modifica una variable independiente y se controlan las demás. Cambiar varias condiciones impide saber cuál produjo el efecto, y opinar sin medir no aporta evidencia.
+
+Q: Antes de acercar una brújula a un cable con corriente, la docente pide a cada estudiante que escriba qué cree que ocurrirá y por qué. ¿Qué sentido tiene esa predicción en una indagación?
++ Hace explícitas las ideas previas y permite contrastarlas después con lo observado.
+- Sirve para calificar quién acierta antes de hacer la práctica y descartar a quien se equivoque.
+- Reemplaza la observación, porque la predicción ya muestra el resultado correcto.
+E: Predecir activa las ideas previas y da un punto de comparación con los datos. No es una prueba calificable que excluya a quien se equivoca, ni sustituye la observación.
+
+Q: Durante una práctica con pilas y cables, un estudiante conecta los dos polos de una pila directamente con un cable sin resistencia y el cable se calienta. ¿Qué medida de seguridad es prioritaria?
++ Desconectar el circuito, evitar el contacto con la parte caliente y revisar que las conexiones pasen por un elemento que limite la corriente.
+- Dejar el cable conectado para observar cuánto se calienta y tocarlo con los dedos.
+- Mojar la pila para enfriarla mientras sigue conectada al cable.
+E: Un cortocircuito calienta el conductor y puede causar quemaduras o dañar la pila. Hay que desconectar y corregir el montaje; tocarlo o mojarlo aumenta el riesgo.
+
+Q: Un colegio ubicado en zona de ladera revisa su plan escolar de gestión del riesgo antes de la temporada de lluvias. ¿Qué acción corresponde mejor a la reducción del riesgo?
++ Identificar las zonas inestables, señalizar rutas seguras y acordar con la comunidad qué hacer ante un deslizamiento.
+- Esperar a que ocurra un deslizamiento para decidir después qué ruta usar.
+- Guardar el plan en la rectoría sin compartirlo con docentes ni estudiantes.
+E: La reducción del riesgo incluye conocer la amenaza, disminuir la vulnerabilidad y preparar la respuesta con la comunidad. Esperar el evento o guardar el plan sin socializarlo no reduce el riesgo.
+
+Q: En un simulacro de sismo, la ruta de evacuación está bloqueada por cajas de material reciclable almacenadas en el pasillo. ¿Qué decisión integra mejor la gestión del riesgo y el manejo de residuos?
++ Reubicar las cajas en un punto de acopio que no obstruya la ruta y verificar periódicamente que los pasillos queden libres.
+- Dejar las cajas donde están y pedir a los estudiantes que salten sobre ellas durante el simulacro.
+- Suspender los simulacros hasta que se termine de vender el material reciclable.
+E: Las rutas de evacuación deben permanecer despejadas, y el acopio de residuos puede organizarse sin bloquearlas. Saltar obstáculos o suspender los simulacros deja expuesta a la comunidad.
+
+Q: Después de una inundación, en el patio quedan residuos mezclados, agua estancada y cables caídos. ¿Cuál es la actuación más adecuada de la institución?
++ Restringir el acceso de los estudiantes, reportar los cables a personal competente y organizar la limpieza y separación de residuos con protección adecuada.
+- Pedir a los estudiantes que recojan los residuos y los cables sin protección para recuperar pronto las clases.
+- Quemar todos los residuos en el patio para eliminarlos rápidamente.
+E: Tras una emergencia hay riesgos eléctricos, sanitarios y de contaminación. La respuesta debe proteger a los estudiantes y manejar los residuos de forma segura; recogerlos sin protección o quemarlos genera nuevos riesgos.
+
+Q: En clase se estudia por qué en algunas zonas de Colombia hay mayor amenaza sísmica. ¿Qué explicación relaciona mejor la estructura de la Tierra con ese fenómeno?
++ La interacción entre placas tectónicas acumula y libera energía, lo que produce sismos con mayor frecuencia en ciertas regiones.
+- Los sismos se deben únicamente a la atracción de la Luna sobre los océanos.
+- Los sismos ocurren porque el núcleo de la Tierra se enfría y se contrae cada día.
+E: La mayoría de los sismos se relaciona con el movimiento e interacción de las placas. Las mareas se asocian con la Luna y el Sol, y el enfriamiento diario del núcleo no explica la distribución de la amenaza sísmica.
+
+Q: Un grupo observa que la Luna llena sale aproximadamente cuando el Sol se oculta. ¿Qué explicación es correcta?
++ En Luna llena, la Luna está en oposición al Sol vista desde la Tierra, por eso su cara iluminada es visible y sale cerca del ocaso.
+- En Luna llena, la sombra de la Tierra cubre siempre la Luna y por eso se ve brillante.
+- La Luna produce su propia luz, y esa luz aumenta hasta llegar a la fase llena.
+E: Las fases dependen de la posición relativa del Sol, la Tierra y la Luna. La Luna refleja la luz solar; la sombra terrestre sobre la Luna corresponde a un eclipse lunar, no a la fase llena.
+
+Q: En una jornada de reciclaje, el colegio usa un imán para separar objetos. ¿Qué materiales puede separar de esa manera?
++ Objetos de hierro o acero, porque son atraídos por el imán.
+- Botellas de vidrio, porque el vidrio es un material ferromagnético.
+- Envases de aluminio, porque todos los metales son atraídos por un imán.
+E: Los imanes atraen materiales ferromagnéticos como el hierro y muchos aceros. El vidrio no lo es, y el aluminio, aunque es metal, no es atraído de forma apreciable por un imán común.
+
+Q: Una planta de reciclaje separa metales ferrosos con grandes electroimanes que se encienden y se apagan. ¿Qué ventaja tiene usar un electroimán y no un imán permanente?
++ El electroimán puede activarse o desactivarse al controlar la corriente, lo que facilita soltar los metales recogidos.
+- El electroimán atrae cualquier material, incluidos plásticos y vidrios, sin necesidad de corriente.
+- El electroimán funciona sin energía eléctrica porque su campo proviene solo del núcleo.
+E: El campo de un electroimán depende de la corriente, así que puede encenderse y apagarse. No atrae plásticos ni vidrios, y sin corriente no actúa como electroimán.
+
+Q: Un colegio instala paneles solares para reducir el consumo de energía de la red. ¿Qué transformación de energía ocurre principalmente en un panel fotovoltaico?
++ Convierte energía luminosa del Sol en energía eléctrica.
+- Convierte energía eléctrica en energía luminosa, como una bombilla.
+- Convierte energía química de un combustible en movimiento, como un motor de combustión.
+E: Las celdas fotovoltaicas transforman la radiación solar en electricidad. Una bombilla hace la conversión inversa, y un motor de combustión usa la energía química de un combustible.
+
+Q: En el proyecto ambiental escolar se propone pasar de "usar y botar" a reducir, reutilizar y reciclar. ¿Qué acción representa mejor la economía circular?
++ Diseñar actividades en las que los materiales se reparen, se reutilicen o vuelvan a un proceso productivo, reduciendo los residuos.
+- Aumentar las compras de materiales desechables para tener más residuos que reciclar.
+- Enterrar todos los residuos mezclados en un lote del colegio.
+E: La economía circular busca mantener los materiales en uso y reducir residuos desde el diseño. Comprar más desechables o enterrar residuos mezclados sigue una lógica lineal.
+
+Q: Al observar células de cebolla al microscopio, los estudiantes usan un colorante. ¿Qué medida de bioseguridad y de trabajo práctico es adecuada?
++ Usar bata, evitar el contacto del colorante con la piel y los ojos, y manipular las láminas siguiendo las indicaciones del docente.
+- Probar el colorante para identificar su sabor antes de usarlo en la preparación.
+- Llevar el colorante a casa en un envase de bebida para repetir la observación.
+E: Los colorantes de laboratorio pueden ser irritantes o tóxicos, por eso se manipulan con protección y bajo orientación. Probarlos o guardarlos en envases de bebida es peligroso.
+
+Q: Se colocan glóbulos rojos en una solución muy concentrada de sal. ¿Qué se espera observar y por qué?
++ Se arrugan, porque el agua sale de la célula por ósmosis hacia el medio hipertónico.
+- Se hinchan y estallan, porque el agua entra a la célula desde el medio hipertónico.
+- No cambian, porque la membrana impide cualquier paso de agua.
+E: En un medio hipertónico el agua sale de la célula y esta se arruga. La entrada de agua y la hinchazón ocurren en un medio hipotónico, y la membrana sí permite el paso de agua.
+
+Q: Una célula necesita incorporar una sustancia que está menos concentrada afuera que adentro. ¿Qué tipo de transporte requiere y qué lo caracteriza?
++ Transporte activo, que mueve la sustancia contra su gradiente y requiere energía.
+- Difusión simple, que mueve la sustancia contra su gradiente sin gastar energía.
+- Ósmosis, que transporta cualquier soluto a través de la membrana sin proteínas.
+E: Mover una sustancia contra su gradiente requiere transporte activo y gasto de energía. La difusión simple va a favor del gradiente, y la ósmosis se refiere al paso de agua.
+
+Q: Al comparar una célula vegetal y una animal, un grupo nota que la vegetal conserva una forma más rígida. ¿Qué estructura contribuye principalmente a esa diferencia?
++ La pared celular, presente en la célula vegetal y ausente en la animal.
+- El núcleo, que solo existe en la célula vegetal.
+- Los ribosomas, que solo se encuentran en la célula animal.
+E: La pared celular da soporte y rigidez a la célula vegetal. Ambas células tienen núcleo y ribosomas, por lo que esas estructuras no explican la diferencia.
+
+Q: En una salida de campo, los estudiantes registran la altitud y la temperatura de varios lugares. Encuentran que, al subir, la temperatura disminuye. ¿Qué relación están observando?
++ La variación de la temperatura con la altitud, base de los pisos térmicos.
+- El cambio de las estaciones del año producido por la altitud.
+- El aumento de la temperatura a medida que se asciende en la montaña.
+E: En la troposfera, la temperatura suele disminuir con la altitud, lo que explica los pisos térmicos. Las estaciones se relacionan con la inclinación del eje terrestre, y los datos muestran disminución, no aumento.
+
+Q: Un docente quiere que los estudiantes comprendan la gestión del riesgo y, al mismo tiempo, practiquen la indagación. ¿Qué propuesta integra mejor ambos propósitos?
++ Pedirles que identifiquen amenazas en el entorno escolar, recojan evidencias, las analicen y propongan medidas de prevención.
+- Dictar una lista de definiciones sobre riesgo para que la copien y la memoricen.
+- Mostrar un video de desastres y pedir únicamente que describan las imágenes.
+E: Identificar amenazas, recoger y analizar evidencias y proponer medidas pone a los estudiantes a indagar sobre un problema real. Copiar definiciones o solo describir imágenes limita el análisis y la acción.
+
+Q: En una clase sobre energías renovables se afirma que la energía hidroeléctrica es renovable, pero también puede tener impactos ambientales. ¿Qué análisis es más completo?
++ Es renovable porque aprovecha el ciclo del agua, pero la construcción de embalses puede alterar ecosistemas y comunidades.
+- Es renovable y por eso no produce ningún impacto ambiental.
+- No es renovable porque el agua de los ríos se agota al pasar por la turbina.
+E: Una fuente renovable puede tener impactos, como los de los embalses sobre ecosistemas y poblaciones. Ser renovable no significa impacto cero, y el agua no se consume al pasar por la turbina.
+
+Q: Un grupo construye una brújula casera frotando una aguja con un imán y colocándola sobre agua. La aguja se orienta aproximadamente norte-sur. ¿Qué explica ese comportamiento?
++ La aguja magnetizada se alinea con el campo magnético terrestre.
+- La aguja se orienta por la atracción de la Luna sobre los metales.
+- La aguja gira por las corrientes de aire del salón hasta detenerse al azar.
+E: Una aguja magnetizada se orienta según el campo magnético de la Tierra. La Luna no orienta la aguja, y si respondiera al azar no señalaría de forma consistente el norte y el sur.
+
+## repaso-s7-2
+Q: Una docente diseña una secuencia sobre residuos sólidos. Primero explora qué hacen los estudiantes con la basura de sus casas, luego organiza actividades de separación y medición, después formaliza conceptos de economía circular y cierra con una propuesta para el colegio. ¿Qué caracteriza esta planeación?
++ Organiza una secuencia didáctica con momentos articulados que parten de los saberes previos y avanzan hacia la aplicación.
+- Presenta actividades aisladas, sin relación entre el inicio, el desarrollo y el cierre.
+- Evalúa únicamente al final, sin tener en cuenta lo que los estudiantes ya saben.
+E: La secuencia parte de saberes previos y articula exploración, conceptualización y aplicación. No son actividades aisladas ni una evaluación desligada de los saberes iniciales.
+
+Q: Al planear una clase, una docente define primero qué deben aprender los estudiantes y luego elige las actividades y la forma de evaluar. ¿Por qué ese orden es pedagógicamente pertinente?
++ Porque las actividades y la evaluación deben ser coherentes con los aprendizajes esperados.
+- Porque las actividades pueden elegirse al azar si resultan entretenidas.
+- Porque la evaluación debe definirse sin relación con lo que se enseñó.
+E: La planeación coherente alinea propósitos, actividades y evaluación. Elegir actividades solo por entretenimiento o evaluar algo distinto rompe esa coherencia.
+
+Q: Una docente comparte en una plataforma materiales, foros y tareas que los estudiantes consultan desde distintos lugares y momentos. ¿Qué idea de aprendizaje en entornos conectados y ubicuos se refleja mejor?
++ El aprendizaje puede continuar más allá del aula y del horario, apoyado en recursos digitales accesibles.
+- El aprendizaje solo ocurre cuando todos están en el mismo salón y a la misma hora.
+- El uso de la plataforma garantiza por sí solo que todos aprendan lo mismo.
+E: Los entornos conectados permiten aprender en distintos lugares y tiempos. Eso no significa que el aprendizaje dependa solo del aula física, ni que la plataforma garantice por sí sola el aprendizaje.
+
+Q: Algunos estudiantes no tienen conexión estable. La docente prepara los materiales también en archivos descargables y en guías impresas. ¿Qué principio orienta esa decisión?
++ La inclusión y la equidad en el acceso, para que las condiciones de conectividad no excluyan a nadie del aprendizaje.
+- La competencia tecnológica, porque imprimir demuestra mayor dominio de las herramientas digitales.
+- La evaluación sumativa, porque las guías impresas sirven solo para asignar una nota final.
+E: Ofrecer alternativas de acceso cuida la equidad y la inclusión. No se trata de demostrar dominio técnico ni de reducir la actividad a una calificación.
+
+Q: Según la Ley 115 de 1994, ¿cuál de las siguientes es un área obligatoria y fundamental en la educación básica?
++ Ciencias naturales y educación ambiental.
+- Robótica avanzada y programación de videojuegos.
+- Contabilidad financiera y comercio internacional.
+E: La Ley 115 incluye Ciencias naturales y educación ambiental entre las áreas obligatorias y fundamentales. La robótica avanzada y la contabilidad financiera no figuran como áreas obligatorias y fundamentales de la educación básica.
+
+Q: Una institución revisa los fines de la educación establecidos en la Ley 115 de 1994. ¿Cuál propósito es coherente con esos fines?
++ La formación integral de la persona, el respeto por los derechos humanos y la protección del ambiente.
+- La preparación exclusiva para memorizar contenidos sin relación con la vida social.
+- La selección de estudiantes según su capacidad económica.
+E: Los fines de la Ley 115 apuntan a la formación integral, los derechos humanos y la conciencia ambiental, entre otros. No se reducen a la memorización ni justifican seleccionar por capacidad económica.
+
+Q: El Proyecto Educativo Institucional debe responder a las situaciones y necesidades de la comunidad. ¿Qué relación tiene esto con la autonomía escolar reconocida en la Ley 115?
++ La institución puede organizar su PEI, su currículo y su plan de estudios dentro de los lineamientos establecidos, atendiendo su contexto.
+- Cada institución puede eliminar las áreas obligatorias si lo decide su consejo.
+- La autonomía escolar significa que no existe ninguna norma común para las instituciones.
+E: La autonomía permite concretar el PEI y el currículo según el contexto, dentro del marco legal. No autoriza suprimir áreas obligatorias ni implica ausencia de normas comunes.
+
+Q: Una docente ingresó al servicio educativo estatal mediante concurso y fue nombrada en periodo de prueba bajo el Decreto Ley 1278 de 2002. ¿Cuál es el sentido de ese periodo?
++ Verificar, mediante la evaluación correspondiente, su idoneidad para el cargo antes de la inscripción o actualización en el escalafón.
+- Permitir que la docente sea retirada en cualquier momento sin ninguna evaluación.
+- Reemplazar el concurso de méritos por una decisión discrecional del rector.
+E: En el Decreto Ley 1278, el periodo de prueba permite evaluar la idoneidad de quien ingresa por concurso. No es un retiro sin evaluación ni sustituye el concurso.
+
+Q: Un docente regido por el Decreto Ley 1278 de 2002 quiere ascender en el escalafón. ¿Qué criterio es coherente con ese estatuto?
++ Cumplir los requisitos de tiempo de servicio, evaluación de competencias y formación o títulos exigidos para el ascenso.
+- Ascender automáticamente cada año, sin evaluación ni requisitos de formación.
+- Ascender únicamente por antigüedad, aunque no cumpla los demás requisitos.
+E: El ascenso y la reubicación en el escalafón del Decreto Ley 1278 dependen de requisitos como evaluación de competencias, formación y tiempo de servicio. No son automáticos ni dependen solo de la antigüedad.
+
+Q: La evaluación anual de desempeño laboral se aplica a docentes y directivos docentes en propiedad. ¿Qué propósito tiene principalmente?
++ Valorar el cumplimiento de funciones y compromisos para orientar el mejoramiento profesional e institucional.
+- Asignar la nota final de los estudiantes a partir del desempeño del docente.
+- Reemplazar la autoevaluación institucional y el plan de mejoramiento.
+E: La evaluación de desempeño valora la labor del docente o directivo y busca el mejoramiento. No califica directamente a los estudiantes ni reemplaza otros procesos institucionales.
+
+C: Lea el siguiente texto:
+«Separar los residuos en la escuela es una responsabilidad compartida. Si cada grupo usa los recipientes adecuados, se recupera más material aprovechable. Además, los estudiantes aprenden hábitos que pueden llevar a sus hogares.»
+Q: ¿Cuál es la tesis del texto?
++ Separar los residuos en la escuela es una responsabilidad compartida.
+- Si cada grupo usa los recipientes adecuados, se recupera más material aprovechable.
+- Los estudiantes aprenden hábitos que pueden llevar a sus hogares.
+E: La tesis es la idea que el texto defiende: que separar los residuos en la escuela es una responsabilidad compartida. Las otras oraciones son razones que la apoyan.
+
+C: Lea el siguiente texto:
+«Algunos colegios han dejado de hacer simulacros porque interrumpen las clases. Sin embargo, un simulacro bien preparado permite detectar rutas bloqueadas y practicar cómo actuar ante una emergencia. Por eso, conviene mantenerlos dentro del calendario escolar.»
+Q: ¿Qué función cumple la oración que comienza con "Sin embargo"?
++ Presenta un argumento que se opone a la idea de dejar de hacer simulacros y apoya mantenerlos.
+- Repite la opinión de quienes quieren suspender los simulacros.
+- Introduce un dato numérico sobre la cantidad de simulacros realizados.
+E: "Sin embargo" introduce una objeción a la suspensión de los simulacros y sostiene la conclusión de mantenerlos. No repite la opinión contraria ni presenta un dato numérico.
+
+C: Lea el siguiente texto:
+«Durante la semana, el punto ecológico del patio permaneció vacío, aunque los salones generaron muchos residuos. El viernes, la docente encontró las canecas de los salones llenas y mezcladas.»
+Q: ¿Qué inferencia está mejor respaldada por el texto?
++ Es probable que los residuos de los salones no se hayan llevado al punto ecológico ni se hayan separado.
+- El punto ecológico se llenó porque todos los grupos separaron correctamente sus residuos.
+- Los salones no generaron residuos durante la semana.
+E: Si el punto ecológico quedó vacío y las canecas terminaron llenas y mezcladas, se infiere que los residuos no se llevaron allí ni se separaron. Las otras opciones contradicen lo descrito.
+
+C: Lea el siguiente texto:
+«La energía solar puede aprovecharse en la escuela, pero instalar paneles no basta. Es necesario enseñar a usar la energía con responsabilidad, porque el ahorro también depende de los hábitos de la comunidad.»
+Q: ¿Cuál es la conclusión principal del texto?
++ Aprovechar la energía solar en la escuela requiere también formar hábitos de uso responsable.
+- Instalar paneles solares es suficiente para garantizar el ahorro de energía.
+- La comunidad escolar no influye en el consumo de energía.
+E: El texto sostiene que los paneles no bastan y que hacen falta hábitos responsables. Las otras opciones contradicen esa idea.
+
+Q: En un curso de 40 estudiantes, el 35 % participó en la jornada de reciclaje. ¿Cuántos estudiantes participaron?
++ 14
+- 12
+- 16
+E: El 35 % de 40 es 0,35 × 40 = 14. Doce correspondería al 30 % y dieciséis al 40 %.
+
+Q: Un colegio recolectó 120 kg de residuos y logró recuperar el 25 % como material reciclable. ¿Cuántos kilogramos recuperó?
++ 30 kg
+- 25 kg
+- 40 kg
+E: El 25 % de 120 es 120 ÷ 4 = 30 kg. Veinticinco confunde el porcentaje con la cantidad, y 40 kg sería un tercio aproximado, no el 25 %.
+
+Q: Las cantidades de material reciclado por cinco grupos, en kilogramos, fueron 4, 7, 7, 10 y 12. ¿Cuál es el promedio?
++ 8 kg
+- 7 kg
+- 10 kg
+E: La suma es 4 + 7 + 7 + 10 + 12 = 40, y 40 ÷ 5 = 8 kg. Siete es la moda y 10 es uno de los datos, no el promedio.
+
+Q: En una encuesta, 18 de 30 estudiantes prefieren usar termos reutilizables. ¿Qué porcentaje representa esa preferencia?
++ 60 %
+- 18 %
+- 40 %
+E: 18 ÷ 30 = 0,6, es decir, 60 %. Dieciocho confunde la cantidad con el porcentaje, y 40 % corresponde a los 12 estudiantes que no expresaron esa preferencia.
+
+Q: Para una práctica, 3 pilas cuestan $9 000. Si el precio unitario se mantiene, ¿cuánto cuestan 7 pilas?
++ $21 000
+- $18 000
+- $27 000
+E: Cada pila cuesta 9 000 ÷ 3 = 3 000, y 7 × 3 000 = 21 000. Dieciocho mil corresponde a 6 pilas y 27 000 a 9 pilas.
+
+Q: Un panel solar generó 6 kWh el lunes, 8 kWh el martes y 10 kWh el miércoles. ¿Cuál fue la generación promedio diaria?
++ 8 kWh
+- 24 kWh
+- 6 kWh
+E: La suma es 6 + 8 + 10 = 24, y 24 ÷ 3 = 8 kWh. Veinticuatro es el total, no el promedio, y 6 kWh es solo el valor del lunes.
